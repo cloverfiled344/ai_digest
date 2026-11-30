@@ -1713,6 +1713,48 @@
    "counted": true,
    "scheme": "prepayment",
    "country": "США"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzB4eG9TcDlDN0EwN29ldWVrRnpTMlJZV0xHYlhhX3JKbmlESFlabFZBZnlEVEJnYlp3VE8tUUxZQzZ1dHRYc2VyTG80V0h4WmYtTzFrcFFYZzRoQ2xXd2hyS3lLZjJQQVkxQUxQNXVlOVVmZElwbGNhc3NzMmxMTmJPVkNxVkJOVnJGdkh4NEVBSVpweFg0Q1hmZE4ycVJvYjhycl9ERDAzaDFRc1ZPRtIBS0FVX3lxTE5STmFBR2VNY3NvcEdYaS0yUlh6N2djNDRVYUZiZDQ3MHh6blEzWUJjWnlTcDU3amZUc0VxTVZVVVJ1cUt5QTAxZnc4aw?oc=5",
+   "title": "Как мошенники обманывают россиян с помощью приглашений на новогодние елки?",
+   "ts": "2026-11-30T07:22:43.138253+00:00",
+   "date": "2026-11-30",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "Россия"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4yQzV0VzdYZmdHaHdyWDRTeUtUVHJQUlRuUHFHMVZzeHlfd1l2bmJlbGJoUTRORVFYWE1HOHg1SzBBcndH?oc=5",
+   "title": "Тулякам рассказали о новой схеме мошенников под видом приглашений на елки",
+   "ts": "2026-11-30T07:22:43.138253+00:00",
+   "date": "2026-11-30",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3UWoxSW5XZ25NUXpHS2tYbUp1cEZvRGxmYXRaNUUxZHMwX1F5R0wwd3pueHUydzJHdEpZZmQtOGhkYmlBcW13TTF6VlBuMWM?oc=5",
+   "title": "Брянских родителей предупредили о фейковых приглашениях на елки в школах",
+   "ts": "2026-11-30T07:22:43.138253+00:00",
+   "date": "2026-11-30",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOTB5M19KZ2htYzhMMV9Vc25QYS1NWldjMkNrSnpFUWQ2dHBiSnNaMmdtMUtSM0c0cGY4c2ZIdEl2Sm9qNi1sTllxTVQ1NThKUXVKYWRza3pHVlVNVnRnUW5TUjJ4bUQ5akxRQnp4TW1VMmR3TERXS1hBb3ItRWw2dXAyUVFaOUJoODByTjY0QWVUelpZNDJDYjdIMW5BeU1UVUk4NWlrcGNlVjlSR0tZ?oc=5",
+   "title": "Россиян предупредили о новой схеме обмана родителей перед Новым годом",
+   "ts": "2026-11-30T07:22:43.138253+00:00",
+   "date": "2026-11-30",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPakdzZjE3M0U5S2QtQXFvcm5ldTRyX1JFaW9GR05VeGM0cjR5bnFpT3JPQWhPSk1OdzNFcDd6dGttN2ZWejk5MEZIVEMwTjdvNUZNb3I5dXNZQWd2aUgzd2J4RjNUcXpQQ0QtZER1ZHowTVZHSFlWLXNvcmprTzBSSkJMcEx4aTF4bEVDWS0xSnplWkN3S0pEdldJQ2xjN3JJU0E?oc=5",
+   "title": "МВД предупредило о новой схеме мошенников с заменой домофона",
+   "ts": "2026-11-30T07:22:43.138253+00:00",
+   "date": "2026-11-30",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -1800,9 +1842,21 @@
    "text": "⚡ <b>Молния · 🇺🇸 США, Флорида</b>\n\n🚗 <b>Копия сайта автосалона с задатком — это обман</b>\n📩 Внесите задаток, чтобы забронировать эту машину\n❌ Мошенники с помощью ИИ копируют сайт настоящего автосалона и просят задаток.\n✅ Не плати задаток через сайт — сначала сам позвони в автосалон.\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxOZXpJRGRjbEZOXzAtX1VqdkpCTDU4NFU2TGxzcGc3cG9vOEVxc3hvWTVDQ0FkLTUyNjZMbDliMzl6TXZYcEUzRGZ0eDlTNFRhbE9qLVN3WlA0MkZNdEZ3SWY0dldVQ2VfTkVUVzhKWHdNWXZHSURaSTRDbGRXM0l5NGdlQ1lmeXlNczNJUzZ6ZVUxMEdPaFMtYUl6UXZDMDZMNWVuS1FDQzdxTWdaaFNKOEM5M2NEZGhGdk5qOHZJOXBHQlBQWmJsanNJYm4wUkNuTGZMLThiQVJ6ckVMMEM3cEdGeUNIUDNrUURxR1puR3oyWlBDaUhCNGpaNVRkUTZ3U21mS1N1R09ad0NJTlFOZjVmVQ?oc=5\">El Comercio Perú</a>\n\n#предоплата #США",
    "format": "flash",
    "message_id": 69
+  },
+  {
+   "id": "20261130-132243",
+   "ts": "2026-11-30T07:22:43.138319+00:00",
+   "category": "CIS",
+   "title": "Как мошенники обманывают россиян с помощью приглашений на новогодние елки?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzB4eG9TcDlDN0EwN29ldWVrRnpTMlJZV0xHYlhhX3JKbmlESFlabFZBZnlEVEJnYlp3VE8tUUxZQzZ1dHRYc2VyTG80V0h4WmYtTzFrcFFYZzRoQ2xXd2hyS3lLZjJQQVkxQUxQNXVlOVVmZElwbGNhc3NzMmxMTmJPVkNxVkJOVnJGdkh4NEVBSVpweFg0Q1hmZE4ycVJvYjhycl9ERDAzaDFRc1ZPRtIBS0FVX3lxTE5STmFBR2VNY3NvcEdYaS0yUlh6N2djNDRVYUZiZDQ3MHh6blEzWUJjWnlTcDU3amZUc0VxTVZVVVJ1cUt5QTAxZnc4aw?oc=5",
+   "scheme": "phishing",
+   "country": "Россия",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n🎄 <b>Ссылка «подтвердить участие ребёнка в утреннике» — это обман</b>\n\n<b>Что случилось:</b> Родителям в России рассылают сообщения будто бы от школы или детского сада. Просят заполнить анкету, чтобы подтвердить участие ребёнка в новогоднем утреннике. Ссылка ведёт на поддельную страницу.\n\n<b>Что пишут:</b> «Здравствуйте! Срочно подтвердите участие ребёнка в утреннике. Перейдите по ссылке и заполните анкету.»\n\n<b>В чём подвох:</b> Перед праздниками родители ждут сообщений от учителей и не сомневаются. Мошенники пользуются этой суетой. В анкете просят данные и номер банковской карты, и всё это попадает к ним.\n\n<b>Как узнать обман:</b>\n❌ Пишут с незнакомого номера «от школы»\n❌ Просят заполнить анкету по ссылке\n❌ Просят данные карты для утренника\n\n<b>Что делать:</b>\n✅ Позвони воспитателю или учителю сам\n✅ Не вводи данные карты на сайтах по ссылке\n✅ Уточни сбор денег на родительском собрании\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzB4eG9TcDlDN0EwN29ldWVrRnpTMlJZV0xHYlhhX3JKbmlESFlabFZBZnlEVEJnYlp3VE8tUUxZQzZ1dHRYc2VyTG80V0h4WmYtTzFrcFFYZzRoQ2xXd2hyS3lLZjJQQVkxQUxQNXVlOVVmZElwbGNhc3NzMmxMTmJPVkNxVkJOVnJGdkh4NEVBSVpweFg0Q1hmZE4ycVJvYjhycl9ERDAzaDFRc1ZPRtIBS0FVX3lxTE5STmFBR2VNY3NvcEdYaS0yUlh6N2djNDRVYUZiZDQ3MHh6blEzWUJjWnlTcDU3amZUc0VxTVZVVVJ1cUt5QTAxZnc4aw?oc=5\">Amic.ru</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📲 Отправь маме — ей такое тоже может прийти\n\n#фишинг #Россия",
+   "format": "full",
+   "message_id": 70
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 3,
- "share_idx": 1
+ "rule_idx": 4,
+ "share_idx": 2
 }
