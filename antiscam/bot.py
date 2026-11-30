@@ -1471,6 +1471,22 @@ def save_videos(videos):
         json.dump(videos, f, ensure_ascii=False, indent=1)
 
 
+def alert_admin(text, key="generic"):
+    """Сообщение админу в личку о поломке — не чаще раза в 12 часов на один вид проблемы."""
+    admin = admin_id()
+    if not admin or not env("TELEGRAM_BOT_TOKEN"):
+        return
+    state = load_state()
+    alerts = state.setdefault("alerts", {})
+    last = alerts.get(key)
+    if last and now_utc() - datetime.fromisoformat(last) < timedelta(hours=12):
+        return
+    tg_call("sendMessage", {"chat_id": admin, "text": text})
+    alerts[key] = now_utc().isoformat()
+    save_state(state)
+    git_persist()
+
+
 def admin_id():
     return str(env("ADMIN_CHAT_ID") or (CONFIG.get("video") or {}).get("admin_chat_id") or "").strip()
 
@@ -1851,6 +1867,9 @@ def loop(dry):
         log(f"Следующая проверка через {wait // 60} мин")
         nap(wait, {"state": state})
     log(f"Итого за запуск: {published} пост(ов)")
+    if any("invalid x-api-key" in e or "authentication_error" in e for e in errors):
+        alert_admin("⚠️ Бот канала не может писать посты: ключ Claude (секрет ANTHROPIC_API_KEY) недействителен. "
+                    "Создай новый ключ на console.anthropic.com и обнови секрет в GitHub.", key="auth")
     if errors and not published:
         raise SystemExit("Ни одного поста, последняя ошибка: " + errors[-1])
 

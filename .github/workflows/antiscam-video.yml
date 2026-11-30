@@ -121,6 +121,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.ANTISCAM_TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.ANTISCAM_CHAT_ID }}
         run: |
+          pip install -q -r antiscam/requirements.txt
           for i in $(seq 1 60); do
             python antiscam/bot.py --approvals
             python -c "import json,sys; v=json.load(open('data/antiscam_videos.json')); sys.exit(0 if any(x.get('status')=='pending' for x in v.values()) else 1)" || { echo "Решение получено"; break; }
