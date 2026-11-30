@@ -54,5 +54,10 @@ jobs:
             echo "Нечего сохранять"
           else
             git commit -m "digest: update seen items"
-            git push
+            # другие боты тоже коммитят в main — подтягиваем и повторяем
+            for i in 1 2 3; do
+              git pull --rebase --autostash && git push && exit 0
+              sleep 5
+            done
+            exit 1
           fi
