@@ -1755,6 +1755,48 @@
    "date": "2026-11-30",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZmRqWU5DVWpwdUQ3anBIRjYyOU9sYnFQMWJKNElSMF8wcVBBMTRqMHVwVWd0dlp1YWVsN2YyRGhFSVoxRHV1VGNrM1locHNuUGRsVE51NjVHa1BGZzg2S2FvYWNlLUx6Ym94YzNPRHNEaVBZNnpGR2REaEw2c0xoTlRsSGE0bGVOb0ZuY1BEOVpGR0FlX1JEVEU2TmdtQzlCN2k5TG1Ram9sQnduZGJBN3ZFbC1GWHp4Ym1wTDdB0gG-AUFVX3lxTE1mZGpZTkNVanB1RDdqcEhGNjI5T2xicVAxYko0SVIwXzBxUEExNGowdXBVZ3R2WnVhZWw3ZjJEaEVJWjFEdXVUY2szWWhwc25QZGxUTnU2NUdrUEZnODZLYW9hY2UtTHpib3hjM09Ec0RpUFk2ekZHZERoTDZzTGhOVGxIYTRsZU5vRm5jUEQ5WkZHQWVfUkRURTZOZ21DOUI3aTlMbVFqb2xCd25kYkE3dkVsLUZYenhibXBMN0E?oc=5",
+   "title": "Мошенники знают ваш ИИН и номер телефона: как проверить утечку данных и защитить деньги",
+   "ts": "2026-11-30T12:18:26.016094+00:00",
+   "date": "2026-11-30",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "bank_call",
+   "country": "Казахстан",
+   "shot": {
+    "contact": "Турагентство",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Здравствуйте! Проблема с бронью вашей путёвки."
+     },
+     {
+      "from": "them",
+      "text": "Мы знаем ваш ИИН и сумму оплаты. Всё проверено."
+     },
+     {
+      "from": "them",
+      "text": "Назовите код из SMS, чтобы подтвердить операцию."
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Знает твою покупку"
+     },
+     {
+      "msg": 1,
+      "text": "Знает твои данные"
+     },
+     {
+      "msg": 2,
+      "text": "Просит код из SMS"
+     }
+    ]
+   }
   }
  ],
  "evergreen_index": 2,
@@ -1854,9 +1896,22 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n🎄 <b>Ссылка «подтвердить участие ребёнка в утреннике» — это обман</b>\n\n<b>Что случилось:</b> Родителям в России рассылают сообщения будто бы от школы или детского сада. Просят заполнить анкету, чтобы подтвердить участие ребёнка в новогоднем утреннике. Ссылка ведёт на поддельную страницу.\n\n<b>Что пишут:</b> «Здравствуйте! Срочно подтвердите участие ребёнка в утреннике. Перейдите по ссылке и заполните анкету.»\n\n<b>В чём подвох:</b> Перед праздниками родители ждут сообщений от учителей и не сомневаются. Мошенники пользуются этой суетой. В анкете просят данные и номер банковской карты, и всё это попадает к ним.\n\n<b>Как узнать обман:</b>\n❌ Пишут с незнакомого номера «от школы»\n❌ Просят заполнить анкету по ссылке\n❌ Просят данные карты для утренника\n\n<b>Что делать:</b>\n✅ Позвони воспитателю или учителю сам\n✅ Не вводи данные карты на сайтах по ссылке\n✅ Уточни сбор денег на родительском собрании\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzB4eG9TcDlDN0EwN29ldWVrRnpTMlJZV0xHYlhhX3JKbmlESFlabFZBZnlEVEJnYlp3VE8tUUxZQzZ1dHRYc2VyTG80V0h4WmYtTzFrcFFYZzRoQ2xXd2hyS3lLZjJQQVkxQUxQNXVlOVVmZElwbGNhc3NzMmxMTmJPVkNxVkJOVnJGdkh4NEVBSVpweFg0Q1hmZE4ycVJvYjhycl9ERDAzaDFRc1ZPRtIBS0FVX3lxTE5STmFBR2VNY3NvcEdYaS0yUlh6N2djNDRVYUZiZDQ3MHh6blEzWUJjWnlTcDU3amZUc0VxTVZVVVJ1cUt5QTAxZnc4aw?oc=5\">Amic.ru</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📲 Отправь маме — ей такое тоже может прийти\n\n#фишинг #Россия",
    "format": "full",
    "message_id": 70
+  },
+  {
+   "id": "20261130-181826",
+   "ts": "2026-11-30T12:18:26.016149+00:00",
+   "category": "CIS",
+   "title": "Мошенники знают ваш ИИН и номер телефона: как проверить утечку данных и защитить деньги",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZmRqWU5DVWpwdUQ3anBIRjYyOU9sYnFQMWJKNElSMF8wcVBBMTRqMHVwVWd0dlp1YWVsN2YyRGhFSVoxRHV1VGNrM1locHNuUGRsVE51NjVHa1BGZzg2S2FvYWNlLUx6Ym94YzNPRHNEaVBZNnpGR2REaEw2c0xoTlRsSGE0bGVOb0ZuY1BEOVpGR0FlX1JEVEU2TmdtQzlCN2k5TG1Ram9sQnduZGJBN3ZFbC1GWHp4Ym1wTDdB0gG-AUFVX3lxTE1mZGpZTkNVanB1RDdqcEhGNjI5T2xicVAxYko0SVIwXzBxUEExNGowdXBVZ3R2WnVhZWw3ZjJEaEVJWjFEdXVUY2szWWhwc25QZGxUTnU2NUdrUEZnODZLYW9hY2UtTHpib3hjM09Ec0RpUFk2ekZHZERoTDZzTGhOVGxIYTRsZU5vRm5jUEQ5WkZHQWVfUkRURTZOZ21DOUI3aTlMbVFqb2xCd25kYkE3dkVsLUZYenhibXBMN0E?oc=5",
+   "scheme": "bank_call",
+   "country": "Казахстан",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n📱 <b>Знает твой ИИН и просит SMS-код — это обман</b>\n\n<b>Что пишут:</b> «Здравствуйте! Мы из турагентства. С бронью вашей поездки проблема. Назовите код из SMS, чтобы подтвердить операцию.»\n\n<b>В чём подвох:</b> Мошенники берут твои данные из украденных баз. Там имя, ИИН и покупки. Поэтому они говорят очень убедительно. Но если человек знает твои данные, он не обязательно из банка.\n\n<b>Что делать:</b>\n✅ Не называй код из SMS никому\n✅ Положи трубку и перезвони по номеру с сайта\n✅ Проверь аккаунты и уведомления сам, без подсказок\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNZmRqWU5DVWpwdUQ3anBIRjYyOU9sYnFQMWJKNElSMF8wcVBBMTRqMHVwVWd0dlp1YWVsN2YyRGhFSVoxRHV1VGNrM1locHNuUGRsVE51NjVHa1BGZzg2S2FvYWNlLUx6Ym94YzNPRHNEaVBZNnpGR2REaEw2c0xoTlRsSGE0bGVOb0ZuY1BEOVpGR0FlX1JEVEU2TmdtQzlCN2k5TG1Ram9sQnduZGJBN3ZFbC1GWHp4Ym1wTDdB0gG-AUFVX3lxTE1mZGpZTkNVanB1RDdqcEhGNjI5T2xicVAxYko0SVIwXzBxUEExNGowdXBVZ3R2WnVhZWw3ZjJEaEVJWjFEdXVUY2szWWhwc25QZGxUTnU2NUdrUEZnODZLYW9hY2UtTHpib3hjM09Ec0RpUFk2ekZHZERoTDZzTGhOVGxIYTRsZU5vRm5jUEQ5WkZHQWVfUkRURTZOZ21DOUI3aTlMbVFqb2xCd25kYkE3dkVsLUZYenhibXBMN0E?oc=5\">El.kz</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n👵 Покажи бабушке и дедушке: им такие звонки приходят чаще всех\n\n#звонок_из_банка #Казахстан",
+   "format": "featured",
+   "message_id": 71
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 4,
- "share_idx": 2
+ "rule_idx": 1,
+ "share_idx": 3,
+ "featured_day": "2026-11-30"
 }
