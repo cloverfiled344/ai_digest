@@ -1807,6 +1807,24 @@
    "counted": true,
    "scheme": "other",
    "country": "Бразилия"
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "title": "FBI warns of scammers impersonating European venture capitalists",
+   "ts": "2026-12-02T15:03:53.966081+00:00",
+   "date": "2026-12-02",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "investment",
+   "country": "США"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQanFHZV9wM3lZa2tTZnhBSzhsZUtfTGlaYkcwRS1YWjhkZzI1NVRGZVBrc040YWM1VlFLYmNhS3ZFOXpROFlYV29LVUFXS0syTVVhZ0ZoQVdSVHRDa1JEUGVPNVRORm9iN0Z6Z0lGdFFIZXdoZy1RUjFIZnV1X3hxWUxxNWZIeXZuSElDVkJlU1dfaS1wRmI1SWNJZjBpYkxBcVl6VjJ2Qng4dm1kampvX0VFYVhtV1V0REpMdDY3M193LV9LcWtqTNIByAFBVV95cUxQanFHZV9wM3lZa2tTZnhBSzhsZUtfTGlaYkcwRS1YWjhkZzI1NVRGZVBrc040YWM1VlFLYmNhS3ZFOXpROFlYV29LVUFXS0syTVVhZ0ZoQVdSVHRDa1JEUGVPNVRORm9iN0Z6Z0lGdFFIZXdoZy1RUjFIZnV1X3hxWUxxNWZIeXZuSElDVkJlU1dfaS1wRmI1SWNJZjBpYkxBcVl6VjJ2Qng4dm1kampvX0VFYVhtV1V0REpMdDY3M193LV9LcWtqTA?oc=5",
+   "title": "La CNMV alerta de las estafas con criptomonedas y publica una guía para evitar caer en los fraudes más habituales",
+   "ts": "2026-12-02T15:03:53.966081+00:00",
+   "date": "2026-12-02",
+   "category": "WORLD",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -1930,10 +1948,22 @@
    "text": "⚡ <b>Молния · 🇧🇷 Бразилия, штат Акри</b>\n\n⚖️ <b>«Адвокат» просит оплатить сбор вперёд — это обман</b>\n📩 Я адвокат по вашему делу. Суд одобрил вам выплату, сначала оплатите сбор\n❌ Мошенники знают настоящие данные адвоката и дела, поэтому им легко поверить.\n✅ Не плати вперёд: позвони своему адвокату на его прежний номер.\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZEJVY2NSQ3lEQkhsRHJteU1iNjZLdUdHcjdvWVRldEtwbURFSTZvUDhBdnlZMzRlQjlfR0NXWWI3RFY3d1ZGbXBQR3RsTTZSU0JsQ2p5TmtWZU1mc0UyNkRLck1JVVN4c0lMcW5JWGMwMDdPTktaQ0dydXdVQWR2OGJoWC1Ga21tUXZQSDRFMmdobnAxY2cwWHl0Q1RQN25LdHVMYTdMLWZaelNSWkFvaHluYklVMUJHM0ZUYWpmeDM0TVlaUE5MSU1fdXRiV3dOWVlyWm02ZmZWaE5SbnBsMXhIczhyOXI4QmdPeUFxVQ?oc=5\">A Gazeta do Acre</a>\n\n#другие_схемы #Бразилия",
    "format": "flash",
    "message_id": 72
+  },
+  {
+   "id": "20261202-210353",
+   "ts": "2026-12-02T15:03:53.966155+00:00",
+   "category": "WORLD",
+   "title": "FBI warns of scammers impersonating European venture capitalists",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "scheme": "investment",
+   "country": "США",
+   "text": "⚡ <b>Молния · 🇺🇸 США</b>\n\n💼 <b>Инвестор просит ключ от крипто-кошелька — это обман</b>\n📩 Хотим вложиться в ваш стартап. Покажите крипту на 10% от суммы и передайте ключ от кошелька\n❌ Месяцами выстраивают доверие, а потом просят ключ от кошелька и крадут всю крипту.\n✅ Не передавай ключ от крипто-кошелька никому, даже самому щедрому «инвестору».\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/\">BleepingComputer</a>\n\n#инвестиции #США",
+   "format": "flash",
+   "message_id": 75
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
+ "rule_idx": 3,
  "share_idx": 3,
  "featured_day": "2026-11-30",
  "for_day": "2026-W49-1"
