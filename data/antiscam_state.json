@@ -1825,6 +1825,16 @@
    "date": "2026-12-02",
    "category": "WORLD",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDJubmZYdUlJOEtnaTBzZWhMVVBudWhtUmpGT1FQa0ZUbko3M3FVWWloXzh1UmdJM1dhTUV5bVNlbmxQLXZOS2N1LXBCZlVFZnRuT2c5X1NDdDUtdVc5Vm1XdVVDZTNBN3JSUHhDLUVKVEs5UnVFT1AzU1lDM2h0dlJUTTZnaWp0Q3h3dTlyVXVJTndmSnBR?oc=5",
+   "title": "Warning about scams that hijack Zalo accounts using voting links and impersonating relatives' voices.",
+   "ts": "2026-12-04T09:37:16.381473+00:00",
+   "date": "2026-12-04",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "hacking",
+   "country": "Вьетнам"
   }
  ],
  "evergreen_index": 2,
@@ -1960,10 +1970,22 @@
    "text": "⚡ <b>Молния · 🇺🇸 США</b>\n\n💼 <b>Инвестор просит ключ от крипто-кошелька — это обман</b>\n📩 Хотим вложиться в ваш стартап. Покажите крипту на 10% от суммы и передайте ключ от кошелька\n❌ Месяцами выстраивают доверие, а потом просят ключ от кошелька и крадут всю крипту.\n✅ Не передавай ключ от крипто-кошелька никому, даже самому щедрому «инвестору».\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/\">BleepingComputer</a>\n\n#инвестиции #США",
    "format": "flash",
    "message_id": 75
+  },
+  {
+   "id": "20261204-153716",
+   "ts": "2026-12-04T09:37:16.381541+00:00",
+   "category": "WORLD",
+   "title": "Warning about scams that hijack Zalo accounts using voting links and impersonating relatives' voices.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDJubmZYdUlJOEtnaTBzZWhMVVBudWhtUmpGT1FQa0ZUbko3M3FVWWloXzh1UmdJM1dhTUV5bVNlbmxQLXZOS2N1LXBCZlVFZnRuT2c5X1NDdDUtdVc5Vm1XdVVDZTNBN3JSUHhDLUVKVEs5UnVFT1AzU1lDM2h0dlJUTTZnaWp0Q3h3dTlyVXVJTndmSnBR?oc=5",
+   "scheme": "hacking",
+   "country": "Вьетнам",
+   "text": "⚡ <b>Молния · 🇻🇳 Вьетнам</b>\n\n🗳️ <b>Просьба проголосовать от знакомого — это обман</b>\n📩 «Проголосуй за мою дочку в конкурсе, вот ссылка». Пишет знакомый из твоих контактов.\n❌ Ссылка ведёт на поддельный сайт входа. Он крадёт аккаунт, и мошенники пишут твоим знакомым от твоего имени.\n✅ Не вводи пароль и коды на сайте по ссылке, даже если её прислал знакомый.\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDJubmZYdUlJOEtnaTBzZWhMVVBudWhtUmpGT1FQa0ZUbko3M3FVWWloXzh1UmdJM1dhTUV5bVNlbmxQLXZOS2N1LXBCZlVFZnRuT2c5X1NDdDUtdVc5Vm1XdVVDZTNBN3JSUHhDLUVKVEs5UnVFT1AzU1lDM2h0dlJUTTZnaWp0Q3h3dTlyVXVJTndmSnBR?oc=5\">Vietnam.vn</a>\n\n#взлом #Вьетнам",
+   "format": "flash",
+   "message_id": 76
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 3,
+ "rule_idx": 4,
  "share_idx": 3,
  "featured_day": "2026-11-30",
  "for_day": "2026-W49-1"
