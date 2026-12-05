@@ -1953,6 +1953,88 @@
    "date": "2026-12-05",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1dEOS10MnAtcjJjS0YwQTBiU0pkYkdqelZFdU94N2tHQlhaZjNUbHpMcl80QVBBU0l6a1d3YWxfZTBOVE1oN2VaMzAtUXVlRGhGVUMtdEVnSWY1bDlxT1ByNVRBT1U1T0c1Z1gxN1AtTDhTMjB6Ui0wclA5WDFYRG5Gem9ITDF0c01EVmJVWkgyUGc?oc=5",
+   "title": "В Казахстане мошенники создали поддельное приложение Kaspi для имитации переводов",
+   "ts": "2026-12-05T12:18:59.072734+00:00",
+   "date": "2026-12-05",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "prepayment",
+   "country": "Казахстан",
+   "shot": {
+    "contact": "Покупатель",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Я перевёл 5 000 ₸, смотри на экран"
+     },
+     {
+      "from": "them",
+      "text": "Ваш перевод совершён. 5 000 ₸ ✅"
+     },
+     {
+      "from": "them",
+      "text": "Всё пришло, отдавай товар, я спешу"
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Просит верить экрану"
+     },
+     {
+      "msg": 1,
+      "text": "Это просто картинка"
+     },
+     {
+      "msg": 2,
+      "text": "Торопит"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1dEOS10MnAtcjJjS0YwQTBiU0pkYkdqelZFdU94N2tHQlhaZjNUbHpMcl80QVBBU0l6a1d3YWxfZTBOVE1oN2VaMzAtUXVlRGhGVUMtdEVnSWY1bDlxT1ByNVRBT1U1T0c1Z1gxN1AtTDhTMjB6Ui0wclA5WDFYRG5Gem9ITDF0c01EVmJVWkgyUGc?oc=5",
+   "title": "В Казахстане мошенники создали поддельное приложение Kaspi для имитации переводов",
+   "ts": "2026-12-05T12:18:59.072734+00:00",
+   "date": "2026-12-05",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1dEOS10MnAtcjJjS0YwQTBiU0pkYkdqelZFdU94N2tHQlhaZjNUbHpMcl80QVBBU0l6a1d3YWxfZTBOVE1oN2VaMzAtUXVlRGhGVUMtdEVnSWY1bDlxT1ByNVRBT1U1T0c1Z1gxN1AtTDhTMjB6Ui0wclA5WDFYRG5Gem9ITDF0c01EVmJVWkgyUGc?oc=5",
+   "title": "В Казахстане мошенники создали поддельное приложение Kaspi для имитации переводов",
+   "ts": "2026-12-05T12:18:59.072734+00:00",
+   "date": "2026-12-05",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMEUxRmFmZVJON29KZHVFaWYxQTBwaVdCak5Ka21fX0lsZzRSclo1NmNBYjFCb00zd1hPZVJ1T3NCQXhlcHFLSWd5NFdVOVVaZU1Odi1FckZlVzRtbHE0N0NCYkpaMDJQSFhpOFo5dXpnRlNTRHJudGhsakZxTEFhQTR5bWcwOVlUVl82MGR1NUw3a2FadnljbFRTaG85Q2JXb2IwQlhvNjJQOFVzTHdNR2NQTHozdw?oc=5",
+   "title": "Мошенники собирают биометрические данные жителей ВКО под видом врачей",
+   "ts": "2026-12-05T12:18:59.072734+00:00",
+   "date": "2026-12-05",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMEUxRmFmZVJON29KZHVFaWYxQTBwaVdCak5Ka21fX0lsZzRSclo1NmNBYjFCb00zd1hPZVJ1T3NCQXhlcHFLSWd5NFdVOVVaZU1Odi1FckZlVzRtbHE0N0NCYkpaMDJQSFhpOFo5dXpnRlNTRHJudGhsakZxTEFhQTR5bWcwOVlUVl82MGR1NUw3a2FadnljbFRTaG85Q2JXb2IwQlhvNjJQOFVzTHdNR2NQTHozdw?oc=5",
+   "title": "Мошенники собирают биометрические данные жителей ВКО под видом врачей",
+   "ts": "2026-12-05T12:18:59.072734+00:00",
+   "date": "2026-12-05",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMEUxRmFmZVJON29KZHVFaWYxQTBwaVdCak5Ka21fX0lsZzRSclo1NmNBYjFCb00zd1hPZVJ1T3NCQXhlcHFLSWd5NFdVOVVaZU1Odi1FckZlVzRtbHE0N0NCYkpaMDJQSFhpOFo5dXpnRlNTRHJudGhsakZxTEFhQTR5bWcwOVlUVl82MGR1NUw3a2FadnljbFRTaG85Q2JXb2IwQlhvNjJQOFVzTHdNR2NQTHozdw?oc=5",
+   "title": "Мошенники собирают биометрические данные жителей ВКО под видом врачей",
+   "ts": "2026-12-05T12:18:59.072734+00:00",
+   "date": "2026-12-05",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -2136,11 +2218,23 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n📱 <b>«Обновите электронный дневник» — это обман</b>\n\n<b>Что случилось:</b> Родителям школьников звонят или пишут люди, которые называют себя сотрудниками школы или техподдержки. Они просят обновить данные, привязать номер или активировать учётную запись. Так они выманивают коды из SMS или ведут на поддельную страницу входа в Госуслуги.\n\n<b>Что пишут:</b> «Здравствуйте, это школа. Нужно срочно обновить электронный дневник вашего ребёнка. Назовите код из SMS или перейдите по ссылке.»\n\n<b>В чём подвох:</b> Родители доверяют школе и хотят быстро решить проблему. На поддельной странице логин и пароль попадают к обманщикам. Потом они получают доступ к Госуслугам и банковским приложениям. Могут позвонить снова — уже как «полиция» или «банк».\n\n<b>Как узнать обман:</b>\n❌ Школа просит код из SMS\n❌ Присылают ссылку для входа в Госуслуги\n❌ Торопят: «срочно обновить данные»\n\n<b>Что делать:</b>\n✅ Прекрати разговор и не называй коды\n✅ Позвони в школу по официальному номеру\n✅ Заходи в дневник только привычным способом\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXdQOEVXTmtlSmctS25qOHY2OFBNYWswWDhuMHJjelJRTHNuN0RDcGlFOGU1SUNlbktMNjdQZGM2NnlTd3NBbGFaS0s5Ti1Oa1Fzd3lhVVQ3Y2RjMHBjVW0tdHpESC1kTkhSU2JvdXBteFkzWGxFaC1PZU1Tc0VsSmtBenU1UkxtOXhaZFp5bGtPTlNPUXNUd0x4QUhsdjh2Nlh3cEJtZFQ3YXJvNjVEcHdsNlZwY05KX0E?oc=5\">Урал-пресс-информ</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n🤝 Перешли другу, который сначала жмёт на ссылку, а потом думает\n\n#фишинг #Россия",
    "format": "full",
    "message_id": 79
+  },
+  {
+   "id": "20261205-181859",
+   "ts": "2026-12-05T12:18:59.072793+00:00",
+   "category": "CIS",
+   "title": "В Казахстане мошенники создали поддельное приложение Kaspi для имитации переводов",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1dEOS10MnAtcjJjS0YwQTBiU0pkYkdqelZFdU94N2tHQlhaZjNUbHpMcl80QVBBU0l6a1d3YWxfZTBOVE1oN2VaMzAtUXVlRGhGVUMtdEVnSWY1bDlxT1ByNVRBT1U1T0c1Z1gxN1AtTDhTMjB6Ui0wclA5WDFYRG5Gem9ITDF0c01EVmJVWkgyUGc?oc=5",
+   "scheme": "prepayment",
+   "country": "Казахстан",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n📱 <b>Покупатель показывает экран «перевод совершён» — это обман</b>\n\n<b>Что пишут:</b> «Я уже перевёл 5 000 тенге, вот зелёная галочка на экране. Отдавай товар, я спешу!»\n\n<b>В чём подвох:</b> Мошенники сделали копию приложения Kaspi. Она выглядит как настоящая и рисует зелёную галочку. Но деньги не уходят. Копию скачивали в Telegram.\n\n<b>Что делать:</b>\n✅ Проверь деньги в истории Kaspi Pay\n✅ Не верь экрану в телефоне покупателя\n✅ Не скачивай банковские приложения из Telegram\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1dEOS10MnAtcjJjS0YwQTBiU0pkYkdqelZFdU94N2tHQlhaZjNUbHpMcl80QVBBU0l6a1d3YWxfZTBOVE1oN2VaMzAtUXVlRGhGVUMtdEVnSWY1bDlxT1ByNVRBT1U1T0c1Z1gxN1AtTDhTMjB6Ui0wclA5WDFYRG5Gem9ITDF0c01EVmJVWkgyUGc?oc=5\">Techora.ru</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n🛡 Один репост — и кто-то из близких сохранит свои деньги\n\n#предоплата #Казахстан",
+   "format": "featured",
+   "message_id": 80
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 3,
- "share_idx": 5,
- "featured_day": "2026-11-30",
+ "rule_idx": 4,
+ "share_idx": 6,
+ "featured_day": "2026-12-05",
  "for_day": "2026-W49-1"
 }
