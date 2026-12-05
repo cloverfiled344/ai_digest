@@ -1919,6 +1919,40 @@
    "counted": true,
    "scheme": "bank_call",
    "country": "Италия"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXdQOEVXTmtlSmctS25qOHY2OFBNYWswWDhuMHJjelJRTHNuN0RDcGlFOGU1SUNlbktMNjdQZGM2NnlTd3NBbGFaS0s5Ti1Oa1Fzd3lhVVQ3Y2RjMHBjVW0tdHpESC1kTkhSU2JvdXBteFkzWGxFaC1PZU1Tc0VsSmtBenU1UkxtOXhaZFp5bGtPTlNPUXNUd0x4QUhsdjh2Nlh3cEJtZFQ3YXJvNjVEcHdsNlZwY05KX0E?oc=5",
+   "title": "Антон Немкин предупредил о новой схеме мошенничества с электронными дневниками школьников",
+   "ts": "2026-12-05T07:20:37.712955+00:00",
+   "date": "2026-12-05",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "Россия"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdklNN1l2S0tLR3dBcXBHSWM1SjhuZC1fUzdjRmpCQ2NEQTlIV2drVHVrdF9LbXBEbVhJbk9DZjh5SnFVWG1QWkVpR1RORi1sNTZ1dlFvbUFMNF9uZGo4b0c5aV95cFZseUpINDBYcURxSmRYdzlILWxTRDFiWS0ySW5yVVowS1o1bk81TjN3RGVqV3hYS0Jid0NMcUg5amx0dWtza2VkX0E2YXZldi00aU5CcFk1U29mYndTblRuQ1JpcFl2eGc?oc=5",
+   "title": "«Включите камеру – проверим прикрепление»: казахстанцев предупредили о новой схеме мошенничества",
+   "ts": "2026-12-05T07:20:37.712955+00:00",
+   "date": "2026-12-05",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdklNN1l2S0tLR3dBcXBHSWM1SjhuZC1fUzdjRmpCQ2NEQTlIV2drVHVrdF9LbXBEbVhJbk9DZjh5SnFVWG1QWkVpR1RORi1sNTZ1dlFvbUFMNF9uZGo4b0c5aV95cFZseUpINDBYcURxSmRYdzlILWxTRDFiWS0ySW5yVVowS1o1bk81TjN3RGVqV3hYS0Jid0NMcUg5amx0dWtza2VkX0E2YXZldi00aU5CcFk1U29mYndTblRuQ1JpcFl2eGc?oc=5",
+   "title": "«Включите камеру – проверим прикрепление»: казахстанцев предупредили о новой схеме мошенничества",
+   "ts": "2026-12-05T07:20:37.712955+00:00",
+   "date": "2026-12-05",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSWd3N2w2bl9OTm9CNEhmc0pMUDZDeWMyMHV0QVozNWozbTdtQm1fandNazBhMlpnVnpJWlZfQnhUYXZsZENKTEFuSk1CTXZVMmh5M1VFeHlUOUtpM2ZPeWNSNV9VeHRzZkU5bDhxOFk5SmRrWWw4NWlvZWpCWHpOU2pmZU1ldzRaeFlBS0tkN3FITWZJb3dxczVDOWZIbXRqb3dieTM3Q1NCdTNNRlB5ZUs2bC1HWDYzQU85NjAzalAxNDFMYV83MnFuTEx5MGRqX3M3R096bmQ?oc=5",
+   "title": "Фейковые чеки: о новом способе мошенничества с приложениями банков предупреждает полиция",
+   "ts": "2026-12-05T07:20:37.712955+00:00",
+   "date": "2026-12-05",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -2090,11 +2124,23 @@
    "text": "⚡ <b>Молния · 🇮🇹 Италия</b>\n\n📧 <b>«Полиция» просит данные гостей — это обман</b>\n📩 В письме сказано, что идёт проверка поддельных паспортов. Просят прислать данные гостей за 72 часа. Ответить нужно за 12 часов.\n❌ Адрес почты похож на настоящий. В письме есть печати и логотипы. Но пишет чужой человек.\n✅ Не отвечай на письмо. Найди номер ведомства на официальном сайте и позвони сам.\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYzFRakJuZlpFbkh2aFBGUUxSdzh0cjhBRHpaTllJMENWcUYwbVFmXzV6cFhFMTIwWmU2bUxDYXNxRjdDRGpRbHBVQ01IeVZqdkIzbVdoUUJtOHdmVTlpaDhwQlFKS1R0OHFWMk5iOHJ0LUV3SUpIZWloWXVuUjV4U1hjRXgwZVZZLWxUYW1oeHRra3NPa21MVFRxV011eV8xNjY4MmI2VXBjTXFPQ0k1ZlJkU0NCV3VSWGdSSnlhOUdlSEZDYmFvX0UyTmpTdTc4WEJvazNTNUlhWWM?oc=5\">Fanpage</a>\n\n#звонок_из_банка #Италия",
    "format": "flash",
    "message_id": 78
+  },
+  {
+   "id": "20261205-132037",
+   "ts": "2026-12-05T07:20:37.713024+00:00",
+   "category": "CIS",
+   "title": "Антон Немкин предупредил о новой схеме мошенничества с электронными дневниками школьников",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXdQOEVXTmtlSmctS25qOHY2OFBNYWswWDhuMHJjelJRTHNuN0RDcGlFOGU1SUNlbktMNjdQZGM2NnlTd3NBbGFaS0s5Ti1Oa1Fzd3lhVVQ3Y2RjMHBjVW0tdHpESC1kTkhSU2JvdXBteFkzWGxFaC1PZU1Tc0VsSmtBenU1UkxtOXhaZFp5bGtPTlNPUXNUd0x4QUhsdjh2Nlh3cEJtZFQ3YXJvNjVEcHdsNlZwY05KX0E?oc=5",
+   "scheme": "phishing",
+   "country": "Россия",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n📱 <b>«Обновите электронный дневник» — это обман</b>\n\n<b>Что случилось:</b> Родителям школьников звонят или пишут люди, которые называют себя сотрудниками школы или техподдержки. Они просят обновить данные, привязать номер или активировать учётную запись. Так они выманивают коды из SMS или ведут на поддельную страницу входа в Госуслуги.\n\n<b>Что пишут:</b> «Здравствуйте, это школа. Нужно срочно обновить электронный дневник вашего ребёнка. Назовите код из SMS или перейдите по ссылке.»\n\n<b>В чём подвох:</b> Родители доверяют школе и хотят быстро решить проблему. На поддельной странице логин и пароль попадают к обманщикам. Потом они получают доступ к Госуслугам и банковским приложениям. Могут позвонить снова — уже как «полиция» или «банк».\n\n<b>Как узнать обман:</b>\n❌ Школа просит код из SMS\n❌ Присылают ссылку для входа в Госуслуги\n❌ Торопят: «срочно обновить данные»\n\n<b>Что делать:</b>\n✅ Прекрати разговор и не называй коды\n✅ Позвони в школу по официальному номеру\n✅ Заходи в дневник только привычным способом\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXdQOEVXTmtlSmctS25qOHY2OFBNYWswWDhuMHJjelJRTHNuN0RDcGlFOGU1SUNlbktMNjdQZGM2NnlTd3NBbGFaS0s5Ti1Oa1Fzd3lhVVQ3Y2RjMHBjVW0tdHpESC1kTkhSU2JvdXBteFkzWGxFaC1PZU1Tc0VsSmtBenU1UkxtOXhaZFp5bGtPTlNPUXNUd0x4QUhsdjh2Nlh3cEJtZFQ3YXJvNjVEcHdsNlZwY05KX0E?oc=5\">Урал-пресс-информ</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n🤝 Перешли другу, который сначала жмёт на ссылку, а потом думает\n\n#фишинг #Россия",
+   "format": "full",
+   "message_id": 79
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
- "share_idx": 4,
+ "rule_idx": 3,
+ "share_idx": 5,
  "featured_day": "2026-11-30",
  "for_day": "2026-W49-1"
 }
