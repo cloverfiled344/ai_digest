@@ -2061,6 +2061,80 @@
    "date": "2026-12-06",
    "category": "WORLD",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQekdpSTBBM3NkakVFT3NfdUdpcHNqNnhFTGduRUpVNWhRdVB5dm1vbWxZbGVmNm52d3ZwQjFJdm9kcjJkVF91YVE1UnBqRDlKdlhRME5PLTRGT2ZheUg1RFZGWHhydGN6VzhLRG01Sm5JclNNbWF5c0xJQ2JyOUhYWUxlaDVCWDVSTDJuQU5oVE96NTdOTDM0MU1WcTBPZTlwLVhkY0dJY2E3U2hnUzJMNTRmZzY4T196OEZILXBqV1BIZXc3Y3JIcEVPZXU2RWdhVUFrb3B0UQ?oc=5",
+   "title": "Мошенники обещают россиянам аннулировать штрафы ГИБДД: юрист предупредила о новой схеме обмана",
+   "ts": "2026-12-06T07:19:15.441887+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "prepayment",
+   "country": "Россия"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVG44TGxFYnY0Tk1GRm9pWDNZSXJZaDVmcl9uM1U4V3hhMHpwOGZIRmw1QkxHT25mNjBZcy1qb0l6eVZpZVY5WTNfLTJ6WVZKWFVfa2ZKb2Flek9fNzBxZjV6Y1lzWkdOTUZtVjlxMHc5bHQxOHdKcGdKaHY3em54czJTN19vV1k1V3RSbWN2VExtWXE3bHNhUko2ZlNIOHJROXBWTHFTSXNWSldoWHlBWUFrT1ZIc3ZuUXRiUndnMndDT3NyUGc?oc=5",
+   "title": "Мошенники под видом сотрудников поликлиник пытаются завладеть биометрическими данными казахстанцев",
+   "ts": "2026-12-06T07:19:15.441887+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVG44TGxFYnY0Tk1GRm9pWDNZSXJZaDVmcl9uM1U4V3hhMHpwOGZIRmw1QkxHT25mNjBZcy1qb0l6eVZpZVY5WTNfLTJ6WVZKWFVfa2ZKb2Flek9fNzBxZjV6Y1lzWkdOTUZtVjlxMHc5bHQxOHdKcGdKaHY3em54czJTN19vV1k1V3RSbWN2VExtWXE3bHNhUko2ZlNIOHJROXBWTHFTSXNWSldoWHlBWUFrT1ZIc3ZuUXRiUndnMndDT3NyUGc?oc=5",
+   "title": "Мошенники под видом сотрудников поликлиник пытаются завладеть биометрическими данными казахстанцев",
+   "ts": "2026-12-06T07:19:15.441887+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS2hpYVJsaGxoN0ZIcXpCcklGVTd2blM0V212enpZc2RnOGpsYzRzakRSeEpLM08xcWthR19QNUN6Mnctel85dmlRZnNod05SZEs3aE84REF6Rm1ubllNVmktemxkUUhPZV8wbFJTMldrWHZMMUhER2xLZ181d2hNV1MtVENlVnRFZ0llR3VwcG1sSGtXWDh1X3YzZUpqQTctRXplUnhPcFBBWC1xaXo2ag?oc=5",
+   "title": "Звонки из поликлиники: в одном из регионов предупредили о новой уловке мошенников",
+   "ts": "2026-12-06T07:19:15.441887+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GV2pUMEY5MktVOXBPRDVKb1BqME1UNVdzdXhpU3FodW5uUnA1bXBMcTk4dTlpMmZ2cWtzakdpSFRhZHVrMG5XVDI0cURpc3NoMTd2ZE5uWl94Sl81bkJjcGJBZEh1OFE0NTN5eXRmOGJ1TW8?oc=5",
+   "title": "ДП ВКО предупреждает о новом виде мошенничества – о звонках из «поликлиники»",
+   "ts": "2026-12-06T07:19:15.441887+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS0EzWGp0bGxZelY2Um1Pb0ExQTJubkxwakt1ZFVKUlZuS0t1eXg1SFpVZG8xdHBzcFoxMnpqVWNHMWRhUzd5THRZU3I5RXB4VDY3MVN6aTcyZnp3emFsVjgwbjUxMG9Dd3QxZHVtbUUwcEQ1UU1SLS1tOV9jd1FjbXhueVhpOTBjLTJvVkRtd19LMWxvdkxab3lNVHV1WUZu?oc=5",
+   "title": "Мошенники начали обманывать автомобилистов от имени БАКАД",
+   "ts": "2026-12-06T07:19:15.441887+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlNGY2OVNKaTBvYndlcmRpVXdvcFItclhOMTJtOEF1ZGpUaXRLTVJ6Qm53ZkVfdGtYWW5OYnVWVTJSSm9pNW0zNXhDQnduVVZIUlNvSTYxZUgtVjZ1MG5OcUtwbVBWSmU2NW5rWUprYw?oc=5",
+   "title": "БАКАД: водителей обманывают фейковыми ссылками на оплату проезда",
+   "ts": "2026-12-06T07:19:15.441887+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLWpzTXJsRk1RdkRYMEQ1eXhWLUdhWUpCYm9LNU1panpXM0Y0anpTdDJKMDZiOFk0Z2tjc2xhYk9CbmdFTzB2M1RTVjd5NDFFZnhsT21QN2N6eFpJbWl1SnNmc3Y1ME9GeXhsUnhBajdCeWc4TkstTlMtcXZ1UDFlTEtPLXo3WmFJcU1xVkF5MlR5eVZ0SWUxVkVGb1FFTk5PdTNJcWtLSU9rYllGTDFQQkVnWWZSQlXSAbwBQVVfeXFMUFRRN2ZCVE9HZXl3d1JMNWNYNEJoMkhVMlRBbXRSdDFHdTA0MDlXaXQ5UEVLSWtIUE5kOW8xamh2MHdCeTQyV2ZJQWNLWHpLTmpPSV9PRDQzNHRlcEFOVkd3VDFva2J6U19PVTNIeXRLd0JwVVMzRFl3X3lobWViSnZVaVl1STZ3emtNZnFod1N3OU9XUDJTTWFYcEVFSUt1c0FDcWxVaGxUNUg1R3RJejloemdPMU5uSEpPUkk?oc=5",
+   "title": "Водителей предупредили о новой схеме мошенников с оплатой проезда по БАКАД",
+   "ts": "2026-12-06T07:19:15.441887+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLWpzTXJsRk1RdkRYMEQ1eXhWLUdhWUpCYm9LNU1panpXM0Y0anpTdDJKMDZiOFk0Z2tjc2xhYk9CbmdFTzB2M1RTVjd5NDFFZnhsT21QN2N6eFpJbWl1SnNmc3Y1ME9GeXhsUnhBajdCeWc4TkstTlMtcXZ1UDFlTEtPLXo3WmFJcU1xVkF5MlR5eVZ0SWUxVkVGb1FFTk5PdTNJcWtLSU9rYllGTDFQQkVnWWZSQlXSAbwBQVVfeXFMUFRRN2ZCVE9HZXl3d1JMNWNYNEJoMkhVMlRBbXRSdDFHdTA0MDlXaXQ5UEVLSWtIUE5kOW8xamh2MHdCeTQyV2ZJQWNLWHpLTmpPSV9PRDQzNHRlcEFOVkd3VDFva2J6U19PVTNIeXRLd0JwVVMzRFl3X3lobWViSnZVaVl1STZ3emtNZnFod1N3OU9XUDJTTWFYcEVFSUt1c0FDcWxVaGxUNUg1R3RJejloemdPMU5uSEpPUkk?oc=5",
+   "title": "Водителей предупредили о новой схеме мошенников с оплатой проезда по БАКАД",
+   "ts": "2026-12-06T07:19:15.441887+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -2268,11 +2342,23 @@
    "text": "⚡ <b>Молния · 🇹🇷 Турция, Мерсин</b>\n\n🏍️ <b>Мотоцикл в TikTok за аванс — это обман</b>\n📩 Мотоцикл в рассрочку! Внесите аванс, и мы пришлём его вам\n❌ Берут аванс за товар, которого нет. Потом просят ещё денег на страховку и доставку.\n✅ Не плати аванс незнакомым продавцам из соцсетей — покупай только при встрече.\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNODdQYm5DdDVON3ktdm9QQVFoZ1ZxWHBTalYzT2ZHQ0pSVll3SkR4TXNWVWVqc2tsWWF2cG9vTUVaQy12cURDU20tQ1gxUzFsTnRnZlhuYjZHV0JvRjJxbnE3b3d0QlBEM2I3R0NkQnJGTDZyX0xCTVA0Sm84d3NXTzFrWjFPdGNEak9NSmZYLXhxbE9Sb2VQN0dHbDlaYVlyR2YtQzRnQ2pzYXpBaUFmT2lWVUNzdw?oc=5\">Media.az</a>\n\n#предоплата #Турция",
    "format": "flash",
    "message_id": 81
+  },
+  {
+   "id": "20261206-131915",
+   "ts": "2026-12-06T07:19:15.441934+00:00",
+   "category": "CIS",
+   "title": "Мошенники обещают россиянам аннулировать штрафы ГИБДД: юрист предупредила о новой схеме обмана",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQekdpSTBBM3NkakVFT3NfdUdpcHNqNnhFTGduRUpVNWhRdVB5dm1vbWxZbGVmNm52d3ZwQjFJdm9kcjJkVF91YVE1UnBqRDlKdlhRME5PLTRGT2ZheUg1RFZGWHhydGN6VzhLRG01Sm5JclNNbWF5c0xJQ2JyOUhYWUxlaDVCWDVSTDJuQU5oVE96NTdOTDM0MU1WcTBPZTlwLVhkY0dJY2E3U2hnUzJMNTRmZzY4T196OEZILXBqV1BIZXc3Y3JIcEVPZXU2RWdhVUFrb3B0UQ?oc=5",
+   "scheme": "prepayment",
+   "country": "Россия",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n🚗 <b>«Отменим штраф ГИБДД за деньги» — это обман</b>\n\n<b>Что случилось:</b> В России водителям стали предлагать платную помощь: якобы можно отменить уже выписанный штраф ГИБДД. Обещают стопроцентный результат. Когда человек переводит деньги, «помощники» пропадают, а штраф остаётся.\n\n<b>Что пишут:</b> «Мы аннулируем твой штраф, результат гарантируем. Переведи оплату за услугу, и всё решим без официальных процедур.»\n\n<b>В чём подвох:</b> Штраф нельзя «убрать» за деньги через знакомых. Отменить его можно только по закону: через обжалование. Кто обещает связи в ГИБДД, просто забирает твои деньги.\n\n<b>Как узнать обман:</b>\n❌ Обещают стопроцентный результат\n❌ Говорят про связи в ГИБДД\n❌ Просят деньги вперёд\n\n<b>Что делать:</b>\n✅ Не переводи деньги тем, кто обещает «убрать» штраф\n✅ Проверь штраф на официальном сайте госуслуг\n✅ Хочешь оспорить штраф — иди к настоящему юристу\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQekdpSTBBM3NkakVFT3NfdUdpcHNqNnhFTGduRUpVNWhRdVB5dm1vbWxZbGVmNm52d3ZwQjFJdm9kcjJkVF91YVE1UnBqRDlKdlhRME5PLTRGT2ZheUg1RFZGWHhydGN6VzhLRG01Sm5JclNNbWF5c0xJQ2JyOUhYWUxlaDVCWDVSTDJuQU5oVE96NTdOTDM0MU1WcTBPZTlwLVhkY0dJY2E3U2hnUzJMNTRmZzY4T196OEZILXBqV1BIZXc3Y3JIcEVPZXU2RWdhVUFrb3B0UQ?oc=5\">Клопс</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n👨‍👩‍👧 Расскажи своим: кто предупреждён, тот защищён\n\n#предоплата #Россия",
+   "format": "full",
+   "message_id": 82
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 1,
- "share_idx": 6,
+ "rule_idx": 2,
+ "share_idx": 7,
  "featured_day": "2026-12-05",
  "for_day": "2026-W49-1"
 }
