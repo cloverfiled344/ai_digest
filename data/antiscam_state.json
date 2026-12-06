@@ -2135,6 +2135,72 @@
    "date": "2026-12-06",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURMYS1KYV9IMktGeVJaSnA5YWM3ampMWlhHQkxkSS1EWWt2MUlkZk4tZ2lUenFqZW91OF9GWFZDMGRFT3BmMFMxMjFHV19oVzFSTWVlTEJIM0I2bkFJUXJwckRrVkE4NV9JUklKX0VLbEJ6ZjhjYTg5ZjZqUzNzN3UycTJibEFZUTdoeUVBZ2Qza09HYW1iTVZR?oc=5",
+   "title": "Мошенники рассылают казахстанцам фейковые счета за проезд по БАКАД",
+   "ts": "2026-12-06T12:18:32.393890+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "Казахстан",
+   "shot": {
+    "contact": "БАКАД",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Вы не оплатили проезд по БАКАД. Есть долг."
+     },
+     {
+      "from": "them",
+      "text": "Оплатите по QR-коду или ссылке из сообщения."
+     },
+     {
+      "from": "them",
+      "text": "Срочно, иначе долг вырастет!"
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Выдуманный долг"
+     },
+     {
+      "msg": 1,
+      "text": "QR-код для оплаты"
+     },
+     {
+      "msg": 2,
+      "text": "Давят срочностью"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURMYS1KYV9IMktGeVJaSnA5YWM3ampMWlhHQkxkSS1EWWt2MUlkZk4tZ2lUenFqZW91OF9GWFZDMGRFT3BmMFMxMjFHV19oVzFSTWVlTEJIM0I2bkFJUXJwckRrVkE4NV9JUklKX0VLbEJ6ZjhjYTg5ZjZqUzNzN3UycTJibEFZUTdoeUVBZ2Qza09HYW1iTVZR?oc=5",
+   "title": "Мошенники рассылают казахстанцам фейковые счета за проезд по БАКАД",
+   "ts": "2026-12-06T12:18:32.393890+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2dWS3ozMUVUMzRwSW5GLXZvLWtpSGhSdzduY0FKODRxa01Ock5rLW5SaHh5MWhWX3lqNWd1SXIwV19OSG5mWWhNdjQ1X3lZNGRDbExSYnVidV9jRG9YVGJLOThrdHdnMzVETVlsbjhwdFNtUFJacy04VGZUbWRVQ1pjakd0c29YeHRGN0xOSzFGeGlIdE1yQjdsM1FmemxYSjRTQngzQmYxU2M?oc=5",
+   "title": "Казахстанцев предупредили о мошеннических схемах для оплаты проезда по БАКАД",
+   "ts": "2026-12-06T12:18:32.393890+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONmpwY2dudk1sQzRhYThxZUloYm02NjZLVzJVVTBEMXJGdmp5azZoMFBrVE9UM0p6VDU4VnZaSV9XVndaaEhGUUU5OEdadVNhMW05dWpGdFhXT0dCUjg5V1pSd3FrRmZRSm5qTEs3RUkyT2xKcDJhbVBZNUhZV1ViNEZtRl9ELWJHZjVRcWkydmYyNVpIUXZVN0VWMHk3RUNRXzBz0gGoAUFVX3lxTE16ZnQ2alRhc3pUQ0VrRzZTWWNSX3Nwc2JscVFNMEVlR1EyaUJNN3pua1V4UXIyRFpRYUVoeWNkU2lOX0M3cEhjejlrUnYyRjJLNnJUZS0wZG9HQ2tlbEZhWjZCYlRLVVliV3BKWGY1TU9RVm1LTTkwbFBxOWJwTkVhTFhWOVhZRkRkenI2V1o5SEdjVVhEd1dscVBiYkdhX3hYOGdadWlfYg?oc=5",
+   "title": "Россиян предупредили о схеме мошенников со службой поддержки мессенджера",
+   "ts": "2026-12-06T12:18:32.393890+00:00",
+   "date": "2026-12-06",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -2354,11 +2420,23 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n🚗 <b>«Отменим штраф ГИБДД за деньги» — это обман</b>\n\n<b>Что случилось:</b> В России водителям стали предлагать платную помощь: якобы можно отменить уже выписанный штраф ГИБДД. Обещают стопроцентный результат. Когда человек переводит деньги, «помощники» пропадают, а штраф остаётся.\n\n<b>Что пишут:</b> «Мы аннулируем твой штраф, результат гарантируем. Переведи оплату за услугу, и всё решим без официальных процедур.»\n\n<b>В чём подвох:</b> Штраф нельзя «убрать» за деньги через знакомых. Отменить его можно только по закону: через обжалование. Кто обещает связи в ГИБДД, просто забирает твои деньги.\n\n<b>Как узнать обман:</b>\n❌ Обещают стопроцентный результат\n❌ Говорят про связи в ГИБДД\n❌ Просят деньги вперёд\n\n<b>Что делать:</b>\n✅ Не переводи деньги тем, кто обещает «убрать» штраф\n✅ Проверь штраф на официальном сайте госуслуг\n✅ Хочешь оспорить штраф — иди к настоящему юристу\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQekdpSTBBM3NkakVFT3NfdUdpcHNqNnhFTGduRUpVNWhRdVB5dm1vbWxZbGVmNm52d3ZwQjFJdm9kcjJkVF91YVE1UnBqRDlKdlhRME5PLTRGT2ZheUg1RFZGWHhydGN6VzhLRG01Sm5JclNNbWF5c0xJQ2JyOUhYWUxlaDVCWDVSTDJuQU5oVE96NTdOTDM0MU1WcTBPZTlwLVhkY0dJY2E3U2hnUzJMNTRmZzY4T196OEZILXBqV1BIZXc3Y3JIcEVPZXU2RWdhVUFrb3B0UQ?oc=5\">Клопс</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n👨‍👩‍👧 Расскажи своим: кто предупреждён, тот защищён\n\n#предоплата #Россия",
    "format": "full",
    "message_id": 82
+  },
+  {
+   "id": "20261206-181832",
+   "ts": "2026-12-06T12:18:32.393942+00:00",
+   "category": "CIS",
+   "title": "Мошенники рассылают казахстанцам фейковые счета за проезд по БАКАД",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURMYS1KYV9IMktGeVJaSnA5YWM3ampMWlhHQkxkSS1EWWt2MUlkZk4tZ2lUenFqZW91OF9GWFZDMGRFT3BmMFMxMjFHV19oVzFSTWVlTEJIM0I2bkFJUXJwckRrVkE4NV9JUklKX0VLbEJ6ZjhjYTg5ZjZqUzNzN3UycTJibEFZUTdoeUVBZ2Qza09HYW1iTVZR?oc=5",
+   "scheme": "phishing",
+   "country": "Казахстан",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n🚗 <b>Шлют счёт за проезд по БАКАД с QR-кодом — это обман</b>\n\n<b>Что пишут:</b> «Вы не оплатили проезд по БАКАД. Оплатите долг по QR-коду или ссылке сегодня.»\n\n<b>В чём подвох:</b> Никакого долга нет, его выдумали. По ссылке или QR-коду откроется поддельный сайт, где просят данные карты. Поддельные письма могут быть даже на фирменном бланке дороги.\n\n<b>Что делать:</b>\n✅ Не сканируй QR-код из SMS\n✅ Плати проезд только в приложении банка\n✅ Сообщи о таком письме: контакт-центр 2277\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURMYS1KYV9IMktGeVJaSnA5YWM3ampMWlhHQkxkSS1EWWt2MUlkZk4tZ2lUenFqZW91OF9GWFZDMGRFT3BmMFMxMjFHV19oVzFSTWVlTEJIM0I2bkFJUXJwckRrVkE4NV9JUklKX0VLbEJ6ZjhjYTg5ZjZqUzNzN3UycTJibEFZUTdoeUVBZ2Qza09HYW1iTVZR?oc=5\">Qumash.kz</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📤 Поделись с коллегами — в рабочих чатах такое тоже ходит\n\n#фишинг #Казахстан",
+   "format": "featured",
+   "message_id": 83
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
- "share_idx": 7,
- "featured_day": "2026-12-05",
+ "rule_idx": 3,
+ "share_idx": 8,
+ "featured_day": "2026-12-06",
  "for_day": "2026-W49-1"
 }
