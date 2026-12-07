@@ -2269,6 +2269,56 @@
    "date": "2026-12-07",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjg3RmdVWjVoSFZlSnM2bTF2S2xzZmhzbkkwSU10b25qNEY0RXNPd0NlbDZYRmVobkhHT19nTmx0bG5iaTlUWWZPZ3hVOEVHUkQwSXo5U2dPOWNuZ2VxREtJS1dDTnFGTDlZT3lneklLOEd2M21zY1lYanVKQXA3bDc5OHpiNHdMR2d0aUNHa1dZY2FKeF80SWpDMmE4RHdaM2ZwZXRiR2FTdTkxMmo5UGNqQ3d0Z1o0b24w?oc=5",
+   "title": "Аферист из Instagram обманул жительницу Ташкента почти на 164 миллиона сумов",
+   "ts": "2026-12-07T13:06:08.364977+00:00",
+   "date": "2026-12-07",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "prepayment",
+   "country": "Узбекистан",
+   "shot": {
+    "contact": "Новый знакомый",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Привет! Я помогу тебе с покупкой, всё решим быстро"
+     },
+     {
+      "from": "them",
+      "text": "Переведи деньги на мою карту, я всё оформлю"
+     },
+     {
+      "from": "them",
+      "text": "Не переживай, мне можно доверять"
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Знакомый из сети"
+     },
+     {
+      "msg": 1,
+      "text": "Деньги на карту"
+     },
+     {
+      "msg": 2,
+      "text": "Просит довериться"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaldTeFVJM3VIMnJ0ZklfaUNPTFV3dTZhNnZlblRBMU1WUmhpdXBKQnJsZEdZVHBRR1U2OHNna0pCMThJNWFmSlR5Q1dGSEN2a0RaSHZtZEFyMUVVQ2o3MlNfQ3lhLTVMQklsX2xBWFFKUmRicjBuMmtwWmt5dlRxNGhxcXRUMnMtQW96ZFBJc2txeXMybmNjUjVsQjhNY3RpTzVFSjJGdnY?oc=5",
+   "title": "О мошенничестве с поддельными банковскими приложениями предупредили в полиции",
+   "ts": "2026-12-07T13:06:08.364977+00:00",
+   "date": "2026-12-07",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -2524,11 +2574,23 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇿 Казахстан, Алматы</b>\n\n💵 <b>Крупная купюра за чай и просьба о сдаче — это обман</b>\n\n<b>Что случилось:</b> В Алматы женщина заказала чай в кафе и заплатила купюрой в 20 тысяч тенге. Получила 10 тысяч сдачи. Потом купила продукты в соседнем магазине и скрылась. Купюра оказалась напечатана на принтере.\n\n<b>Что пишут:</b> «Сделайте чай с сахаром. Я пока схожу в магазин рядом и скоро вернусь за заказом.»\n\n<b>В чём подвох:</b> Фальшивка выглядела как настоящая: на ней были золотистые печати. Женщина сразу уходила, пока продавец не успел присмотреться. Сдачу она получала настоящими деньгами.\n\n<b>Как узнать обман:</b>\n❌ Платит крупной купюрой за дешёвую покупку\n❌ Просит подождать и сразу отходит\n❌ Купюра с печатями, но напечатана на принтере\n\n<b>Что делать:</b>\n✅ Проверяй крупную купюру до выдачи сдачи\n✅ Не отдавай сдачу, пока не рассмотрел деньги\n✅ Сомневаешься — позови старшего и вызови полицию\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRm1KemF6eDkwYkV5SVV1MXZTeDgxUmhvUl9EcHZXMjd2WkFrbFp6YlZwOWhldUhXTG50eTNMbnBRMHhRQzkxSXZmMVhCZ2R4MkZwTDJwQzAweW9wQUxDQWlpMnpybmducWVaSGZZM3pxZFQ1OE1IQWlPR2ZhXzNzWDFIcGx1Z0gxQzZhYmNPQ1h1VzNabTBvZnYxcHRrMTlsSzY5TFNLSGpHRkU?oc=5\">Qumash.kz</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n👀 Знаешь, кому это стоит прочитать? Отправь прямо сейчас\n\n#другие_схемы #Казахстан",
    "format": "full",
    "message_id": 85
+  },
+  {
+   "id": "20261207-190608",
+   "ts": "2026-12-07T13:06:08.365034+00:00",
+   "category": "CIS",
+   "title": "Аферист из Instagram обманул жительницу Ташкента почти на 164 миллиона сумов",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjg3RmdVWjVoSFZlSnM2bTF2S2xzZmhzbkkwSU10b25qNEY0RXNPd0NlbDZYRmVobkhHT19nTmx0bG5iaTlUWWZPZ3hVOEVHUkQwSXo5U2dPOWNuZ2VxREtJS1dDTnFGTDlZT3lneklLOEd2M21zY1lYanVKQXA3bDc5OHpiNHdMR2d0aUNHa1dZY2FKeF80SWpDMmE4RHdaM2ZwZXRiR2FTdTkxMmo5UGNqQ3d0Z1o0b24w?oc=5",
+   "scheme": "prepayment",
+   "country": "Узбекистан",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇺🇿 Узбекистан, Ташкент</b>\n\n💬 <b>Знакомый из Instagram обещает помочь с покупкой — это обман</b>\n\n<b>Что пишут:</b> «Помогу тебе купить нужное имущество. Переведи деньги мне на карту, я всё сделаю.»\n\n<b>В чём подвох:</b> Человек из сети знакомится и входит в доверие. Потом обещает помочь с покупкой и просит перевести деньги на свою карту. Покупки не будет. Так жительница Ташкента отдала почти 164 миллиона сумов.\n\n<b>Что делать:</b>\n✅ Не переводи деньги тому, кого знаешь только по сети\n✅ Не отправляй деньги на личную карту незнакомца\n✅ Расскажи близким о покупке до перевода денег\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjg3RmdVWjVoSFZlSnM2bTF2S2xzZmhzbkkwSU10b25qNEY0RXNPd0NlbDZYRmVobkhHT19nTmx0bG5iaTlUWWZPZ3hVOEVHUkQwSXo5U2dPOWNuZ2VxREtJS1dDTnFGTDlZT3lneklLOEd2M21zY1lYanVKQXA3bDc5OHpiNHdMR2d0aUNHa1dZY2FKeF80SWpDMmE4RHdaM2ZwZXRiR2FTdTkxMmo5UGNqQ3d0Z1o0b24w?oc=5\">Podrobno.uz</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n💡 Сохрани себе и перешли тому, кто доверчивее тебя\n\n#предоплата #Узбекистан",
+   "format": "featured",
+   "message_id": 86
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 1,
- "share_idx": 9,
- "featured_day": "2026-12-06",
+ "rule_idx": 2,
+ "share_idx": 10,
+ "featured_day": "2026-12-07",
  "for_day": "2026-W49-1"
 }
