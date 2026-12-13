@@ -3011,6 +3011,24 @@
    "date": "2026-12-12",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYzVuRHlUQnh2bWp3bExGSW1fLTZQRWZNSEh6OGk0Rm9ocTRPajU2bWczZHAwcWJVZ0VlNzRYM3N3ZWxoUnM0Q3VQZDU0OEN0Sy1HZWdpZ2dURC03a3RCNW4xdGlRdzJQazBhNTJJZUp6MnhTbmZkaF84SHp3eXFCV1RVeDZnTlRoUEpVWV96MHVEZE5WT2gwUDk4Mjd6RlJFRDN5Vk03TEVBX05henRMbmZGVGxvdEx1eWFvRGhuZ2ZiRmZPNFhHTnBEYk5MZjhEd1JNRjc5Ry0?oc=5",
+   "title": "Woman Loses RM860,000 in Phone Scam After Syndicates Impersonate Chinese Police Over Money Laundering Claims",
+   "ts": "2026-12-13T05:55:58.545205+00:00",
+   "date": "2026-12-13",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "bank_call",
+   "country": "Малайзия"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUk5IM1hFbUVNOUtuZ3I5WnFkSHY4cTF2VjU4alp3dmktRDRtYWk2YmVzc0pwRzltUUVFZHdvR2dIV0xDNVFNZ3FpN05BXzNvRkNLcHI4RlFyTlZWQ0pSUDFHVExUT3VqemZGcDRZZmVhc2dtRy1Ld1gwSV9QeDkwcGk5VlVYYTFaNmJkeFBOT3dsWlZRWUxNeVRxcWdQY0ZPeldDS3VTNFVTSG1Ocml3VXo2aHhTSUt1VEpSdE40MnRYUVJCbHlpalF0ZWZkd1luU3pPeDMycmtVdTBBTFRLTmptYVlhMzFnZzN1Vl9mTjVOY3ZnaEZXR9IB_gFBVV95cUxPOTRoamNkaFpNSjRTOFFMZzh2dnNJVkxVOVI3RkVKWU5FQkFZOE5vT0xlVkNIRWFBb0Y2UDQ5UDBJYXlSaGZibU5qTExzZWF5ZW12eENSSTc3OXdaeXJBdXhFcVU4ekM1UjRnN0lQV2pUWFY4eXFIeGpkSXBOS29ydjhrQ1QzdExydi1LWEI3dE9wbHl6S3hwSHNhZEREeEhwSUo1bXNqRzRTczZyQ2w4U2gwME9OdUEtY1c5UDZUeExzdTc4a0pBQjl6MlRTOUlpNGNVMXNhc0lmVkRERWlzR0pTZTlFaE05OS1oWnJOaERFLWhZQ2JhcWF6dzVCZw?oc=5",
+   "title": "Woman loses RM860,000 in phone scam after syndicates impersonate Chinese police over money laundering claims",
+   "ts": "2026-12-13T05:55:58.545205+00:00",
+   "date": "2026-12-13",
+   "category": "WORLD",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -3398,10 +3416,22 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇬 Кыргызстан, Бишкек</b>\n\n📱 <b>Звонок от «госоргана» или оператора — это обман</b>\n\n<b>Что случилось:</b> В Бишкеке милиция нашла квартиру с оборудованием для обманных звонков. Задержаны двое подозреваемых. Одна жительница столицы лишилась более 4 млн сомов после звонка от «сотрудников госорганов».\n\n<b>Что пишут:</b> «Мы из ГКНБ, МВД или банка. Ваши деньги в опасности, действуйте так, как мы скажем.»\n\n<b>В чём подвох:</b> Оборудование прячет номер звонящего и делает его похожим на местный. Мошенники представляются операторами связи, «Тундуком», силовиками, Нацбанком. С помощью оборудования сделали более 25 тысяч звонков.\n\n<b>Как узнать обман:</b>\n❌ Звонят от имени силовиков, банка или оператора\n❌ Просят личные данные\n❌ Просят перевести деньги на другой счёт\n\n<b>Что делать:</b>\n✅ Положи трубку и не продолжай разговор\n✅ Перезвони в организацию по номеру с её официального сайта\n✅ Не переводи деньги и не называй личные данные\n\n📰 Источник: <a href=\"https://kaktus.media/doc/558386_v_bishkeke_obnaryjili_fabriky_telefonnyh_moshennikov_video.html\">Kaktus.media</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n🙌 Перешли тому, кто всегда берёт трубку с незнакомых номеров\n\n#звонок_из_банка #Кыргызстан",
    "format": "full",
    "message_id": 96
+  },
+  {
+   "id": "20261213-115558",
+   "ts": "2026-12-13T05:55:58.545270+00:00",
+   "category": "WORLD",
+   "title": "Woman Loses RM860,000 in Phone Scam After Syndicates Impersonate Chinese Police Over Money Laundering Claims",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYzVuRHlUQnh2bWp3bExGSW1fLTZQRWZNSEh6OGk0Rm9ocTRPajU2bWczZHAwcWJVZ0VlNzRYM3N3ZWxoUnM0Q3VQZDU0OEN0Sy1HZWdpZ2dURC03a3RCNW4xdGlRdzJQazBhNTJJZUp6MnhTbmZkaF84SHp3eXFCV1RVeDZnTlRoUEpVWV96MHVEZE5WT2gwUDk4Mjd6RlJFRDN5Vk03TEVBX05henRMbmZGVGxvdEx1eWFvRGhuZ2ZiRmZPNFhHTnBEYk5MZjhEd1JNRjc5Ry0?oc=5",
+   "scheme": "bank_call",
+   "country": "Малайзия",
+   "text": "⚡ <b>Молния · 🇲🇾 Малайзия, Тайпинг</b>\n\n📞 <b>«Полиция» грозит арестом и просит наличные — обман</b>\n📩 Вы замешаны в отмывании денег. Снимите наличные для проверки, иначе вас арестуют\n❌ Пугают арестом и заставляют снять деньги «для проверки», а потом забирают наличные.\n✅ Положи трубку и сам позвони в полицию: настоящие полицейские наличные не забирают.\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYzVuRHlUQnh2bWp3bExGSW1fLTZQRWZNSEh6OGk0Rm9ocTRPajU2bWczZHAwcWJVZ0VlNzRYM3N3ZWxoUnM0Q3VQZDU0OEN0Sy1HZWdpZ2dURC03a3RCNW4xdGlRdzJQazBhNTJJZUp6MnhTbmZkaF84SHp3eXFCV1RVeDZnTlRoUEpVWV96MHVEZE5WT2gwUDk4Mjd6RlJFRDN5Vk03TEVBX05henRMbmZGVGxvdEx1eWFvRGhuZ2ZiRmZPNFhHTnBEYk5MZjhEd1JNRjc5Ry0?oc=5\">Malaysia-China Insight</a>\n\n#звонок_из_банка #Малайзия",
+   "format": "flash",
+   "message_id": 97
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 4,
+ "rule_idx": 1,
  "share_idx": 15,
  "featured_day": "2026-12-07",
  "for_day": "2026-W49-1"
