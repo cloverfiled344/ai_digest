@@ -3029,6 +3029,32 @@
    "date": "2026-12-13",
    "category": "WORLD",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2JFRm5OVGFIZGNkR3VqbEYtaldDRlNWaGRxcjA3UXAwTVR2YnpjT0lIbUlIelg0VEU5cTlScGFQVUduLWpmdS1jcWE1bUV5TlV5U0UxTWtHMGpCSVhyZThnck1fTGw2bFdyYzUyQ2g2SmpaM2FCV1hSUXA5VWZiUTJBU2RvMEhIYVpUYmF3?oc=5",
+   "title": "МВД Узбекистана: мошенники требуют предоплату за пиротехнику онлайн",
+   "ts": "2026-12-13T07:19:29.405297+00:00",
+   "date": "2026-12-13",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "prepayment",
+   "country": "Узбекистан"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUTVIN05sVFJZMzBHNkhScGgxVTRiNzlqVVdsTlYzN3Q3M1ppUS1uU0oyelFTNUZyak9iRjVNMlZTQm9hSExKcnpUc1VLR3BIWm16a01WUWZlN2Z0dlltRkNCUl9walprWEdHVnc4LUtGcHZOVXJmN1p4bEV3cktBS2xoZ2xNMUdNb1FNNlotZEk3U3NWcjRScXBaUGp3N2QtSjYzZVhIUDN3a3JT0gGyAUFVX3lxTE9SZ2trYWU5S01YbTd6SC00NnJWTTZaOVg2Wm00c1l3U2JOejZ6enQ1UURVZExfZUV2WHBidWdHdGgtaWlsUUtzZXNiSFJheWxPNFRrQmp2LTJ2TWdGX281Ni1reVlQR1Nxc2wyNzlibU1jSkJBVGc5ckVBZkhfUFB5dWVfd0tlbGRRSFpEUWRVRWtBWkdaMU00Sk0tdlNneU8zUWxjeEhNOVpxOHVOUUlzbUE?oc=5",
+   "title": "МВД предупредило казахстанцев о мошенниках перед Новым годом",
+   "ts": "2026-12-13T07:19:29.405297+00:00",
+   "date": "2026-12-13",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1E2NDFxVmxNQmg3MGVaeThYR3drV2J0SzBTRUpVZVpnZFd5ZFo2S1p0aWd5RlJxQ00tUzNFZk5wRzVFc0xxS2RDWHRfcDFwenFBMUlqUldQem5ndUxsWURlVjQ5MU51NGRhb3NxMVhRUEVVWjdfT082ZHpZTlc5ajFyN3AyYXF0SW56c0xTLVAtNUU?oc=5",
+   "title": "Мошенники решили встретить Новый год за счет казахстанцев",
+   "ts": "2026-12-13T07:19:29.405297+00:00",
+   "date": "2026-12-13",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -3428,11 +3454,23 @@
    "text": "⚡ <b>Молния · 🇲🇾 Малайзия, Тайпинг</b>\n\n📞 <b>«Полиция» грозит арестом и просит наличные — обман</b>\n📩 Вы замешаны в отмывании денег. Снимите наличные для проверки, иначе вас арестуют\n❌ Пугают арестом и заставляют снять деньги «для проверки», а потом забирают наличные.\n✅ Положи трубку и сам позвони в полицию: настоящие полицейские наличные не забирают.\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYzVuRHlUQnh2bWp3bExGSW1fLTZQRWZNSEh6OGk0Rm9ocTRPajU2bWczZHAwcWJVZ0VlNzRYM3N3ZWxoUnM0Q3VQZDU0OEN0Sy1HZWdpZ2dURC03a3RCNW4xdGlRdzJQazBhNTJJZUp6MnhTbmZkaF84SHp3eXFCV1RVeDZnTlRoUEpVWV96MHVEZE5WT2gwUDk4Mjd6RlJFRDN5Vk03TEVBX05henRMbmZGVGxvdEx1eWFvRGhuZ2ZiRmZPNFhHTnBEYk5MZjhEd1JNRjc5Ry0?oc=5\">Malaysia-China Insight</a>\n\n#звонок_из_банка #Малайзия",
    "format": "flash",
    "message_id": 97
+  },
+  {
+   "id": "20261213-131929",
+   "ts": "2026-12-13T07:19:29.405352+00:00",
+   "category": "CIS",
+   "title": "МВД Узбекистана: мошенники требуют предоплату за пиротехнику онлайн",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2JFRm5OVGFIZGNkR3VqbEYtaldDRlNWaGRxcjA3UXAwTVR2YnpjT0lIbUlIelg0VEU5cTlScGFQVUduLWpmdS1jcWE1bUV5TlV5U0UxTWtHMGpCSVhyZThnck1fTGw2bFdyYzUyQ2g2SmpaM2FCV1hSUXA5VWZiUTJBU2RvMEhIYVpUYmF3?oc=5",
+   "scheme": "prepayment",
+   "country": "Узбекистан",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇺🇿 Узбекистан</b>\n\n🎆 <b>Салют по низкой цене с предоплатой — это обман</b>\n\n<b>Что случилось:</b> Перед Новым годом в Узбекистане стало больше обманов при продаже салютов и петард. Объявления висят в соцсетях и на торговых площадках. МВД привело пример: просили предоплату 350 000 сум, а потом продавец пропал.\n\n<b>Что пишут:</b> «Салют продаю дёшево! Переведи предоплату, и я всё отправлю. Товара мало, решай быстрее.»\n\n<b>В чём подвох:</b> Цена в объявлении сильно ниже обычной, поэтому хочется купить быстро. Ты переводишь деньги заранее. Получив их, продавец перестаёт отвечать, а товара нет.\n\n<b>Как узнать обман:</b>\n❌ Цена намного ниже обычной\n❌ Просят предоплату до получения товара\n❌ Объявление в соцсети или на доске\n\n<b>Что делать:</b>\n✅ Не переводи предоплату незнакомому продавцу\n✅ Не верь слишком низкой цене\n✅ Если обманули, звони по номеру 102\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2JFRm5OVGFIZGNkR3VqbEYtaldDRlNWaGRxcjA3UXAwTVR2YnpjT0lIbUlIelg0VEU5cTlScGFQVUduLWpmdS1jcWE1bUV5TlV5U0UxTWtHMGpCSVhyZThnck1fTGw2bFdyYzUyQ2g2SmpaM2FCV1hSUXA5VWZiUTJBU2RvMEhIYVpUYmF3?oc=5\">https://jurisora.ru/</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n👇 Перешли родителям — пусть тоже знают\n\n#предоплата #Узбекистан",
+   "format": "full",
+   "message_id": 98
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 1,
- "share_idx": 15,
+ "rule_idx": 2,
+ "share_idx": 1,
  "featured_day": "2026-12-07",
  "for_day": "2026-W49-1"
 }
