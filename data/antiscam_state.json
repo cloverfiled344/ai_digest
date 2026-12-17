@@ -3379,6 +3379,256 @@
    "date": "2026-12-17",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWJhd3BaalI2NlZhOVc1TTY4T19JMldrbjJlTjZaZnZuYURKd01FMl8yZktraEhyQUFKalVsdDRGODBRdmlXY1l6MDAyV0F0X3h5akJELUswUGJKeHNpaFhKeFRPLWpzYmFJclY1NlpfdUItYXlzSVZFNkFmLTVlTVUtVEEycjNhZEJlN2l6LTk5M2RO?oc=5",
+   "title": "В Беларуси аферисты рассылают фишинговые уведомления о выигрышах и выманивают деньги",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "Беларусь",
+   "shot": {
+    "contact": "Розыгрыш призов",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Поздравляем! Вы выиграли 300 BYN за опрос"
+     },
+     {
+      "from": "them",
+      "text": "Чтобы забрать приз, оплатите небольшую пошлину"
+     },
+     {
+      "from": "them",
+      "text": "Введите номер телефона и код из SMS"
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Выигрыш без участия"
+     },
+     {
+      "msg": 1,
+      "text": "Просят заплатить"
+     },
+     {
+      "msg": 2,
+      "text": "Просят код из SMS"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2Itb1Z4NkxBbWRONXJZenJWX3JsWGpUdlVsTmFrdm9FSE5jMDRZRW5BZkt0UTd3TXd0MXhCOFBUTklycTc0S3VWYkVmOVlfbl9YZmRSVExPTlBtZTRkMVBMN0RManl1ZllWXzQ3ZDk5U1FFcWMxNTRydklGdG5CVW1qUDMtNmhpdXVEOUJDdGZqcGpDbE45ekxOVV90bVdQNnRmcFZqYUJ3a3Jr?oc=5",
+   "title": "Новая схема мошенничества сделает человека дроппером без его ведома - МВД Казахстана.",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2Itb1Z4NkxBbWRONXJZenJWX3JsWGpUdlVsTmFrdm9FSE5jMDRZRW5BZkt0UTd3TXd0MXhCOFBUTklycTc0S3VWYkVmOVlfbl9YZmRSVExPTlBtZTRkMVBMN0RManl1ZllWXzQ3ZDk5U1FFcWMxNTRydklGdG5CVW1qUDMtNmhpdXVEOUJDdGZqcGpDbE45ekxOVV90bVdQNnRmcFZqYUJ3a3Jr?oc=5",
+   "title": "Новая схема мошенничества сделает человека дроппером без его ведома - МВД Казахстана.",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2Itb1Z4NkxBbWRONXJZenJWX3JsWGpUdlVsTmFrdm9FSE5jMDRZRW5BZkt0UTd3TXd0MXhCOFBUTklycTc0S3VWYkVmOVlfbl9YZmRSVExPTlBtZTRkMVBMN0RManl1ZllWXzQ3ZDk5U1FFcWMxNTRydklGdG5CVW1qUDMtNmhpdXVEOUJDdGZqcGpDbE45ekxOVV90bVdQNnRmcFZqYUJ3a3Jr?oc=5",
+   "title": "Новая схема мошенничества сделает человека дроппером без его ведома - МВД Казахстана.",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmpqVFZ4cTV4Yk1xSE1VOHVhelNtQk5RV0VtVmlvQXlBOWdldTA1dHp1eEFHSlFrM1JiRE0xS2o1ZHBlV2NfY1NFWDBlQWo0QWtheTVkcUNndFlkNV85NE9KalVpMHg0cXR1Q1k4dG1aa2dhTkh3S0pFWkhsWnJNNU83WHYxU25tRzlXSGZQZWc2VzFhZnRJcG04U1dpYlJ1VURWYUx3QjM1V3BvVWRGM3l3bWcydw?oc=5",
+   "title": "Мошенники придумали, как использовать доброту казахстанцев в преступных схемах",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jOXF6NC1uVE41cFNzLU05cng3b21sMU1TSlYwMXF1cUFISEVTa29TejJSbDVzc1JEb3ZFOFBIVmdObHA2WUc1Z0xXclRPektKdHpzT2stX19pSHJyZDl6dDhhOHNIcTMyMlR4dE51U2ZyckdPY1Vwb0dVNGlNY2M?oc=5",
+   "title": "Мошенники в Казахстане просят принести еду в больницу: в чём подвох",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jOXF6NC1uVE41cFNzLU05cng3b21sMU1TSlYwMXF1cUFISEVTa29TejJSbDVzc1JEb3ZFOFBIVmdObHA2WUc1Z0xXclRPektKdHpzT2stX19pSHJyZDl6dDhhOHNIcTMyMlR4dE51U2ZyckdPY1Vwb0dVNGlNY2M?oc=5",
+   "title": "Мошенники в Казахстане просят принести еду в больницу: в чём подвох",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmJMYVpia0o1QTFrakdjNUFKb0dTamhWanVIZHRsVHRjZTJGdkZCNUhDMHVicnRtVUpndExfbHBvQzVES09OdHhWV2NqbXBTMXJUTTRwdnBuaTgwX3NQSFh2MV9ISVhGWFZRNkRzWDJwVVNJUVBzYmJGMVZmcnJBWGxJenU1Y0IxWUZfNk1vOVRKeTZxU1I3RUpDYUlBcG13VkRIWHBsaS1WdFNGdVVocFRDTGtKTTRGeFUyald0cWk?oc=5",
+   "title": "Мошенники играют на сочувствии: казахстанцев предупреждают об опасных просьбах",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVZVckpNV0FUT1ItM2xtTGN2SlJUYTNWRXZXZ3haTXlveW90cWVUTFIySEtCZUp1ZWlsOElZbVkzZVpWcWl4bFBiTGJrVmlNb3NUdTRPV1ZKMVhOazNyUEFuVkV6ekZJZ2VWeXMza1Rra2NtRElMRWkyd1lENnExS0t5aEpKREpIX1R1MjRxaFEyV0c3RVl4R3QxSkI3VjVFUnMtdmJHMGQzb2VnM0tr?oc=5",
+   "title": "Просьба купить еду для больного может оказаться новой схемой мошенничества",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVZVckpNV0FUT1ItM2xtTGN2SlJUYTNWRXZXZ3haTXlveW90cWVUTFIySEtCZUp1ZWlsOElZbVkzZVpWcWl4bFBiTGJrVmlNb3NUdTRPV1ZKMVhOazNyUEFuVkV6ekZJZ2VWeXMza1Rra2NtRElMRWkyd1lENnExS0t5aEpKREpIX1R1MjRxaFEyV0c3RVl4R3QxSkI3VjVFUnMtdmJHMGQzb2VnM0tr?oc=5",
+   "title": "Просьба купить еду для больного может оказаться новой схемой мошенничества",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV3RMRERqWng1cnJNd0lxMnFOb3JMY1pQRmdCcG5WemljY0FONkhiQ3kxam9ROFVDNng2YVRRRUwtVEMwWDI2ZTlvSTR6R3ppNWQ1Ujg2WWE2c2FVUV9zc3RrUHNsUTh1RTl5cU1DNjY1OG8wTW56RGdLSFBBWmhLc1JTalp0Rmp6dk5sN2FDR0FoaUU?oc=5",
+   "title": "Просьба помочь больному: полиция раскрыла новую схему мошенничества",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV3RMRERqWng1cnJNd0lxMnFOb3JMY1pQRmdCcG5WemljY0FONkhiQ3kxam9ROFVDNng2YVRRRUwtVEMwWDI2ZTlvSTR6R3ppNWQ1Ujg2WWE2c2FVUV9zc3RrUHNsUTh1RTl5cU1DNjY1OG8wTW56RGdLSFBBWmhLc1JTalp0Rmp6dk5sN2FDR0FoaUU?oc=5",
+   "title": "Просьба помочь больному: полиция раскрыла новую схему мошенничества",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkhFZFFSclJoMVVQUFViSkZ5Z25iX3VzT1FMME4tRU0zd3liS2NaT0FFamJlNHlzS1Z4bFM5QlpqRDFRbllmTDlrQVRuQm9XRW41UUQzVk9NeDJPbnU3eTcwTlR3eFhqVWxxOEhLWnR0em9aVGNlSU5PcnhFaWxPQUlTaHIzWGhxblhUb3Q0TGpwc1BYelZXM2JZNVlfdk9JckRydEhCc29RQnNCMFpFeElYUUjSAbYBQVVfeXFMTV92aEJ2TnU5WTJCSnZ2b3UtZVpPVXJtTVZHRy1iYXE1eU5KVFJqNThSR0hpdFhHVmVIWFYyR3U1NVJaMGFaUWpZeTFvb3M2MXBuWFN0aXZFVlFvb3FRd0pYT3F5dzVpVzdKNm84blpQaldWTGl3ZE5Ja3d1NkpCUVc0RW50ZkVoQXZLQ3JuUE1WUFl5MDJUSWUwOUNQaDN1UFFLNUhBWm9oeXZqcEZHaEJPT21ZUlE?oc=5",
+   "title": "Мошенники взламывают аккаунты казахстанцев в Telegram через подозрительные ссылки",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrMkFEM3R3c29xQTNOU2FPeThHck12SmtCMkNDWllNNjBiVklBQVdUMDBfWnFaZm9kLWR5SUhXa2ZMV1pmZE5VTnRBV3pMYzZYTkh3UFRtY2dDZHdFMk9YRGNTSkUyelVuOXpHOGp6NTdlMm15cF9oWA?oc=5",
+   "title": "Kazakhstan Police Warn of New Telegram Scam Targeting Users",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrMkFEM3R3c29xQTNOU2FPeThHck12SmtCMkNDWllNNjBiVklBQVdUMDBfWnFaZm9kLWR5SUhXa2ZMV1pmZE5VTnRBV3pMYzZYTkh3UFRtY2dDZHdFMk9YRGNTSkUyelVuOXpHOGp6NTdlMm15cF9oWA?oc=5",
+   "title": "Kazakhstan Police Warn of New Telegram Scam Targeting Users",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrMkFEM3R3c29xQTNOU2FPeThHck12SmtCMkNDWllNNjBiVklBQVdUMDBfWnFaZm9kLWR5SUhXa2ZMV1pmZE5VTnRBV3pMYzZYTkh3UFRtY2dDZHdFMk9YRGNTSkUyelVuOXpHOGp6NTdlMm15cF9oWA?oc=5",
+   "title": "Kazakhstan Police Warn of New Telegram Scam Targeting Users",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrMkFEM3R3c29xQTNOU2FPeThHck12SmtCMkNDWllNNjBiVklBQVdUMDBfWnFaZm9kLWR5SUhXa2ZMV1pmZE5VTnRBV3pMYzZYTkh3UFRtY2dDZHdFMk9YRGNTSkUyelVuOXpHOGp6NTdlMm15cF9oWA?oc=5",
+   "title": "Kazakhstan Police Warn of New Telegram Scam Targeting Users",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrMkFEM3R3c29xQTNOU2FPeThHck12SmtCMkNDWllNNjBiVklBQVdUMDBfWnFaZm9kLWR5SUhXa2ZMV1pmZE5VTnRBV3pMYzZYTkh3UFRtY2dDZHdFMk9YRGNTSkUyelVuOXpHOGp6NTdlMm15cF9oWA?oc=5",
+   "title": "Kazakhstan Police Warn of New Telegram Scam Targeting Users",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmNrTldaOEVTZWs3QVg5Si0zYWFnOGo2ZzBhcmdEMlUwVWJmN1hDaFJRdk9hcGM0d0NpdGkzUjZfTXp2dDd1a1RoNFhtQjAxNnpiMjNaVldqMXR6VFU3N3JNNjk1aVltdE9CNi1wNWF3OFNGcDRLNHFDSHNtMi1LcUFtUFg3ZGV1SmxLZ20zY2d0UmhGODZKNw?oc=5",
+   "title": "Казахстанцев предупредили о новой схеме мошенничества в соцсетях",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUZFT3VsRTRpUVpiRlB0ZGhvVXZLcVJnLWsyNm1waUhpSl9rZ01iRmZiQVVZcTJFamxMVmw1MUU1S05XS0wzRFk1ekRxQ0ZyNUtydWxXTklmaTVDNFNVVXg5MkJsdEpISEcwVTZQTVMtLUpvYThvM2M3T2lockJuMkZPa05rcVVzcHlEaXJJNE14NDZFVC1QZ1AtNHdaSlNYYW5TQUZrZEhYenNjbmtFVdIBtgFBVV95cUxNanZFZUdabGI5b2xpZ2JuWVA4Z01OZ0RYSlV3UG4xVE8xem9oN2Y5ajhOUWNVTFYxSUlQUVhiZ2Z4bFVmbm5SWE83UWIyWlRkU3EtZmRYRDg2bzZXd1RNOEFZR3RFWlZXOVFKMmh1TXVocFB5RmUyX1dlZUpwWGxKeEw4LTV5T29IZ2NRVEo0amh1Um80V29KLTVfS0pMNnZLSDJvWnhYelFJUzNtYlhIRzRraTRvQQ?oc=5",
+   "title": "О новой схеме мошенничества в соцсетях предупредили в МВД Казахстана",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUZFT3VsRTRpUVpiRlB0ZGhvVXZLcVJnLWsyNm1waUhpSl9rZ01iRmZiQVVZcTJFamxMVmw1MUU1S05XS0wzRFk1ekRxQ0ZyNUtydWxXTklmaTVDNFNVVXg5MkJsdEpISEcwVTZQTVMtLUpvYThvM2M3T2lockJuMkZPa05rcVVzcHlEaXJJNE14NDZFVC1QZ1AtNHdaSlNYYW5TQUZrZEhYenNjbmtFVdIBtgFBVV95cUxNanZFZUdabGI5b2xpZ2JuWVA4Z01OZ0RYSlV3UG4xVE8xem9oN2Y5ajhOUWNVTFYxSUlQUVhiZ2Z4bFVmbm5SWE83UWIyWlRkU3EtZmRYRDg2bzZXd1RNOEFZR3RFWlZXOVFKMmh1TXVocFB5RmUyX1dlZUpwWGxKeEw4LTV5T29IZ2NRVEo0amh1Um80V29KLTVfS0pMNnZLSDJvWnhYelFJUzNtYlhIRzRraTRvQQ?oc=5",
+   "title": "О новой схеме мошенничества в соцсетях предупредили в МВД Казахстана",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUZFT3VsRTRpUVpiRlB0ZGhvVXZLcVJnLWsyNm1waUhpSl9rZ01iRmZiQVVZcTJFamxMVmw1MUU1S05XS0wzRFk1ekRxQ0ZyNUtydWxXTklmaTVDNFNVVXg5MkJsdEpISEcwVTZQTVMtLUpvYThvM2M3T2lockJuMkZPa05rcVVzcHlEaXJJNE14NDZFVC1QZ1AtNHdaSlNYYW5TQUZrZEhYenNjbmtFVdIBtgFBVV95cUxNanZFZUdabGI5b2xpZ2JuWVA4Z01OZ0RYSlV3UG4xVE8xem9oN2Y5ajhOUWNVTFYxSUlQUVhiZ2Z4bFVmbm5SWE83UWIyWlRkU3EtZmRYRDg2bzZXd1RNOEFZR3RFWlZXOVFKMmh1TXVocFB5RmUyX1dlZUpwWGxKeEw4LTV5T29IZ2NRVEo0amh1Um80V29KLTVfS0pMNnZLSDJvWnhYelFJUzNtYlhIRzRraTRvQQ?oc=5",
+   "title": "О новой схеме мошенничества в соцсетях предупредили в МВД Казахстана",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQk9zcVBEVk85endFUzhiRVU3cXVmZ0VmQTV6LUo3U3F6TUxZUkpuYVBnbHZON3VPUDBqTFlWSzBOLVl5M0pYa3dMeWJHSlNXZF9jRXl1STYzcWlLTmdhWG5halM3QlFQNUJLN1FSaC1ISUJvTWRKRDg1OGE5bmp1a1k3OU1DZlc4NkhLa09zWEppYnNPd25QYmNWTmV6TnNjWjNBTkViOTd2dw?oc=5",
+   "title": "Казахстанцев предупреждают о новой схеме мошенничества с просьбами о помощи",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQk9zcVBEVk85endFUzhiRVU3cXVmZ0VmQTV6LUo3U3F6TUxZUkpuYVBnbHZON3VPUDBqTFlWSzBOLVl5M0pYa3dMeWJHSlNXZF9jRXl1STYzcWlLTmdhWG5halM3QlFQNUJLN1FSaC1ISUJvTWRKRDg1OGE5bmp1a1k3OU1DZlc4NkhLa09zWEppYnNPd25QYmNWTmV6TnNjWjNBTkViOTd2dw?oc=5",
+   "title": "Казахстанцев предупреждают о новой схеме мошенничества с просьбами о помощи",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUdveGdaSW5veDBzOVlxUXk3MER6c1dIZkVqQ3pKNkRpNVVlUmVyZFdDRVpvSVEtaHFsZGJWeU1HSEV2ZmlwZDIyNFduMERNRGt5MVBEOXRhZzdPUDQwZHZLMWZkSjFPVVpkQmRUTXJESXk4WjhXUms0bnhQLXN0NzRhcTU5d19aVTZySHdwakladw?oc=5",
+   "title": "Полиция Абай предупреждает о новой схеме мошенничества в соцсетях",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTXBGUDhNNHBLX3RqSVExNGowb3JKajRNS0dSLTA0bGx5TzV2U2pGSHoxV1RqT1JfNlJmYUFKckd5WUxDSjhkZW5lakItMUZLckk1RHlyaFJkaWw2c2VCVUpucG9TOGtEVlVpbkp3TGx3TjdlQmFSTTBjSUltbkN3V1g0MzRBelI0S3hTX3J3NzRpZ0VocnI5OFcxc3BCazJEYmlQekRzRW41dW1qSWF4UmZPT2l6cXYwYkd2V2FqdWI?oc=5",
+   "title": "В соцсетях распространяется новая схема мошенничества: полиция предупредила казахстанцев",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTXBGUDhNNHBLX3RqSVExNGowb3JKajRNS0dSLTA0bGx5TzV2U2pGSHoxV1RqT1JfNlJmYUFKckd5WUxDSjhkZW5lakItMUZLckk1RHlyaFJkaWw2c2VCVUpucG9TOGtEVlVpbkp3TGx3TjdlQmFSTTBjSUltbkN3V1g0MzRBelI0S3hTX3J3NzRpZ0VocnI5OFcxc3BCazJEYmlQekRzRW41dW1qSWF4UmZPT2l6cXYwYkd2V2FqdWI?oc=5",
+   "title": "В соцсетях распространяется новая схема мошенничества: полиция предупредила казахстанцев",
+   "ts": "2026-12-17T12:51:50.913299+00:00",
+   "date": "2026-12-17",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -3862,11 +4112,23 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия, Новороссийск</b>\n\n📱 <b>«Силовики» просят спасти деньги по видеосвязи — это обман</b>\n\n<b>Что случилось:</b> 57-летний житель Новороссийска потерял больше 2 миллионов рублей. Сначала он вступил в домовой чат по ссылке и назвал код из SMS. Потом ему позвонили «силовики» и велели «спасать» деньги. Он переводил их и отдавал наличные курьерам.\n\n<b>Что пишут:</b> «Ваш кабинет на Госуслугах взломан, на вас оформлена доверенность. Спасайте деньги и никому ничего не говорите.»\n\n<b>В чём подвох:</b> Мошенники напугали уголовным делом и велели не прерывать связь. Поэтому он не мог ни с кем посоветоваться. Его заставили снять кредит и занять у знакомых. Наличные забирали незнакомые молодые люди.\n\n<b>Как узнать обман:</b>\n❌ Зовут вступить в домовой чат по ссылке\n❌ Просят код из SMS\n❌ Велят не отключать видеосвязь и молчать\n\n<b>Что делать:</b>\n✅ Не переходи по ссылкам от незнакомых в чатах\n✅ Положи трубку и сам позвони в банк\n✅ Расскажи близким, даже если велят молчать\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxDX0c2X1ZURHBta2g2Q0ItVm9oM0NnWDl2TUFHc3pzTUlmSk56WXowZ0tRVjEzUFZaLUhsck5VTEVLRFBYcmoyb0JJTGN4V2kyTjA2MUFTRHRGbGhXZC1QekgzYUdLZHh4MFZ2bXdTXzNDaHNDSTF3MHVISFZVZFBBYUg0QWl1?oc=5\">Techora.ru</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n👵 Покажи бабушке и дедушке: им такие звонки приходят чаще всех\n\n#звонок_из_банка #Россия",
    "format": "full",
    "message_id": 104
+  },
+  {
+   "id": "20261217-185150",
+   "ts": "2026-12-17T12:51:50.913368+00:00",
+   "category": "CIS",
+   "title": "В Беларуси аферисты рассылают фишинговые уведомления о выигрышах и выманивают деньги",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWJhd3BaalI2NlZhOVc1TTY4T19JMldrbjJlTjZaZnZuYURKd01FMl8yZktraEhyQUFKalVsdDRGODBRdmlXY1l6MDAyV0F0X3h5akJELUswUGJKeHNpaFhKeFRPLWpzYmFJclY1NlpfdUItYXlzSVZFNkFmLTVlTVUtVEEycjNhZEJlN2l6LTk5M2RO?oc=5",
+   "scheme": "phishing",
+   "country": "Беларусь",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇧🇾 Беларусь</b>\n\n🎁 <b>Пишут, что ты выиграл приз, и просят оплатить доставку — это обман</b>\n\n<b>Что пишут:</b> «Поздравляем, вы выиграли смартфон! Оплатите небольшую пошлину, и приз ваш. Нажмите «Забрать приз».»\n\n<b>В чём подвох:</b> Приз — это приманка. Сначала просят немного денег: пошлину, налог или доставку. Потом придумывают новые платежи. Данные карты, которые ты ввёл на поддельном сайте, тоже украдут.\n\n<b>Что делать:</b>\n✅ Не переходи по ссылке из такого сообщения\n✅ Не плати за приз ни пошлину, ни налог\n✅ Позвони в компанию по номеру с её сайта\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWJhd3BaalI2NlZhOVc1TTY4T19JMldrbjJlTjZaZnZuYURKd01FMl8yZktraEhyQUFKalVsdDRGODBRdmlXY1l6MDAyV0F0X3h5akJELUswUGJKeHNpaFhKeFRPLWpzYmFJclY1NlpfdUItYXlzSVZFNkFmLTVlTVUtVEEycjNhZEJlN2l6LTk5M2RO?oc=5\">Techora.ru</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n💬 Скинь в семейный чат — пусть все будут начеку\n\n#фишинг #Беларусь",
+   "format": "featured",
+   "message_id": 105
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 4,
- "share_idx": 3,
- "featured_day": "2026-12-07",
+ "rule_idx": 1,
+ "share_idx": 4,
+ "featured_day": "2026-12-17",
  "for_day": "2026-W49-1"
 }
