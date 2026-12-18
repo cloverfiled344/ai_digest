@@ -3697,6 +3697,104 @@
    "date": "2026-12-18",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVy1ZTmg0X2RUdTRPcDhPUlZhek1jYjM3ZkVsVzNWZU81cjd4cnhHY3Y5SzFVTXN4NjFkYTRwUU93a2lnbnh5ZVpLOEhvWmthaG9aanFCbjAwMkhmYU5RMXBrdWEtcXB0OVI4dE4yNGJWVU1jX0RpckJJTjdzUTY5WXIxTzJ6cnJKYmlr?oc=5",
+   "title": "ФСБ предупредила жителей Воронежской области о мошенничестве с «Тайным Сантой»",
+   "ts": "2026-12-18T12:20:17.940683+00:00",
+   "date": "2026-12-18",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "Россия",
+   "shot": {
+    "contact": "Тайный Санта",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Твой Тайный Санта прислал список желаний!"
+     },
+     {
+      "from": "them",
+      "link": "hxxps://example[.]com/list"
+     },
+     {
+      "from": "them",
+      "text": "Чтобы открыть, введи код из SMS"
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Неожиданный «подарок»"
+     },
+     {
+      "msg": 1,
+      "text": "Странная ссылка"
+     },
+     {
+      "msg": 2,
+      "text": "Просят код из SMS"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://alau.kz/posmotri-kak-tebja-zapisali-kazahstancev-predupredili-o-novoj-sheme-vzloma-telegram/",
+   "title": "«Посмотри, как тебя записали»: казахстанцев предупредили о новой схеме взлома Telegram",
+   "ts": "2026-12-18T12:20:17.940683+00:00",
+   "date": "2026-12-18",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNldUN1JDQUU3SWREREpnOWhjaUF1MWFzRGkzZWxHYlQxSUMxOVRXOXpqOGdRMXB5cEw3NFJhTllBRUhYQ0NFelZDUm5fT212eEVwZU5rT2pEWkRwWGlFaEdKa282dE1Gc1R3QXo0ZmUzY045cUVZRlZNVmt5amNVSFRkcl80QzlRMFJhbEtaYXFObDBHMXVLODd6VUZsY3JpcGc?oc=5",
+   "title": "«Посмотри, как тебя записали»: казахстанцев предупредили о новой схеме взлома Telegram",
+   "ts": "2026-12-18T12:20:17.940683+00:00",
+   "date": "2026-12-18",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWGhaRFZ5MkdWWlhfelktT1pyZThrY0s5SFU5RlA5VE9DUkhSLU1DWGFXODlCSS0tT2VQLWFEakk0SEQtVHd0VER0QnFLOXZPRjJnU1c3dHZqeHV0NmtRc21KZjk2a0szbnM3SXhJb1VNS1RORnI0a0N6cktJUkpPNWozVEs4c2VCV1ZOdGhUZnJnb1FwaDJPVzBDUXlaVmZMeUpnYXdmd1FuU3NKbGFHaEpnUEY1RTMweURkdVhldlE5RUhpTjlsNHRtYVlQcGFLRk5fMNIB2gFBVV95cUxQWnZWcGRvX213MXU1T3pSMV92blNfZ2oxbEE3S3d1MHhaTGZDQWJHMjdYeGI3WGEwN2QxSTZUVHk0ZmdLRllsSlg5ZEpPZmNaRnVHbHdtRDVHa0FKY1RhZ0pTRXNKUDNoOHJjVTJrSXV1LWNkNmRtUTY1R3pkSFV5cjFJR1NFNTBJeTJOWGMtZko0SVJPaVNpcXlTVWc5bVJFbUU2TEoxTVdsVjZrRWVhMDhvTHdNd0ZWb3NjLU5heVB1M2hFRmJDQWJUb1lEUDFBaUx0TlRrNDNPUQ?oc=5",
+   "title": "«Посмотри, как тебя записали»: казахстанцев предупредили о новой схеме взлома Telegram",
+   "ts": "2026-12-18T12:20:17.940683+00:00",
+   "date": "2026-12-18",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWGhaRFZ5MkdWWlhfelktT1pyZThrY0s5SFU5RlA5VE9DUkhSLU1DWGFXODlCSS0tT2VQLWFEakk0SEQtVHd0VER0QnFLOXZPRjJnU1c3dHZqeHV0NmtRc21KZjk2a0szbnM3SXhJb1VNS1RORnI0a0N6cktJUkpPNWozVEs4c2VCV1ZOdGhUZnJnb1FwaDJPVzBDUXlaVmZMeUpnYXdmd1FuU3NKbGFHaEpnUEY1RTMweURkdVhldlE5RUhpTjlsNHRtYVlQcGFLRk5fMNIB2gFBVV95cUxQWnZWcGRvX213MXU1T3pSMV92blNfZ2oxbEE3S3d1MHhaTGZDQWJHMjdYeGI3WGEwN2QxSTZUVHk0ZmdLRllsSlg5ZEpPZmNaRnVHbHdtRDVHa0FKY1RhZ0pTRXNKUDNoOHJjVTJrSXV1LWNkNmRtUTY1R3pkSFV5cjFJR1NFNTBJeTJOWGMtZko0SVJPaVNpcXlTVWc5bVJFbUU2TEoxTVdsVjZrRWVhMDhvTHdNd0ZWb3NjLU5heVB1M2hFRmJDQWJUb1lEUDFBaUx0TlRrNDNPUQ?oc=5",
+   "title": "«Посмотри, как тебя записали»: казахстанцев предупредили о новой схеме взлома Telegram",
+   "ts": "2026-12-18T12:20:17.940683+00:00",
+   "date": "2026-12-18",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLTRpLVBzNlM4eEJtSXd0NVNVcTdpZkxKdjRmY0RZbmV3SThoenRuNWxfNWFWZlNBdzhXVkhRUHZ2TkhKNE1zMngyeXVNODJHWlFNb295RFFFcjUycFU5bHRyY0dXWkstbXFhMjBiZ0lQTVozOE9uM09TZi14ZTRoLU5QY2ktUk9IS1kyeGlhWFFKRE1OSENDa3play04eGVyVERaOWpZWEdCV1NNa1REYVdZRzZ4Rk16RjBBNVkzeHM?oc=5",
+   "title": "\"Посмотри, как тебя записали в контактах\". Казахстанцев предупредили о новой схеме мошенничества",
+   "ts": "2026-12-18T12:20:17.940683+00:00",
+   "date": "2026-12-18",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLTRpLVBzNlM4eEJtSXd0NVNVcTdpZkxKdjRmY0RZbmV3SThoenRuNWxfNWFWZlNBdzhXVkhRUHZ2TkhKNE1zMngyeXVNODJHWlFNb295RFFFcjUycFU5bHRyY0dXWkstbXFhMjBiZ0lQTVozOE9uM09TZi14ZTRoLU5QY2ktUk9IS1kyeGlhWFFKRE1OSENDa3play04eGVyVERaOWpZWEdCV1NNa1REYVdZRzZ4Rk16RjBBNVkzeHM?oc=5",
+   "title": "\"Посмотри, как тебя записали в контактах\". Казахстанцев предупредили о новой схеме мошенничества",
+   "ts": "2026-12-18T12:20:17.940683+00:00",
+   "date": "2026-12-18",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZUVjcE03dEdiaG1LRVdsRlpIcVNFb2s5aG81THhpbUhlLXAxQkswU1hGOEV3MFAyZkRfY2lObGYtcWFWN2N3eFZIV080c2ozWlluUFJTb1Y4allMR1llZ1R4Q2ZuTk1nYmI0UXlObEpGSzlyVDFfNWVKaGhEbGQ3YXBmRnNvZlJZdUhDSXhQZTNCNXM5RnJsUEFLOV9ucm8x?oc=5",
+   "title": "«Посмотри, как тебя записали»: в МВД рассказали о новой схеме обмана в Telegram",
+   "ts": "2026-12-18T12:20:17.940683+00:00",
+   "date": "2026-12-18",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -4216,11 +4314,23 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n🏦 <b>Просят взять кредиты и перевести на «безопасный счёт» — это обман</b>\n\n<b>Что случилось:</b> Следственный комитет России предупредил о новой схеме. Человека уговаривают взять кредиты сразу в нескольких банках. Потом просят перевести все эти деньги на «безопасный счёт».\n\n<b>Что пишут:</b> «Твои деньги в опасности! Срочно возьми кредиты и переведи всё на безопасный счёт.»\n\n<b>В чём подвох:</b> Никакого «безопасного счёта» не бывает. Это счёт мошенников. Деньги уходят к ним, в том числе за границу, а кредиты придётся возвращать тебе.\n\n<b>Как узнать обман:</b>\n❌ Просят взять кредит прямо сейчас\n❌ Кредиты просят брать в нескольких банках\n❌ Зовут перевести деньги на «безопасный счёт»\n\n<b>Что делать:</b>\n✅ Положи трубку и сам позвони в свой банк\n✅ Не бери кредит по чьей-то просьбе\n✅ Расскажи об этой схеме родным\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQVc4NnhMNFNCN09MYWRqZlJCOGowYmVkRlhFdXpTeGhkQUJBZWg1bGhzYUE5amJmUDlBek5mT2p4TjhOdzZDMlQ5bExHZXVVVTEwdFB4SjVnc3R2ckFreXFJVmE1amJZWURkVjhzVldlQ0E4a044UXRGY3hPOXdkSG02NmNmeEVfTC1LYzZqankwcm1FNG5yT3Byb3p5UnNsY285anNTUkNvQjhkbTFBTVpYM0tRSFYyWmg5aEhQZE4?oc=5\">КУ66</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n🤝 Перешли другу, который сначала жмёт на ссылку, а потом думает\n\n#звонок_из_банка #Россия",
    "format": "full",
    "message_id": 107
+  },
+  {
+   "id": "20261218-182017",
+   "ts": "2026-12-18T12:20:17.940732+00:00",
+   "category": "CIS",
+   "title": "ФСБ предупредила жителей Воронежской области о мошенничестве с «Тайным Сантой»",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVy1ZTmg0X2RUdTRPcDhPUlZhek1jYjM3ZkVsVzNWZU81cjd4cnhHY3Y5SzFVTXN4NjFkYTRwUU93a2lnbnh5ZVpLOEhvWmthaG9aanFCbjAwMkhmYU5RMXBrdWEtcXB0OVI4dE4yNGJWVU1jX0RpckJJTjdzUTY5WXIxTzJ6cnJKYmlr?oc=5",
+   "scheme": "phishing",
+   "country": "Россия",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇷🇺 Россия, Воронежская область</b>\n\n🎁 <b>Шлют список желаний от «Тайного Санты» и просят код — это обман</b>\n\n<b>Что пишут:</b> «Смотри, твой Тайный Санта прислал список желаний! Открой ссылку и введи код из SMS, чтобы увидеть.»\n\n<b>В чём подвох:</b> Ссылка ведёт на поддельную страницу. Там просят номер телефона, код из SMS или пароль. Ты думаешь, что выбираешь подарок, а отдаёшь мошенникам свой аккаунт.\n\n<b>Что делать:</b>\n✅ Не вводи код из SMS на чужих сайтах\n✅ Не ставь программу, чтобы открыть открытку\n✅ Перезвони близкому по сохранённому номеру\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVy1ZTmg0X2RUdTRPcDhPUlZhek1jYjM3ZkVsVzNWZU81cjd4cnhHY3Y5SzFVTXN4NjFkYTRwUU93a2lnbnh5ZVpLOEhvWmthaG9aanFCbjAwMkhmYU5RMXBrdWEtcXB0OVI4dE4yNGJWVU1jX0RpckJJTjdzUTY5WXIxTzJ6cnJKYmlr?oc=5\">Techora.ru</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n🛡 Один репост — и кто-то из близких сохранит свои деньги\n\n#фишинг #Россия",
+   "format": "featured",
+   "message_id": 108
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 3,
- "share_idx": 5,
- "featured_day": "2026-12-17",
+ "rule_idx": 4,
+ "share_idx": 6,
+ "featured_day": "2026-12-18",
  "for_day": "2026-W49-1"
 }
