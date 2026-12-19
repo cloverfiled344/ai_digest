@@ -3707,6 +3707,72 @@
    "date": "2026-12-19",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORGIwQUM2N0ZjbE1PNzBXU1BnRy1IMTZVcnhyNENNdVlLeGVhV2lHVEU0TDNvQjJZMF84MTh1N1J3ZXBBTDk3VXh0OEJSMnVnUjduSzd5ZFB1YzRQMWZxRUs5OFdPSVZ6dWRpaElVamVIV1dkOGtldktiVkc2dXQ5MTJ4cDVLUG90bm5N?oc=5",
+   "title": "«Посмотри, как тебя записали»: на севере Казахстана мошенники взламывают Telegram через «смешную» ссылку",
+   "ts": "2026-12-19T12:18:53.123475+00:00",
+   "date": "2026-12-19",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "hacking",
+   "country": "Казахстан",
+   "shot": {
+    "contact": "Знакомый",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Хахах, посмотри, как тебя записали"
+     },
+     {
+      "from": "them",
+      "text": "Тут видно, как тебя сохранили в чужих телефонах"
+     },
+     {
+      "from": "them",
+      "text": "Просто нажми на ссылку и увидишь"
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Смех и интрига"
+     },
+     {
+      "msg": 1,
+      "text": "Непонятный «сервис»"
+     },
+     {
+      "msg": 2,
+      "text": "Зовут нажать ссылку"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORGIwQUM2N0ZjbE1PNzBXU1BnRy1IMTZVcnhyNENNdVlLeGVhV2lHVEU0TDNvQjJZMF84MTh1N1J3ZXBBTDk3VXh0OEJSMnVnUjduSzd5ZFB1YzRQMWZxRUs5OFdPSVZ6dWRpaElVamVIV1dkOGtldktiVkc2dXQ5MTJ4cDVLUG90bm5N?oc=5",
+   "title": "«Посмотри, как тебя записали»: на севере Казахстана мошенники взламывают Telegram через «смешную» ссылку",
+   "ts": "2026-12-19T12:18:53.123475+00:00",
+   "date": "2026-12-19",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZklRd1J2eFFGU3N0bk5QSmpCM1pnZHNBSGdfNm0zYlItbUcyVDFzS19Nb2szOWRhUngwWE1DZFpFVkJZSzkxQXpPUGg3UVdUUGZTT1c3eUF3QmVPbGFvV2tWR2pyNGtxSVptdEdpc21YSnc2Q1lXVmY0ck0xRHQ4S3ZkTUFXVnJWQ2lpTXV4amEwa0xWbUxkcEpTQWJabXI4NFlRc1NlQng3Q2RWUmlMandDemYwZl9UZXo5STFfU0JwZklyYnc1UzN3emUzYVk?oc=5",
+   "title": "«Посмотри, как тебя записали»: в СКО мошенники взламывают Telegram через «смешную» ссылку",
+   "ts": "2026-12-19T12:18:53.123475+00:00",
+   "date": "2026-12-19",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHallyYmZOLWpoRjdkcThaU25CampYVDJLbVRXYkNwby1HcG9saXhIN3NuOWdKTG5HbURxTjhoMlFfMm9IZFhXV1BQTWZXaVBhV0VtSXd4WVFpSFFSY05GZ0t4ajhNMEVVY0lGaWQ5NA?oc=5",
+   "title": "«Посмотри, как тебя записали»: полиция предупредила об уловке мошенников",
+   "ts": "2026-12-19T12:18:53.123475+00:00",
+   "date": "2026-12-19",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -4262,11 +4328,23 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇺🇿 Узбекистан, Ташкент</b>\n\n🎄 <b>Ёлка со скидкой 50% за полную предоплату — это обман</b>\n\n<b>Что случилось:</b> Жительница Ташкента хотела купить ёлку в Instagram. Продавец не показал товар вживую и пообещал скидку 50% за полную предоплату. Она перевела 2,3 млн сумов на личную карту, и её заблокировали.\n\n<b>Что пишут:</b> «Скидка 50%, если заплатишь всё сегодня. Мы работаем только на доставку, живьём показать не можем.»\n\n<b>В чём подвох:</b> Страница выглядит живой: фото, видео, комментарии, много подписчиков. Но всё это легко подделать. Деньги просят на личную карту, их быстро переводят дальше, и вернуть их почти невозможно.\n\n<b>Как узнать обман:</b>\n❌ Просят всю сумму вперёд\n❌ Скидка только до конкретной даты\n❌ Деньги просят на личную карту\n\n<b>Что делать:</b>\n✅ Выбирай оплату при получении товара\n✅ Не спеши, даже если акция «заканчивается»\n✅ Ищи отзывы о продавце вне его страницы\n\n📰 Источник: <a href=\"https://www.gazeta.uz/ru/2026/12/18/new-year-scam/\">Газета.uz</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n👨‍👩‍👧 Расскажи своим: кто предупреждён, тот защищён\n\n#предоплата #Узбекистан",
    "format": "full",
    "message_id": 110
+  },
+  {
+   "id": "20261219-181853",
+   "ts": "2026-12-19T12:18:53.123523+00:00",
+   "category": "CIS",
+   "title": "«Посмотри, как тебя записали»: на севере Казахстана мошенники взламывают Telegram через «смешную» ссылку",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORGIwQUM2N0ZjbE1PNzBXU1BnRy1IMTZVcnhyNENNdVlLeGVhV2lHVEU0TDNvQjJZMF84MTh1N1J3ZXBBTDk3VXh0OEJSMnVnUjduSzd5ZFB1YzRQMWZxRUs5OFdPSVZ6dWRpaElVamVIV1dkOGtldktiVkc2dXQ5MTJ4cDVLUG90bm5N?oc=5",
+   "scheme": "hacking",
+   "country": "Казахстан",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан, Северо-Казахстанская область</b>\n\n💬 <b>«Посмотри, как тебя записали» со ссылкой — это обман</b>\n\n<b>Что пишут:</b> «Хахах, смотри, как тебя записали! Тут видно, как твой номер подписан у других.»\n\n<b>В чём подвох:</b> Ссылка даёт мошенникам вход в твой Telegram. Потом с твоего аккаунта пишут всем твоим друзьям. Просят: «Займи денег и переведи на другой счёт». Пишет вроде знакомый, поэтому многие верят.\n\n<b>Что делать:</b>\n✅ Не открывай ссылки, даже если прислал знакомый\n✅ Позвони другу и спроси, правда ли он просит денег\n✅ Если аккаунт украли, удали его совсем\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxORGIwQUM2N0ZjbE1PNzBXU1BnRy1IMTZVcnhyNENNdVlLeGVhV2lHVEU0TDNvQjJZMF84MTh1N1J3ZXBBTDk3VXh0OEJSMnVnUjduSzd5ZFB1YzRQMWZxRUs5OFdPSVZ6dWRpaElVamVIV1dkOGtldktiVkc2dXQ5MTJ4cDVLUG90bm5N?oc=5\">Пkz Новости Казахстана</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📤 Поделись с коллегами — в рабочих чатах такое тоже ходит\n\n#взлом #Казахстан",
+   "format": "featured",
+   "message_id": 111
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
- "share_idx": 7,
- "featured_day": "2026-12-18",
+ "rule_idx": 3,
+ "share_idx": 8,
+ "featured_day": "2026-12-19",
  "for_day": "2026-W49-1"
 }
