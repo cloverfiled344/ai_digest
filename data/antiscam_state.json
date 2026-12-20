@@ -3269,6 +3269,24 @@
    "counted": true,
    "scheme": "bank_call",
    "country": "Индия"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQUVIU3NMSzlETE9sczV0cUpBMl9yRHBjNFd4LVg0WEtuVE5GXy1rdXJER20zdk9pOGFhOGgxTHRGTDcxZDN6RnNYckNsRjBheTM5YTUwUWdVazgyY2t1YWFCV3l3QzNVWFd0WF9JUkhoMGtkMDhlT19XZjI3ZlRBZWlra1BLVm53UzBOcnVvWDVXYXk5dXVFQXdYQVJWNl9KTlBEUnFobEpZQWdaZ2N5WXBB?oc=5",
+   "title": "Сенатор Шейкин предупредил о мошенничестве с предоплатой за аренду жилья",
+   "ts": "2026-12-20T07:19:43.031706+00:00",
+   "date": "2026-12-20",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "prepayment",
+   "country": "Россия"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX1dmcThMN0dLTnZDdk5EOWU4VXVGUk9aMFN5cVlaYjZpMk9wRldKTXlkbUFkRDM5S2FqbFRQNF9CTUQ0ZmJXeC1rM1pRaXVHQk1admRsRnRCYVNtVFJCTkpGSkRRVVZURHhEeEd1bFB6c3pJUlI2QWFhUVJsV3A2ajhFb25ZY01zSC01c3paU0pDelI00gGaAUFVX3lxTFBPTlRfcGxaVXdWa0lTUTZnekt4QXlZYzBVRnY5SnRvME5uRlZ3TVc5SlljQUlCNnhtUjVzWVRwV0ZlVGZnaVhZdkotaDVTa1JXV3lqMXZFaFg4Rjk5Q3NOajNaQklSN3JhX0FjZXctblhTZ3JISWRhX3lGb3RNMUJwb2Y1aXM2SjI5UVhLcERMUUdnYnlxbnd2VkE?oc=5",
+   "title": "В МВД предупредили о мошенниках, наживающихся на интересе к ИИ",
+   "ts": "2026-12-20T07:19:43.031706+00:00",
+   "date": "2026-12-20",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 2,
@@ -3848,11 +3866,23 @@
    "text": "⚡ <b>Молния · 🇮🇳 Индия, Мумбаи</b>\n\n📱 <b>Звонок «полиции» с арестом по видео — это обман</b>\n📩 Тебе говорят: «Ты под арестом по видео. На тебя оформили SIM-карту. Переведи деньги на проверку».\n❌ Мошенники в форме звонят по видео и пугают арестом. Они велят сидеть дома и не отключаться. Ты сам переводишь им деньги.\n✅ Сразу положи трубку. Настоящая полиция не арестует по видео и не просит переводить деньги.\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUzdUUWVpUkJYTTFYQVBtQlltSjdPWmJsNGU0alZGSTBiWmFUZHoybWdob2pFNFN3MDFwZ3JQX3pNOGRyZmxqTEtjRFVaY1RGTGpYUmhMRlVuWnRaZXNiZVZHZFFYdlpWNVhrUUhnbjBMckw0R1VkYmtrUXlJY0dmY2I4ZzFMSGpwWTloWXFwelFLT2lENFVwczZFRGEtdkRrcFVQMU1MQlM4em92N2FzMW5LMFV6eGcwU19FOU5oSDFxQU9aeGw3SE50dldpWEszNW1HZ2l6Z9IB3AFBVV95cUxPNzNlNE1DZnRTdWFkRjF6U1pKUnM5ZWtFN3VtekgxZFF2ZnM2aHV1dFozdVFuQ2RMeFFhcGZ2Ti1udThreGVIZHRfZXRVUUlTbTBkazFUWTFQTXBBaHUyaU01dFBHLUptdkxBY3IzUXhSNzIyMTNFRlRXTG1SeHQzMFRMV3FjTy15UEdXakk4cjk3blFTZjFVNWpZdFlSWWU1XzlxVGlYTDhUOFp1eTlMNVNaMmJWZkd4TmRXTXgxMWdHMTBxc3pPTmhSMWVYaVd1VUNacXZwSjMzckxM?oc=5\">Free Press Journal</a>\n\n#звонок_из_банка #Индия",
    "format": "flash",
    "message_id": 112
+  },
+  {
+   "id": "20261220-131943",
+   "ts": "2026-12-20T07:19:43.031778+00:00",
+   "category": "CIS",
+   "title": "Сенатор Шейкин предупредил о мошенничестве с предоплатой за аренду жилья",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQUVIU3NMSzlETE9sczV0cUpBMl9yRHBjNFd4LVg0WEtuVE5GXy1rdXJER20zdk9pOGFhOGgxTHRGTDcxZDN6RnNYckNsRjBheTM5YTUwUWdVazgyY2t1YWFCV3l3QzNVWFd0WF9JUkhoMGtkMDhlT19XZjI3ZlRBZWlra1BLVm53UzBOcnVvWDVXYXk5dXVFQXdYQVJWNl9KTlBEUnFobEpZQWdaZ2N5WXBB?oc=5",
+   "scheme": "prepayment",
+   "country": "Россия",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n🏠 <b>Просят предоплату за квартиру до просмотра — это обман</b>\n\n<b>Что случилось:</b> Мошенники выкладывают объявления о сдаче квартир с низкой ценой. Они отвечают на вопросы и присылают фото и видео. Потом просят внести деньги за бронь ещё до осмотра. Об этой схеме предупредил российский сенатор.\n\n<b>Что пишут:</b> «На квартиру много желающих. Переведи предоплату сейчас, и я сниму объявление. Деньги пойдут в счёт первого месяца. Если не подойдёт, верну.»\n\n<b>В чём подвох:</b> Тебя торопят, чтобы ты не успел подумать. Фото и видео могли взять из чужих объявлений. Квартира может принадлежать человеку, который её не сдаёт. После перевода аферист удалит объявление и заблокирует тебя.\n\n<b>Как узнать обман:</b>\n❌ Просят деньги до личного осмотра квартиры\n❌ Говорят, что много желающих, и торопят\n❌ Цена в объявлении слишком выгодная\n\n<b>Что делать:</b>\n✅ Приди и осмотри квартиру лично до любой оплаты\n✅ Попроси документы на жильё и проверь, что это хозяин\n✅ Не переводи деньги за бронь незнакомому человеку\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNQUVIU3NMSzlETE9sczV0cUpBMl9yRHBjNFd4LVg0WEtuVE5GXy1rdXJER20zdk9pOGFhOGgxTHRGTDcxZDN6RnNYckNsRjBheTM5YTUwUWdVazgyY2t1YWFCV3l3QzNVWFd0WF9JUkhoMGtkMDhlT19XZjI3ZlRBZWlra1BLVm53UzBOcnVvWDVXYXk5dXVFQXdYQVJWNl9KTlBEUnFobEpZQWdaZ2N5WXBB?oc=5\">Общественная служба новостей</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n👀 Знаешь, кому это стоит прочитать? Отправь прямо сейчас\n\n#предоплата #Россия",
+   "format": "full",
+   "message_id": 113
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 4,
- "share_idx": 8,
+ "rule_idx": 1,
+ "share_idx": 9,
  "featured_day": "2026-12-19",
  "for_day": "2026-W49-1"
 }
