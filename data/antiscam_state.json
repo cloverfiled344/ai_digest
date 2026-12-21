@@ -1,16 +1,6 @@
 {
  "posted": [
   {
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONkxDWDRfV2RCWVZOWENyMzQzZjlJcG5Hb0dzUEhDUWhRVlVveUlHY3NRVzE2R0tqdWRuSkdMZ1J1WjdUdHV1SGxtZTl0d1A3YzhBZEVZUkxCT205R01IWF9sNTdrSXNnQndIbnVBaF9yenA5NG1NVEVmNVZGRFBvZ1dxTGxzb2xUNVcxRVJxYklKNXhLempITzdlWm1tQ0tCaXV0U1dmUjJGWHgtME44VDA4ZVFDczdIV3pKYkw4M25qRDFxcTFhbThBUkJmeHN1b1BpLWNzZUY?oc=5",
-   "title": "Le numéro de la police s'affiche, mais un escroc est au bout du fil : Monaco alerte sur cette arnaque",
-   "ts": "2026-11-21T14:32:35.735342+00:00",
-   "date": "2026-11-21",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "bank_call",
-   "country": "Монако"
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORVNEZGlqaVppUzdsSXBjWUF5bFplaTU0Vi1yQ005X2h4S194QjdvczdPY3M1ZEpnSVVzMVJOTm9FXzlMamhkREpaR2dxbHRGZE54RjRmWWVQTkk3UWZ3ZEUwcW9mU0dONm9nZkotd0pwWk5mWUYwOWl2STBqd1lNOFV1OVNJcjBTcnREZnVTRXlmV3RtRFhwOU8zbURidlpGTXBQQ1dXX3NydDJhZUR6UzFyMFBhUThSOVlaUEIwZVBBMG9JTGJYVVl6U1haeGstYzg3YzNXNA?oc=5",
    "title": "В Нукусе группа мошенников похитила почти миллиард сумов с банковских карт через APK-файлы. Видео",
    "ts": "2026-11-21T15:18:45.002486+00:00",
@@ -3063,6 +3053,72 @@
    "date": "2026-12-21",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWFpXMnpqYW55Y1M3al9PM3Q1aERadDZFUE5lenFELTdaR0VEUVVmbFdrdHBqS3hmMFNLVmRBT0tfdk1HMXFCQXE4dVpNVWJNTm5YQWYyaTBDeTVhS2tZQ0plV3o4d3Y5aHpFVkw3LWdKNUVmVGp2b2F1Xy16ZHhBUHotVk5BUkFWOVE?oc=5",
+   "title": "Поймать удачу: как мошенники проводят фейковые розыгрыши и опросы — Деловые новости Казахстана",
+   "ts": "2026-12-21T14:56:13.536321+00:00",
+   "date": "2026-12-21",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "Казахстан",
+   "shot": {
+    "contact": "Розыгрыш призов",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Поздравляем! Вы выиграли крупный приз 🎉"
+     },
+     {
+      "from": "them",
+      "text": "Введите номер карты и код, чтобы получить выигрыш"
+     },
+     {
+      "from": "them",
+      "text": "Или оплатите комиссию переводом на карту"
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Выигрыш из ниоткуда"
+     },
+     {
+      "msg": 1,
+      "text": "Просят данные карты"
+     },
+     {
+      "msg": 2,
+      "text": "Платить за выигрыш"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWFpXMnpqYW55Y1M3al9PM3Q1aERadDZFUE5lenFELTdaR0VEUVVmbFdrdHBqS3hmMFNLVmRBT0tfdk1HMXFCQXE4dVpNVWJNTm5YQWYyaTBDeTVhS2tZQ0plV3o4d3Y5aHpFVkw3LWdKNUVmVGp2b2F1Xy16ZHhBUHotVk5BUkFWOVE?oc=5",
+   "title": "Поймать удачу: как мошенники проводят фейковые розыгрыши и опросы — Деловые новости Казахстана",
+   "ts": "2026-12-21T14:56:13.536321+00:00",
+   "date": "2026-12-21",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWFZTTcyOEpOX0FSUUdwOGdGbE5keXdwbnZDbHpsUHlvb05UcVprdnV5cVJvRmJIdHNoRXNBX3ZVbFhmdHo2VE0tYjRSbnQ1V2kzX0l1b0NmM1BzMkphVmxVUnh6b2FoNDVOMUNGZk9hZ0VQQ0p5SzlQMlNiTGN4VS1uR0RTM1dGZkVuYWZR0gGTAUFVX3lxTE9ENVdxbFZvODk4bWZqb2c3MjlUUDRPbzYwRnVnSWxqNVVpZDZYNHBRZGdLOUFZMUNMUnRmNzdsLS0weXdYT1lUZUVLSWJ5YXN5VmxVQ0k2ekxidndMWFV0c0pQd0YxOFl6Q3dmakVaWHV1LWJrN2V4eThSLTRZR3RvOFlXNVdpRjFidlIyZy1jVkpQUQ?oc=5",
+   "title": "Аферисты придумали новую схему обмана с детскими утренниками",
+   "ts": "2026-12-21T14:56:13.536321+00:00",
+   "date": "2026-12-21",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVEZpalY2MWNpRUY0S1Bac1dVbG1KVkhvYnNmWkRwS0ttOWMxRVRXQ0FPVnlvczdNT1ZLU2Qwc1RmeEhFdkJtRDZ2Yml5Y0Zub2J2SnFnOEt3NmJ2UnpOa1B4bk91aDRJOUtwZFZjcU5sbWNOdnhOaUEtam1fNzY2dXFPcnVxSDJ0S1pPRVpqcmJBYjN5aWFZ?oc=5",
+   "title": "В прокуратуре предупредили о схеме мошенников с утренниками в садах",
+   "ts": "2026-12-21T14:56:13.536321+00:00",
+   "date": "2026-12-21",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3690,11 +3746,23 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n💬 <b>Срочная просьба от «начальника» в мессенджере — это обман</b>\n\n<b>Что случилось:</b> Мошенники используют нейросети. Они изучают переписки и пишут сообщения в стиле твоего начальника. Сотрудник получает просьбу срочно что-то оплатить, заполнить анкету или передать данные.\n\n<b>Что пишут:</b> «Это я, срочно нужна оплата. Заполни анкету по ссылке и пришли данные, потом объясню.»\n\n<b>В чём подвох:</b> Нейросеть копирует манеру письма, поэтому сообщение выглядит как настоящее. Спешка не даёт тебе подумать. Цель одна: получить твои деньги или личные данные.\n\n<b>Как узнать обман:</b>\n❌ Начальник срочно просит оплатить или перевести деньги\n❌ Просят заполнить анкету по ссылке из мессенджера\n❌ Просят передать личные данные в переписке\n\n<b>Что делать:</b>\n✅ Позвони начальнику сам по номеру, который знаешь\n✅ Не открывай ссылки из неожиданных анкет и опросов\n✅ Сообщи в полицию, если столкнулся с обманом\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNRmY2UFk0SlNSal81ZC16cnVZRzdTU2NxZXRHTFVETnJoUktRUi10bElPSmZHRm9OeTB2aG1MWnB3N0stZFFsWURKMlJxU1ZMRWxyeHZGT1VMcUkwSVRncS01bk1pb1d2Smt0RmIwZTNGcHA4Rm5zZWFqblFXMGVjNjZBcW51QUpYaFdOQVBHaEFlWjBhOHV5Z3pHeEN4bzJEam4yeXFQcXVPNWpFQnpzLXRmX2dHS1ZmWHRmOUFkQ3JjY3F3aHdRZDgwdw?oc=5\">SM1.KZ</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📞 Отправь родителям, пока им не позвонили «из банка»\n\n#другие_схемы #Казахстан",
    "format": "full",
    "message_id": 116
+  },
+  {
+   "id": "20261221-205613",
+   "ts": "2026-12-21T14:56:13.536364+00:00",
+   "category": "CIS",
+   "title": "Поймать удачу: как мошенники проводят фейковые розыгрыши и опросы — Деловые новости Казахстана",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWFpXMnpqYW55Y1M3al9PM3Q1aERadDZFUE5lenFELTdaR0VEUVVmbFdrdHBqS3hmMFNLVmRBT0tfdk1HMXFCQXE4dVpNVWJNTm5YQWYyaTBDeTVhS2tZQ0plV3o4d3Y5aHpFVkw3LWdKNUVmVGp2b2F1Xy16ZHhBUHotVk5BUkFWOVE?oc=5",
+   "scheme": "phishing",
+   "country": "Казахстан",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n🎁 <b>Зовут в розыгрыш или платный опрос и просят карту — это обман</b>\n\n<b>Что пишут:</b> «Поздравляем, ты выиграл приз! Введи данные карты на сайте, чтобы получить деньги.»\n\n<b>В чём подвох:</b> Сайт «розыгрыша» или «опроса» поддельный. Он крадёт номер карты, срок и код с обратной стороны. Или просят «комиссию» за выигрыш, а потом пропадают.\n\n<b>Что делать:</b>\n✅ Проверь розыгрыш на официальной странице бренда\n✅ Не вводи данные карты и код с обратной стороны\n✅ Не плати комиссию за выигрыш или вознаграждение\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOWFpXMnpqYW55Y1M3al9PM3Q1aERadDZFUE5lenFELTdaR0VEUVVmbFdrdHBqS3hmMFNLVmRBT0tfdk1HMXFCQXE4dVpNVWJNTm5YQWYyaTBDeTVhS2tZQ0plV3o4d3Y5aHpFVkw3LWdKNUVmVGp2b2F1Xy16ZHhBUHotVk5BUkFWOVE?oc=5\">LSM.KZ</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n🧓 Покажи это старшим — мошенники рассчитывают именно на них\n\n#фишинг #Казахстан",
+   "format": "featured",
+   "message_id": 117
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 4,
- "share_idx": 11,
- "featured_day": "2026-12-19",
+ "rule_idx": 1,
+ "share_idx": 12,
+ "featured_day": "2026-12-21",
  "for_day": "2026-W49-1"
 }
