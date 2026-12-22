@@ -1,134 +1,6 @@
 {
  "posted": [
   {
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORVNEZGlqaVppUzdsSXBjWUF5bFplaTU0Vi1yQ005X2h4S194QjdvczdPY3M1ZEpnSVVzMVJOTm9FXzlMamhkREpaR2dxbHRGZE54RjRmWWVQTkk3UWZ3ZEUwcW9mU0dONm9nZkotd0pwWk5mWUYwOWl2STBqd1lNOFV1OVNJcjBTcnREZnVTRXlmV3RtRFhwOU8zbURidlpGTXBQQ1dXX3NydDJhZUR6UzFyMFBhUThSOVlaUEIwZVBBMG9JTGJYVVl6U1haeGstYzg3YzNXNA?oc=5",
-   "title": "В Нукусе группа мошенников похитила почти миллиард сумов с банковских карт через APK-файлы. Видео",
-   "ts": "2026-11-21T15:18:45.002486+00:00",
-   "date": "2026-11-21",
-   "category": "CIS",
-   "counted": true,
-   "scheme": "phishing",
-   "country": "Узбекистан"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LUEVFWWdXSHdLTFkwdHJkQk42TjQxWXBtbEhybTVzZkxXLVl6UlFpVHhFUHgyb1RDbEpvcUI2Y2Y3c28wTEtDeGQzSzZmU2FkQ1E?oc=5",
-   "title": "Граждан Европы обманывали из подпольного колл-центра в Ташкенте",
-   "ts": "2026-11-21T15:18:45.002486+00:00",
-   "date": "2026-11-21",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOaHViNUhiLWtzNnpVejRNTlBWanFMMWNqV2JVM0Y0dVlDenFZTFhZN09nWWJDUW8wQzRFZF9LeEFFQjVmUzBPRFlVOXZSVGNURW9FQ3RMWQ?oc=5",
-   "title": "В Ташкенте накрыли колл-центр, обманывавший иностранцев",
-   "ts": "2026-11-21T15:18:45.002486+00:00",
-   "date": "2026-11-21",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01eVVaUVJUdEc1X1VMXzNRRlk2cnd4R3VzZ0JzYmxLdDVQTUFTNm9MREhVenRreWhSU0FRS0tmLTZLNS1oQ2RmTmtKTU5WTVBjR0hiSUFrRXV5bFQteVRMVUxtZnNXLUpTbmc5N0U2RnQ?oc=5",
-   "title": "Экс-советника вице-премьера Назиру Усеналиеву арестовали по делу о мошенничестве в особо крупном размере",
-   "ts": "2026-11-21T15:18:45.002486+00:00",
-   "date": "2026-11-21",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEpLRnhWYmUxcXI3STNLZ19UM3BURUNiLUQ3dWxoOW9IQ3RKTThzdnIxYnZaTmd2MVd2cS1YRVM1N1paTWhEUHVyZTN4NkhiNlprRmlwZ0JkNjItRl9VczBpTWRCV2JYMk96VTI2aXM0R3duZ2RZTjlYYU1fYkxfWkpxRjJ2cFZaRlhTSk9SQUhXU2N5Wm41MU5heFo2b1g1eGxENnVfdzBFV0hOMzVYaTFrTkcySUYx?oc=5",
-   "title": "В Москве задержали курьера мошенников, получившего от потерпевшей 1,2 млн рублей",
-   "ts": "2026-11-21T15:18:45.002486+00:00",
-   "date": "2026-11-21",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWW11Y0dXYnp1ejRpamFyV0I5Q2NJSXYxVFNDQlVJMTRYbmdrWS1sUWxlMk1VUEF2Y1BJZzRha29OTGsxNFNJZFhZbS02U1drR3UxN3NzZURlM0hLak5qNktERXdhbC1SMktRa3VJMndaNXRHbEozWUxnTjU5OEpNQUhlcjBhR0dQRnQyS1IwLUhWMXJqcU1uUWN2LW9vTHpqSHMyRUxWM1VoNXNpRHBmU3NqbHhMcG9HLWRF?oc=5",
-   "title": "Мошенники в Беларуси. За 20 ноября 2026 года в милицию поступило свыше 300 сообщений",
-   "ts": "2026-11-21T15:18:45.002486+00:00",
-   "date": "2026-11-21",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVJkTXI1Y1FTa0hFYmQxSDFCUlNJeXd3S1Zzd1hTeE9lOGQwREtFT3NsOGo0dXRVWERTZEJTQnd5OGt2N1VjV081ckR6X1hDUmN3azRXbHJGMHRkbGVyUjZqVndnOGR4ZUppV0xhZVQzYWxGSFAzWU1INFRCS0ljYkJvNzZ5QWNSY1Q5b1E5Q2lEcTJrb21xUWZESGJPUnF6T01WUlZVaVdkUDd3dHhvdVZkU1BuZw?oc=5",
-   "title": "В Беларуси за сутки заблокированы платежи по 182 реквизитам мошенников",
-   "ts": "2026-11-21T15:18:45.002486+00:00",
-   "date": "2026-11-21",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkN3bldlc0h6THl0UW5XLVd6SUI1YS04aFhjdnc5SVV4cEs4MGF4c0xhcUlDeW9fbUNTcjBvMU1aNTBtOFNvVGVZSlNFcjhVNkoxdGpMWnhabUdod2hrUmF6d3V4UzBoR0U5QUlvdDFQbGQzNm5hU1VyMlZJcjB1TWs1UUtTU1V0U0lMUFpiRVc2WXF6enZxRlU3eGo2UdIBpgFBVV95cUxNMW1rckJhcTFDV2tWOVFjdTU0VVF6VU5hUGp0aTlGanFkNDlHTWo2OVhONVoyeE52MmpxSkRaQmlBamRjWjNmemhMT3dUM0g5QlhoWlkwYWVQMzNqdV9vLWloT0lkbkZ6LTRhcFNER0dqWVA1S2hSaFlFcjMwcENFUWhtc2U1VjdnRWpEQmJlV0FqNDJpS0VnbVVFa3NVMjlEMTNhbURB?oc=5",
-   "title": "За сутки заблокированы платежи по 182 реквизитам мошенников — МВД",
-   "ts": "2026-11-21T15:18:45.002486+00:00",
-   "date": "2026-11-21",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa29fV0hudEdyWVgwZ0xIcjVCWEtZekQ0Rk9uLVBISGs4eXp2cmh3aHN4VnZ0SEltQlJ2VGdZS29ielBNeGM2M19LbHlUdDYwUFNlN0JHNlNjV1dIbFlLVzlXV3VvNm9FQVc2VzlkT20xZnFUSndjcnlsQ0pVZ2U4T0tLY3FzVGE1bFRTTWRyS3dvbDVhQmg3UTF3T29Fa1FXeTB5eG5zX08xTWs?oc=5",
-   "title": "Cicpc alerta sobre estafas con USDT falsos y fraudes en operaciones P2P",
-   "ts": "2026-11-21T18:18:49.486016+00:00",
-   "date": "2026-11-22",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "investment",
-   "country": "Венесуэла"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRnJVSlFLYWwyaGNnbldTb2lNWl96aXd5V18wbGxKc1pHMTlWVFJfeFMwNTljMjg1MjQxWUEtTV9yQ3o3QnM0TzdidHd1eThHQnpRV09Yam8tb1FPYjhkdnVsY2F6cXRxemt6M2ZVV01udjJGMThQQjF1NGxFSE9FTjNnQ3hHZ0ZGTjR6Sk9kNjl2cThJOEhuZGFoRDNiaDNxaUVzanRIQ20xVjA1Zm14aFdHUDJkNHRpNlJaS3VQbHhiR296WVlHVXlKWEx5WldKZUNMNWw1VG04aWVYSzRFY2RlVnhJaXVJTEZhc2gwWEhnUdIB9wFBVV95cUxPRUdfSWMxejRjTUVOdDVpQlU5cjB5ZVlNREo0SkNDWk5meThuN2ZBZUtRSkRWelRtNHY3VDZjUHpHN284SWJyNDlWeV9qNDQ2bGFsU1NvUm9JaEhkRkw3UExhTGJteU5FVTk2TlBmSzctRTBGWWRVQnd3UWFkZElUNC1nSXlpSTltaVlUd21XXzY0MHItWEdoSUd5MmJ4bFlXdTJ2dG1MdFoySDI5RlpzNVdNYnM4cGlUQXJxYzNGM2M1SW80X2VHenljcjhreVVqM1RudllsUlQwUkpFRGIyVVl2dFIzeWgwaDJLWVJlSEVKREZZWjFB?oc=5",
-   "title": "Lost Bitcoin (BTC USD) to a scam? Watch out for fake FBI agents offering to recover your money",
-   "ts": "2026-11-22T00:18:51.633310+00:00",
-   "date": "2026-11-22",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "bank_call",
-   "country": "США"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRnJVSlFLYWwyaGNnbldTb2lNWl96aXd5V18wbGxKc1pHMTlWVFJfeFMwNTljMjg1MjQxWUEtTV9yQ3o3QnM0TzdidHd1eThHQnpRV09Yam8tb1FPYjhkdnVsY2F6cXRxemt6M2ZVV01udjJGMThQQjF1NGxFSE9FTjNnQ3hHZ0ZGTjR6Sk9kNjl2cThJOEhuZGFoRDNiaDNxaUVzanRIQ20xVjA1Zm14aFdHUDJkNHRpNlJaS3VQbHhiR296WVlHVXlKWEx5WldKZUNMNWw1VG04aWVYSzRFY2RlVnhJaXVJTEZhc2gwWEhnUdIB9wFBVV95cUxPRUdfSWMxejRjTUVOdDVpQlU5cjB5ZVlNREo0SkNDWk5meThuN2ZBZUtRSkRWelRtNHY3VDZjUHpHN284SWJyNDlWeV9qNDQ2bGFsU1NvUm9JaEhkRkw3UExhTGJteU5FVTk2TlBmSzctRTBGWWRVQnd3UWFkZElUNC1nSXlpSTltaVlUd21XXzY0MHItWEdoSUd5MmJ4bFlXdTJ2dG1MdFoySDI5RlpzNVdNYnM4cGlUQXJxYzNGM2M1SW80X2VHenljcjhreVVqM1RudllsUlQwUkpFRGIyVVl2dFIzeWgwaDJLWVJlSEVKREZZWjFB?oc=5",
-   "title": "Lost Bitcoin (BTC USD) to a scam? Watch out for fake FBI agents offering to recover your money",
-   "ts": "2026-11-22T00:18:51.633310+00:00",
-   "date": "2026-11-22",
-   "category": "WORLD",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRnJVSlFLYWwyaGNnbldTb2lNWl96aXd5V18wbGxKc1pHMTlWVFJfeFMwNTljMjg1MjQxWUEtTV9yQ3o3QnM0TzdidHd1eThHQnpRV09Yam8tb1FPYjhkdnVsY2F6cXRxemt6M2ZVV01udjJGMThQQjF1NGxFSE9FTjNnQ3hHZ0ZGTjR6Sk9kNjl2cThJOEhuZGFoRDNiaDNxaUVzanRIQ20xVjA1Zm14aFdHUDJkNHRpNlJaS3VQbHhiR296WVlHVXlKWEx5WldKZUNMNWw1VG04aWVYSzRFY2RlVnhJaXVJTEZhc2gwWEhnUdIB9wFBVV95cUxPRUdfSWMxejRjTUVOdDVpQlU5cjB5ZVlNREo0SkNDWk5meThuN2ZBZUtRSkRWelRtNHY3VDZjUHpHN284SWJyNDlWeV9qNDQ2bGFsU1NvUm9JaEhkRkw3UExhTGJteU5FVTk2TlBmSzctRTBGWWRVQnd3UWFkZElUNC1nSXlpSTltaVlUd21XXzY0MHItWEdoSUd5MmJ4bFlXdTJ2dG1MdFoySDI5RlpzNVdNYnM4cGlUQXJxYzNGM2M1SW80X2VHenljcjhreVVqM1RudllsUlQwUkpFRGIyVVl2dFIzeWgwaDJLWVJlSEVKREZZWjFB?oc=5",
-   "title": "Lost Bitcoin (BTC USD) to a scam? Watch out for fake FBI agents offering to recover your money",
-   "ts": "2026-11-22T00:18:51.633310+00:00",
-   "date": "2026-11-22",
-   "category": "WORLD",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcEhidGwycGtqR2ZNalczdTJjZUtLZFQtVnRyNDhXMWNPdG9Pd0owQWtlRFdvZVM5RnJjeWFDU0ZqQkZwTTZsUGlObDAxSzVvTHJPa3F5V1hrNmo3Q0tNUUJiTFBnZXZBSGxYdWtRMk1sY0p0VFQ5Rnpya09lV2NNV0NRQmtGaHFhcWlWT09xNVRXUXVOTGJMNjB6bmpUZGJXZ19wSldQTXZHRzN6cWw1bzFuaC1xeWU1ZkUySkpQVXRRRlhNTWJkYk13?oc=5",
-   "title": "Тем, кто смотрит видео MrBeast, обещают деньги: раскрыта новая схема мошенничества",
-   "ts": "2026-11-22T03:17:46.129569+00:00",
-   "date": "2026-11-22",
-   "category": "CIS",
-   "counted": true,
-   "scheme": "job",
-   "country": "Мир"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcEhidGwycGtqR2ZNalczdTJjZUtLZFQtVnRyNDhXMWNPdG9Pd0owQWtlRFdvZVM5RnJjeWFDU0ZqQkZwTTZsUGlObDAxSzVvTHJPa3F5V1hrNmo3Q0tNUUJiTFBnZXZBSGxYdWtRMk1sY0p0VFQ5Rnpya09lV2NNV0NRQmtGaHFhcWlWT09xNVRXUXVOTGJMNjB6bmpUZGJXZ19wSldQTXZHRzN6cWw1bzFuaC1xeWU1ZkUySkpQVXRRRlhNTWJkYk13?oc=5",
-   "title": "Тем, кто смотрит видео MrBeast, обещают деньги: раскрыта новая схема мошенничества",
-   "ts": "2026-11-22T03:17:46.129569+00:00",
-   "date": "2026-11-22",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81WWJMTENiNGFESTloTGtaNjBBYmwzOUVOb0ZMZk9kV1pRbnJUVTduRkhKczVnS1UxZnk3V0d3QXBpYjZUNy0yWmlvRQ?oc=5",
-   "title": "Новая схема мошенников с перерасчетом ЖКУ. Аферисты создают закрытые чаты в мессенджерах, маскируясь под официальные службы энергосбыта. 2026",
-   "ts": "2026-11-22T03:17:46.129569+00:00",
-   "date": "2026-11-22",
-   "category": "CIS",
-   "counted": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEJRa1lMeDhfZno4aUN6QjZyQlRuTWMycVBkckxYWmRDZGQ4bHFfVGZsRUhPM0FQbGtLOVE2Tk9ETG05eUgyV3BsUVNybGR6SENLWG1NdUpuc1dsa3dpaVRDdVFoblNwS3Z5UGtKS0hEUFllUHJ0NUg3TUdpMFo5aFd0YmFlUGt0RzZuY29CcWNNdHVTMFHSAZsBQVVfeXFMT0phSlBJTXZtNVhMa0h4Tnh1bUZjUTVyX056c3drMXZiQ09DQWE3QkdvSjU5R1FBeV8xdFlJQm5ubWNBZmdpeWlxbHpLSlJUR2owY2thS25SczZ3ZW9NaU9oWngzcm15MnZkcmNWNmZnbEU1OGxacXlJOW44NmlNb2RyNXJOazRYR3M5Wms5VmlhLV9BU25GaXgycHc?oc=5",
    "title": "Warning over Captcha scam that tricks you into infecting your own computer",
    "ts": "2026-11-22T06:18:24.964684+00:00",
@@ -3119,6 +2991,24 @@
    "date": "2026-12-21",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHRNTmY3bG16MEN4ZlJMM3VzUTFqYl9uTWt2SkcyTElYOHcxRGQ1MTVfTUZWS3huazJtaExKX2xvZFQzUW80M1dET2dYek5OX2k3ZmVkZzlITnNZWDJGQnhSMmhYRUF4cTY1QllYd3k3SjBKX1RiTUUtelZNa1VFcTlSaVpHVkcxcnJJRlBfVXdrQ0Z5SlVwUjBxZ2VrelAwX0k3WTZwZzFMYW1RaklheWxLOHhuMFNXMzdDdjFDdnpuY1d0d0w1SW9fc2pNQ1VE?oc=5",
+   "title": "¡Alerta por el “fraude del soldado”! Estafadores engañan a vendedores de Marketplace en Chihuahua",
+   "ts": "2026-12-22T03:18:32.636403+00:00",
+   "date": "2026-12-22",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "prepayment",
+   "country": "Мексика"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHRNTmY3bG16MEN4ZlJMM3VzUTFqYl9uTWt2SkcyTElYOHcxRGQ1MTVfTUZWS3huazJtaExKX2xvZFQzUW80M1dET2dYek5OX2k3ZmVkZzlITnNZWDJGQnhSMmhYRUF4cTY1QllYd3k3SjBKX1RiTUUtelZNa1VFcTlSaVpHVkcxcnJJRlBfVXdrQ0Z5SlVwUjBxZ2VrelAwX0k3WTZwZzFMYW1RaklheWxLOHhuMFNXMzdDdjFDdnpuY1d0d0w1SW9fc2pNQ1VE?oc=5",
+   "title": "¡Alerta por el “fraude del soldado”! Estafadores engañan a vendedores de Marketplace en Chihuahua",
+   "ts": "2026-12-22T03:18:32.636403+00:00",
+   "date": "2026-12-22",
+   "category": "WORLD",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3758,10 +3648,22 @@
    "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n🎁 <b>Зовут в розыгрыш или платный опрос и просят карту — это обман</b>\n\n<b>Что пишут:</b> «Поздравляем, ты выиграл приз! Введи данные карты на сайте, чтобы получить деньги.»\n\n<b>В чём подвох:</b> Сайт «розыгрыша» или «опроса» поддельный. Он крадёт номер карты, срок и код с обратной стороны. Или просят «комиссию» за выигрыш, а потом пропадают.\n\n<b>Что делать:</b>\n✅ Проверь розыгрыш на официальной странице бренда\n✅ Не вводи данные карты и код с обратной стороны\n✅ Не плати комиссию за выигрыш или вознаграждение\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOWFpXMnpqYW55Y1M3al9PM3Q1aERadDZFUE5lenFELTdaR0VEUVVmbFdrdHBqS3hmMFNLVmRBT0tfdk1HMXFCQXE4dVpNVWJNTm5YQWYyaTBDeTVhS2tZQ0plV3o4d3Y5aHpFVkw3LWdKNUVmVGp2b2F1Xy16ZHhBUHotVk5BUkFWOVE?oc=5\">LSM.KZ</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n🧓 Покажи это старшим — мошенники рассчитывают именно на них\n\n#фишинг #Казахстан",
    "format": "featured",
    "message_id": 117
+  },
+  {
+   "id": "20261222-091832",
+   "ts": "2026-12-22T03:18:32.636470+00:00",
+   "category": "WORLD",
+   "title": "¡Alerta por el “fraude del soldado”! Estafadores engañan a vendedores de Marketplace en Chihuahua",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHRNTmY3bG16MEN4ZlJMM3VzUTFqYl9uTWt2SkcyTElYOHcxRGQ1MTVfTUZWS3huazJtaExKX2xvZFQzUW80M1dET2dYek5OX2k3ZmVkZzlITnNZWDJGQnhSMmhYRUF4cTY1QllYd3k3SjBKX1RiTUUtelZNa1VFcTlSaVpHVkcxcnJJRlBfVXdrQ0Z5SlVwUjBxZ2VrelAwX0k3WTZwZzFMYW1RaklheWxLOHhuMFNXMzdDdjFDdnpuY1d0d0w1SW9fc2pNQ1VE?oc=5",
+   "scheme": "prepayment",
+   "country": "Мексика",
+   "text": "⚡ <b>Молния · 🇲🇽 Мексика, Чиуауа</b>\n\n📦 <b>«Покупатель-военный» с чеком об оплате — это обман</b>\n📩 Я военный, деньги уже перевёл, вот чек. Водитель такси сейчас заберёт товар\n❌ Чек и удостоверение поддельные. Деньги на счёт не приходят, а товар уже у обманщика.\n✅ Не отдавай товар, пока деньги не пришли на твой счёт\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHRNTmY3bG16MEN4ZlJMM3VzUTFqYl9uTWt2SkcyTElYOHcxRGQ1MTVfTUZWS3huazJtaExKX2xvZFQzUW80M1dET2dYek5OX2k3ZmVkZzlITnNZWDJGQnhSMmhYRUF4cTY1QllYd3k3SjBKX1RiTUUtelZNa1VFcTlSaVpHVkcxcnJJRlBfVXdrQ0Z5SlVwUjBxZ2VrelAwX0k3WTZwZzFMYW1RaklheWxLOHhuMFNXMzdDdjFDdnpuY1d0d0w1SW9fc2pNQ1VE?oc=5\">Azteca Chihuahua</a>\n\n#предоплата #Мексика",
+   "format": "flash",
+   "message_id": 118
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 1,
+ "rule_idx": 2,
  "share_idx": 12,
  "featured_day": "2026-12-21",
  "for_day": "2026-W49-1"
