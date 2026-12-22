@@ -1,32 +1,6 @@
 {
  "posted": [
   {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEJRa1lMeDhfZno4aUN6QjZyQlRuTWMycVBkckxYWmRDZGQ4bHFfVGZsRUhPM0FQbGtLOVE2Tk9ETG05eUgyV3BsUVNybGR6SENLWG1NdUpuc1dsa3dpaVRDdVFoblNwS3Z5UGtKS0hEUFllUHJ0NUg3TUdpMFo5aFd0YmFlUGt0RzZuY29CcWNNdHVTMFHSAZsBQVVfeXFMT0phSlBJTXZtNVhMa0h4Tnh1bUZjUTVyX056c3drMXZiQ09DQWE3QkdvSjU5R1FBeV8xdFlJQm5ubWNBZmdpeWlxbHpLSlJUR2owY2thS25SczZ3ZW9NaU9oWngzcm15MnZkcmNWNmZnbEU1OGxacXlJOW44NmlNb2RyNXJOazRYR3M5Wms5VmlhLV9BU25GaXgycHc?oc=5",
-   "title": "Warning over Captcha scam that tricks you into infecting your own computer",
-   "ts": "2026-11-22T06:18:24.964684+00:00",
-   "date": "2026-11-22",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "phishing",
-   "country": "Великобритания"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaEJRa1lMeDhfZno4aUN6QjZyQlRuTWMycVBkckxYWmRDZGQ4bHFfVGZsRUhPM0FQbGtLOVE2Tk9ETG05eUgyV3BsUVNybGR6SENLWG1NdUpuc1dsa3dpaVRDdVFoblNwS3Z5UGtKS0hEUFllUHJ0NUg3TUdpMFo5aFd0YmFlUGt0RzZuY29CcWNNdHVTMFHSAZsBQVVfeXFMT0phSlBJTXZtNVhMa0h4Tnh1bUZjUTVyX056c3drMXZiQ09DQWE3QkdvSjU5R1FBeV8xdFlJQm5ubWNBZmdpeWlxbHpLSlJUR2owY2thS25SczZ3ZW9NaU9oWngzcm15MnZkcmNWNmZnbEU1OGxacXlJOW44NmlNb2RyNXJOazRYR3M5Wms5VmlhLV9BU25GaXgycHc?oc=5",
-   "title": "Warning over Captcha scam that tricks you into infecting your own computer",
-   "ts": "2026-11-22T06:18:24.964684+00:00",
-   "date": "2026-11-22",
-   "category": "WORLD",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdkRNREp2dWtPSGRDblQ2dkpUWTRXWTNFdUE0QTJ4N2d1M3ZZTGZSZk5idDFJdVRJT21aR0tfZzJ4dU9YeHplTVZLcHE3SU0xd0x3b3gyeFc3WlNuUkZSMk9INHZzQUlPaUhNNW10VWJHTGYzUWtVUXFMcVdnU3BLcl92WXpWT2Njdl9wcmVSbkc1emJMY0pBY0k2VQ?oc=5",
-   "title": "Warning over Captcha scam that tricks you into infecting your own computer",
-   "ts": "2026-11-22T06:18:24.964684+00:00",
-   "date": "2026-11-22",
-   "category": "WORLD",
-   "counted": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLVpKNGZsMkJhZXF1V0xhOUdGRzVQa1VNdHUyVE4xSWxTZjRhQUtRV1g1Y0lWbDM0ZTRBTFA4ODkxd3RBOG1pWkdTSUltbW5jeFMxRWtGaDVreTNLZ1pycVJITE1JbDlqTmZyMUpmcm9GWm1aMmsyV0xMb2daaEpDN0ZrNHV0UzMyVWhUQWI1U0c3RjM5aWFndm53?oc=5",
    "title": "МВД раскрыло новую схему мошенников с сообщением о повреждённой машине",
    "ts": "2026-11-22T11:04:17.333385+00:00",
@@ -3009,6 +2983,40 @@
    "date": "2026-12-22",
    "category": "WORLD",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGRROEFBOV9PelpNa2FSbUNsZVdYRzE1RmVhOUV5OVdWY2pMbkJ3TlZKTW5Fbm5OTnNnQnk5d2QtMjlmZkhQa2xQb3ByN2Z1eFE5SG8wZ29xZVB0N25KZXc3eFZndEFmcUJHZWE1a1laay0tTEhRWkdIWVgta0wyOUdDZDVSSzI3bFZ2TEN3?oc=5",
+   "title": "Кибератака на Telegram: мошенники рассылают фейковое голосование в Брестской области",
+   "ts": "2026-12-22T07:19:14.677603+00:00",
+   "date": "2026-12-22",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "hacking",
+   "country": "Беларусь"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlRucVg4NkdlN1VUOEhJRXN3NHJ1ZmllOGNhZFdDUWM5STlTWUNYN0tMX0dCZDhwNWk0cVlvU1p3S0tQTHI3WVQ4enFWdGQ3SEdRVFRJLW1FWHZNWXhBeXNwYlZhR2NqM1lyYk81ZUlZRm9qUkN5a2xFeHFZbW94aDZDVkRHaWt2dThuck9iaTFqSlIxaklOYWs2S1luYlNaVmtEWUE2QlZzdTNJOFHSAbMBQVVfeXFMTlN5Q3JwZHJNaGdaX3Y0RkFiZlQ5ejlGM1dLT2lVMERCMlRaRHV6YkItb1Q4dEd0YkNubm5VZ0tTUFMxbmR5WXdsMm80QURmcHpYUkRjQWgwYV9pZUpkNHpfby1GOVdsMy1TU2x0eE0tSjhoMmcydGhOX1hyaGVzRlp6TGF2VXl5X2pqc1dwbEVETDVSUGdUcmF3cmN0QWpSc2RFWFVzVXBjcjg1aEw1bWx4TkE?oc=5",
+   "title": "Россиян предупредили о новой схеме мошенников с фейковыми записями новогодних утренников - Версия",
+   "ts": "2026-12-22T07:19:14.677603+00:00",
+   "date": "2026-12-22",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmRsdUlhNEdkaUo5ZFpoNmdHSXpucFFrbm00UzNUNjl5blVKY2pqQi1qUzR0Zl9TRk45ZGdabXUtOTd6NVZxMlo1UFVKMmJqcllwU1QtZFUtOU5nN3NSNU9KZnpoN0xKdHFSb2VsVWJ6MzFaZnA2SXJadzFYZFZaS0FPbGtEdjlrN0E5QXI5azRoX3FWRm5EcFZOUG9kWGNhOGNTc290eXdKb1h3VWhrYkJnaWdZOFpxeHlVejdFSUFEYnFkMUQ1SWI2ZkVGdkhqeEJJSF91RTg?oc=5",
+   "title": "Мошенники начали обманывать свердловчан по новой схеме с участием фейковых видео про детей",
+   "ts": "2026-12-22T07:19:14.677603+00:00",
+   "date": "2026-12-22",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRUlydGEyS1FFVnp3QjQyNV9EMzBLcHZmcmc1dmstd1I0UTdlaXJ3VC04VTVRSnJIOXhSUzhFbGwwU0tCOVdwV2VqRUtBbUlMRGFhTW81UmtTdGpJOVdaYURGekU2aG1hNEJKdW83TVM3U1BWeUhKSGlnV3Vqc2RmcXNWREJ1Tm9jeXNLbA?oc=5",
+   "title": "«Казахмыс» обратился в полицию по факту мошенничества",
+   "ts": "2026-12-22T07:19:14.677603+00:00",
+   "date": "2026-12-22",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3660,11 +3668,23 @@
    "text": "⚡ <b>Молния · 🇲🇽 Мексика, Чиуауа</b>\n\n📦 <b>«Покупатель-военный» с чеком об оплате — это обман</b>\n📩 Я военный, деньги уже перевёл, вот чек. Водитель такси сейчас заберёт товар\n❌ Чек и удостоверение поддельные. Деньги на счёт не приходят, а товар уже у обманщика.\n✅ Не отдавай товар, пока деньги не пришли на твой счёт\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHRNTmY3bG16MEN4ZlJMM3VzUTFqYl9uTWt2SkcyTElYOHcxRGQ1MTVfTUZWS3huazJtaExKX2xvZFQzUW80M1dET2dYek5OX2k3ZmVkZzlITnNZWDJGQnhSMmhYRUF4cTY1QllYd3k3SjBKX1RiTUUtelZNa1VFcTlSaVpHVkcxcnJJRlBfVXdrQ0Z5SlVwUjBxZ2VrelAwX0k3WTZwZzFMYW1RaklheWxLOHhuMFNXMzdDdjFDdnpuY1d0d0w1SW9fc2pNQ1VE?oc=5\">Azteca Chihuahua</a>\n\n#предоплата #Мексика",
    "format": "flash",
    "message_id": 118
+  },
+  {
+   "id": "20261222-131914",
+   "ts": "2026-12-22T07:19:14.677706+00:00",
+   "category": "CIS",
+   "title": "Кибератака на Telegram: мошенники рассылают фейковое голосование в Брестской области",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGRROEFBOV9PelpNa2FSbUNsZVdYRzE1RmVhOUV5OVdWY2pMbkJ3TlZKTW5Fbm5OTnNnQnk5d2QtMjlmZkhQa2xQb3ByN2Z1eFE5SG8wZ29xZVB0N25KZXc3eFZndEFmcUJHZWE1a1laay0tTEhRWkdIWVgta0wyOUdDZDVSSzI3bFZ2TEN3?oc=5",
+   "scheme": "hacking",
+   "country": "Беларусь",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇧🇾 Беларусь, Брестская область</b>\n\n🗳️ <b>Знакомый просит проголосовать в Telegram? Это обман</b>\n\n<b>Что случилось:</b> В Брестской области взламывают Telegram. С чужих страниц рассылают просьбу проголосовать. Ссылка ведёт на поддельную страницу. Там хотят забрать доступ к твоему Telegram.\n\n<b>Что пишут:</b> «Привет! Проголосуй за меня, пожалуйста, вот ссылка. Это быстро!»\n\n<b>В чём подвох:</b> Пишет знакомый, поэтому ты веришь. Но на деле пишет мошенник. Он взломал Telegram твоего друга. Ссылка ведёт на поддельную страницу. Она просит войти в Telegram. Так мошенники забирают и твой Telegram. Потом они пишут уже твоим друзьям.\n\n<b>Как узнать обман:</b>\n❌ Знакомый просит проголосовать по ссылке\n❌ Ссылка ведёт на страницу входа в Telegram\n❌ Просят код из SMS или подтвердить вход\n\n<b>Что делать:</b>\n✅ Позвони знакомому и спроси, писал ли он\n✅ Не открывай ссылку и никому не говори код из SMS\n✅ Включи в Telegram второй пароль для входа\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGRROEFBOV9PelpNa2FSbUNsZVdYRzE1RmVhOUV5OVdWY2pMbkJ3TlZKTW5Fbm5OTnNnQnk5d2QtMjlmZkhQa2xQb3ByN2Z1eFE5SG8wZ29xZVB0N25KZXc3eFZndEFmcUJHZWE1a1laay0tTEhRWkdIWVgta0wyOUdDZDVSSzI3bFZ2TEN3?oc=5\">Варяг медиа</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n👫 Перешли подруге — вдвоём обман заметить проще\n\n#взлом #Беларусь",
+   "format": "full",
+   "message_id": 119
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
- "share_idx": 12,
+ "rule_idx": 3,
+ "share_idx": 13,
  "featured_day": "2026-12-21",
  "for_day": "2026-W49-1"
 }
