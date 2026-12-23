@@ -1,26 +1,6 @@
 {
  "posted": [
   {
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXUnRKS2NCZHJWblI4NmVBUi1iZ3dyODJfSDZUVzVBVnR4NEx2Ml8xZHdRcmVQM1ZTbGE3WUdSZ3lPR0dtajcwRmdweWRfUmM1NkRaMU5lVHZTN3laVW13RlU5d3paVE5hcUphT2FoZ3FCWHQ3dnJDVDBZUQ?oc=5",
-   "title": "Фейковые ресурсы Telegram от имени налоговой службы",
-   "ts": "2026-11-23T03:18:34.902865+00:00",
-   "date": "2026-11-23",
-   "category": "CIS",
-   "counted": true,
-   "scheme": "phishing",
-   "country": "Узбекистан"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbXg5ZXd1SUJWV1B0RW5uRGxZaVN1a3ZXMC1DRW5JbnhTRHVqekZIVTU1R2tBSlBvVTFYamUyT3ExMENBeDc3UkdNWWdERy1rbmdnTGd5T2xXZlZHR2swamctaG92U1R0aEdGWW0wdlJub3VLVm9qbklsRHlxVElIMHVPa2N5eEQxMzBZVWhSMTgtN2YwUVV3NjBWSE55VnhPVk50RDdfR2xNQVU2cFoybkZBSmQ5VHNXb2ZTN2l6UUFWcUlZUVNnaE42SXZwZXYzZlE?oc=5",
-   "title": "Betrug mit Jobangeboten: Die Polizei Bielefeld warnt vor dem Konto-Trick der Täter",
-   "ts": "2026-11-23T06:18:26.774629+00:00",
-   "date": "2026-11-23",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "job",
-   "country": "Германия"
-  },
-  {
    "url": "https://www.spot.uz/ru/2026/11/23/cashback/",
    "title": "«Заработок» на кешбэках: мошенники создали больше 40 фейковых ресурсов от имени Налогового комитета",
    "ts": "2026-11-23T12:13:52.565721+00:00",
@@ -2977,6 +2957,80 @@
    "date": "2026-12-23",
    "category": "WORLD",
    "counted": false
+  },
+  {
+   "url": "https://kun.uz/ru/news/2026/12/23/kak-moshenniki-ugnali-50-mashin-v-kazakhstan-prigovor-organizatoru-gromkoy-afyory-65969",
+   "title": "Как мошенники угнали 50 машин в Казахстан: приговор организатору громкой афёры",
+   "ts": "2026-12-23T07:18:55.791564+00:00",
+   "date": "2026-12-23",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "other",
+   "country": "Узбекистан"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2FzemY5UVh0OTdWVEEzZk4tUWg1dFgyOFZBNGJDbTNhS2FaLUh5QWtjQXNvVmRVWEVfS010SG8yMFJaUVJ0ckRRS1N2SXd4N0tndWpIVVpRV05qZUI0N2hIenZfOGZ3dlpvZzVxXzlLNHp3SXJfZjhRaXYwTlhaVC01aVFKV0NJcmxvMHdEcmVUYkluY2pJd2VVWkVYak1rWm9Cb01RQ24zN1dpR3M2M3lia1hfYno4R2E4VFpR?oc=5",
+   "title": "Как мошенники угнали 50 машин в Казахстан: приговор организатору громкой афёры",
+   "ts": "2026-12-23T07:18:55.791564+00:00",
+   "date": "2026-12-23",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2FzemY5UVh0OTdWVEEzZk4tUWg1dFgyOFZBNGJDbTNhS2FaLUh5QWtjQXNvVmRVWEVfS010SG8yMFJaUVJ0ckRRS1N2SXd4N0tndWpIVVpRV05qZUI0N2hIenZfOGZ3dlpvZzVxXzlLNHp3SXJfZjhRaXYwTlhaVC01aVFKV0NJcmxvMHdEcmVUYkluY2pJd2VVWkVYak1rWm9Cb01RQ24zN1dpR3M2M3lia1hfYno4R2E4VFpR?oc=5",
+   "title": "Как мошенники угнали 50 машин в Казахстан: приговор организатору громкой афёры",
+   "ts": "2026-12-23T07:18:55.791564+00:00",
+   "date": "2026-12-23",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNG9tV0hvWVE4YWlSVUhHU0EyZ0JxVUoxc21FZE1rTlNYUk00ckJiOXBzRkhaUV80R3JMUjhIX3ZaUjlxNU1vRnpMT2laVUs5ZUZIVlItQ2ZjX1RqTWpLXzNvNUpueEVkREVlUllwb3RHeGNKbnVlVGNnWjY0WjBCUFhWTzVldVJhR3BtZW9KUEVDTVcweWFYdktXOHlRaEc3NG9JVGNjNjhQS090YTRKNm92dDExVGxq?oc=5",
+   "title": "Золото из Турции. В Бишкеке женщину подозревают в серии мошенничеств",
+   "ts": "2026-12-23T07:18:55.791564+00:00",
+   "date": "2026-12-23",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNG9tV0hvWVE4YWlSVUhHU0EyZ0JxVUoxc21FZE1rTlNYUk00ckJiOXBzRkhaUV80R3JMUjhIX3ZaUjlxNU1vRnpMT2laVUs5ZUZIVlItQ2ZjX1RqTWpLXzNvNUpueEVkREVlUllwb3RHeGNKbnVlVGNnWjY0WjBCUFhWTzVldVJhR3BtZW9KUEVDTVcweWFYdktXOHlRaEc3NG9JVGNjNjhQS090YTRKNm92dDExVGxq?oc=5",
+   "title": "Золото из Турции. В Бишкеке женщину подозревают в серии мошенничеств",
+   "ts": "2026-12-23T07:18:55.791564+00:00",
+   "date": "2026-12-23",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXNoVDQzcWkyWV9sa3NCbGcwbWVIUXhpeGg3SUJhVl9rMWF5b2lkMkNYM3NMNDRCUU9HTFdvUnY0V21hVzh1YTlfNUlaU3d5SHhmZTQtUjFEZjNXeVRVVFJrc19IYkhaMkJVLUFieW1fRUZPYjh2SVhqc1U0OGw1dS1OQzFHdThPSlI4dVI2Ty1fbzFfNlllekNfRQ?oc=5",
+   "title": "Золото из Турции. В Бишкеке женщину подозревают в серии мошенничеств",
+   "ts": "2026-12-23T07:18:55.791564+00:00",
+   "date": "2026-12-23",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zN2NnUkJuQnBmUG16VnNZUGI4YUZQc0pNWkpaaHBpcnF4VTdFMWNacWRKZmdKbUlsdTN3RHN4NVp4Vi0wZzZaWm9MQTdwZ0Jv0gFQQVVfeXFMTTM3Y2dSQm5CcGZQbXpWc1lQYjhhRlBzSk1aSlpocGlycXhVN0UxY1pxZEpmZ0ptSWx1M3dEc3g1WnhWLTBnNlpab0xBN3BnQm8?oc=5",
+   "title": "В Бишкеке задержали подозреваемую в мошенничестве на 1,4 млн сомов с закупкой золота",
+   "ts": "2026-12-23T07:18:55.791564+00:00",
+   "date": "2026-12-23",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VZ3VOdG9FMzBQOW8xSEMyaDJRUGdRREtSN3RqcHVRcmZyM2lLS0ZtS2lLS2FMTUduV2FkWko1ODg0VnRGQk5KWEo0WkJfNU5RdGVtQnpJcmF0eThmaHN1S1NWNDBWVDB5ZS02NGlONjXSAVBBVV95cUxNMzdjZ1JCbkJwZlBtelZzWVBiOGFGUHNKTVpKWmhwaXJxeFU3RTFjWnFkSmZnSm1JbHUzd0RzeDVaeFYtMGc2WlpvTEE3cGdCbw?oc=5",
+   "title": "В Бишкеке задержали подозреваемую в мошенничестве на 1,4 млн сомов с закупкой золота",
+   "ts": "2026-12-23T07:18:55.791564+00:00",
+   "date": "2026-12-23",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PRGZKYURzVTZ5X3gtWGVxTU9McFhxa2k1S2pObTRTNFA3SV95XzlVaVV2eWNuU1BGaVJuZkt2bFBLX1c5Y3NIN25IbUpTMVBSbldjSTQtb2FLM2ZwR1M1UkF6V05ScWoyRXlv0gFQQVVfeXFMTTM3Y2dSQm5CcGZQbXpWc1lQYjhhRlBzSk1aSlpocGlycXhVN0UxY1pxZEpmZ0ptSWx1M3dEc3g1WnhWLTBnNlpab0xBN3BnQm8?oc=5",
+   "title": "В Бишкеке задержали подозреваемую в мошенничестве на 1,4 млн сомов с закупкой золота",
+   "ts": "2026-12-23T07:18:55.791564+00:00",
+   "date": "2026-12-23",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3652,11 +3706,23 @@
    "text": "⚡ <b>Молния · 🇧🇪 Бельгия, Анэ</b>\n\n📧 <b>Письмо про обновление плана города — это обман</b>\n📩 Обновите данные вашего магазина для нового плана города. Нужно подписать бумагу.\n❌ Если подписать бумагу, потом потребуют больше 1300 евро за то, чего не было.\n✅ Не подписывай бумагу из такого письма и ничего не плати.\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOaV9CZlc4STlQNXBSMmNqNjZXLW5yNkJHNzNEUFZsTHpJZDI2SVRTamRqRGhudVJtOVhtQlplSzJJaExrN3h6dU1nUzlFM0xZaEZZYndUdFlGM0l6MTFGcFpHVWFQN1k4MXQtRzYzRHVDTXFXZERMYkRkS1VIc3hKb1VJYkZfZHRWSklhTXBMUHpUNVd5UTRNajFVT0ZoMTdvRlFlV1Y3SWdHNDFIaTQ4bG13UTA1Ykk4ZFVEb1NPV0p3Rmh1SUhF?oc=5\">Sudinfo</a>\n\n#другие_схемы #Бельгия",
    "format": "flash",
    "message_id": 122
+  },
+  {
+   "id": "20261223-131855",
+   "ts": "2026-12-23T07:18:55.791635+00:00",
+   "category": "CIS",
+   "title": "Как мошенники угнали 50 машин в Казахстан: приговор организатору громкой афёры",
+   "link": "https://kun.uz/ru/news/2026/12/23/kak-moshenniki-ugnali-50-mashin-v-kazakhstan-prigovor-organizatoru-gromkoy-afyory-65969",
+   "scheme": "other",
+   "country": "Узбекистан",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇺🇿 Узбекистан</b>\n\n🚗 <b>Покупатель «под выкуп» исчезает с твоей машиной — это обман</b>\n\n<b>Что случилось:</b> Группа находила объявления о продаже машин и предлагала купить в рассрочку. Покупатели отдавали небольшой первый взнос и забирали авто. Машины быстро вывозили в Казахстан. Пострадали около 50 человек.\n\n<b>Что пишут:</b> «Беру вашу машину в рассрочку. Первый взнос отдам сразу, дальше буду платить каждый месяц.»\n\n<b>В чём подвох:</b> Доверенность через госуслуги даёт право ездить только внутри страны. Но машину уже на следующее утро вывезли за границу, за рулём сидел посторонний. Через месяц платежи прекратились, а телефоны отключились.\n\n<b>Как узнать обман:</b>\n❌ Покупатель просит машину в рассрочку с малым взносом\n❌ Первый взнос — всего 1–4 тысячи долларов\n❌ После первого платежа телефон отключён\n\n<b>Что делать:</b>\n✅ Проверь покупателя и его документы лично\n✅ Требуй крупный первый взнос и договор\n✅ Не отдавай машину, пока не уверен в человеке\n\n📰 Источник: <a href=\"https://kun.uz/ru/news/2026/12/23/kak-moshenniki-ugnali-50-mashin-v-kazakhstan-prigovor-organizatoru-gromkoy-afyory-65969\">Kun.uz</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n🏘 Скинь в чат дома или района — пусть знают соседи\n\n#другие_схемы #Узбекистан",
+   "format": "full",
+   "message_id": 123
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 4,
- "share_idx": 13,
+ "rule_idx": 1,
+ "share_idx": 14,
  "featured_day": "2026-12-21",
  "for_day": "2026-W52-1"
 }
