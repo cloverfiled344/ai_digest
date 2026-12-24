@@ -1,66 +1,6 @@
 {
  "posted": [
   {
-   "url": "https://ru.sputnik.kg/20261123/otkrytie-gornolyzhnogo-kurorta-ala-too-resort-mvd-moshenniki-1105075827.html",
-   "title": "Перед открытием курорта Ala-Too Resort МВД предупредило о мошенниках. О чем еще",
-   "ts": "2026-11-23T15:18:53.249778+00:00",
-   "date": "2026-11-23",
-   "category": "CIS",
-   "counted": true,
-   "scheme": "prepayment",
-   "country": "Кыргызстан"
-  },
-  {
-   "url": "https://24.kg/article/otkrytie-kurorta-ala-too-resort-mvd-kyrgyzstana-preduprezhdaet-o-moshennikah",
-   "title": "Открытие курорта Аla-Too Resort. МВД Кыргызстана предупреждает о мошенниках",
-   "ts": "2026-11-23T15:18:53.249778+00:00",
-   "date": "2026-11-23",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ1paMEZPdW1qY1dXNjFIT0g1R1A1OFVHUENtdHhYUlRFdmRaengwSEMwbnRBZWxvR2pvTE5kY0toYkt0emMtRnc2SXdheUlocElWSENxMDkwZW5BR2VxbVdkQ3FMQXMxRHo0WnA3QXYwSUlhblViWGUta24tLVNYMm9FLVd1enZCenB0NGFYQTlXQnZKOHRweFhCTnhRNDQ?oc=5",
-   "title": "Открытие курорта Аla-Too Resort. МВД Кыргызстана предупреждает о мошенниках",
-   "ts": "2026-11-23T15:18:53.249778+00:00",
-   "date": "2026-11-23",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmh2WVZUck5maWp2d0hIU0xsY0xINzF4WmxVdG5EZXNxS2hLZThUeXQ4NmF3TTRVMnpBOVh1U3RRekE3U1p1R0JfaHFQQkpoaDlZbkcya3lmR05sZGlndDZ4RzJza0gwTFN6U3B6UUhxLWQ4T2o4NFdxTEc3U2t4Q0RJMkptYm9jOF9Vb1JRRFlLdzJoY0c4VklVcGZBeV9Ndk9paGFkNGlNSmNweENOUFQ0RHA5eTExME5V?oc=5",
-   "title": "Открытие курорта Аla-Too Resort. МВД Кыргызстана предупреждает о мошенниках",
-   "ts": "2026-11-23T15:18:53.249778+00:00",
-   "date": "2026-11-23",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmh2WVZUck5maWp2d0hIU0xsY0xINzF4WmxVdG5EZXNxS2hLZThUeXQ4NmF3TTRVMnpBOVh1U3RRekE3U1p1R0JfaHFQQkpoaDlZbkcya3lmR05sZGlndDZ4RzJza0gwTFN6U3B6UUhxLWQ4T2o4NFdxTEc3U2t4Q0RJMkptYm9jOF9Vb1JRRFlLdzJoY0c4VklVcGZBeV9Ndk9paGFkNGlNSmNweENOUFQ0RHA5eTExME5V?oc=5",
-   "title": "Открытие курорта Аla-Too Resort. МВД Кыргызстана предупреждает о мошенниках",
-   "ts": "2026-11-23T15:18:53.249778+00:00",
-   "date": "2026-11-23",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbDFndXZCMGNQUmRqbW5VUW9YbldyQXNsTXJWbW9Xc1hlaFJ2QUNkZUQtbEpTcDc2MGtvYzJtSkJMcE53Q3UwT2hjRHNIVTAtTHF0N21jMFNyT1ZnOFFTcUluTnY2c0Z3NHJQV1FDOElhY09wcjctVjktbUtKWnJHNEpVeEhJMjk0U3V5ZnZvZzQ0SDUtZnB2Tk5ob2RfUTh0VzhZemFYZ2xiRE5FcDMtU0FFcGlmVzRxUGVYQmdvR1Z4c0kwWFBv?oc=5",
-   "title": "От «замены счётчика» до «выгодных инвестиций»: как мошенники обманывают казахстанских пенсионеров",
-   "ts": "2026-11-23T15:18:53.249778+00:00",
-   "date": "2026-11-23",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGdiMTZybWpuT0JpRGJMOUl2U2RNS25KYXFTZ1Z1Nlh2bUhzSFdzM0syXy1NWGMzb3BDNTcwd2M1RU84SjFNQy1kbFBWUGVyMzFUSU5qUkdrcTFPWnN6LVQ3UWEzaGhkZ29meW41VW1yT3p1NkhadHNPcUtkbWM5N3FXU0k1cUFqZVY4cElXWm9sOHUwQTV6LUxMVUJibTlyOC02cThBRnp5SE45cGxRUGNZZWRqVlc2anlpc19RcnJQNnpXQlFwMndpYzhwUl9OMENFRA?oc=5",
-   "title": "Cuidado com a mensagem: golpistas usam processos reais na Justiça para aplicar o golpe do falso advogado",
-   "ts": "2026-11-24T02:08:24.506548+00:00",
-   "date": "2026-11-24",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "other",
-   "country": "Бразилия"
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN3V0OTJxSU9laHNibmhYaTJWdXYzMlk1RDlyWmJUNjhkalMtXy1oclcwNGwzTldnTEtyOGRya1dWZEwwRVZ1RnZLSTJLRFVlSDEtVVBlcUFWYTZHeVNVekxwak8wU0NPS1FDaDNPdTZKaVhGek5MdVA0MjY1ZzZzaVBWUEtSNU5ONVIzY0tPWWZGVURweFpCOEVDR1pVVEttcnZPSE8zWXBoYkJCQW9wNjdFTEhxbFZJd2hLUWRTa19HRC1ZSTlMaGEtUk1lQXd4QVoxddIB2gFBVV95cUxObFNKbmFYN2F6cFJTR2plejFfWTBqZGttVGUzNkR5bzlsTTA3ek91Qnp4NmREVjhvXzd2ZG5TNUhZcndVMTVlNUdjSkJ0NHAxRG9rdFozUy11dGM5TG5GczBVMlBXMGZ4aHVuNHNjdjlrckUzY3Atak5GTkZpdE1LWV9xdjBid2JJT05QRmJYUHViSno5aDlWVnpLczZWUlk3ZjAyYmE1MFpnUUZQRkRzbldJVUV0eUJTNUstOGNDT0Y5UlBWcVdxeTZMZkprVlNjOGdZVUZzOG5rQQ?oc=5",
    "title": "Digital Arrest Fraud Case: CBI Takes Over Probe Into ₹1.74-Crore Scam Targeting Kolkata Senior Citizen",
    "ts": "2026-11-24T03:19:17.104983+00:00",
@@ -2997,6 +2937,40 @@
      }
     ]
    }
+  },
+  {
+   "url": "https://economictimes.indiatimes.com/world/us/trump-account-scam-alert-fake-claim-your-childs-trump-account-texts-how-the-government-actually-contacts-parents-official-emails-texts-and-calls-to-know-about/articleshow/136994540.cms",
+   "title": "Trump account scam alert: Fake \"claim your child’s Trump Account” texts - how the government actually contacts parents: official emails, texts and calls to know about",
+   "ts": "2026-12-24T03:18:40.519832+00:00",
+   "date": "2026-12-24",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "США"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPQXRTYmplb0twWnV4R1JzNVQ3U3NJM2ZJMFlMeE5acFVZUzhLZk11YU5jNS10V0ZlVGhCMFdJYktWWl9tcjU5NkVuNjRFcU1ieWlleVFoT2JJdFhqTHYtR2swbzFpeTJ6YVllSEFDLXZGdzBET09QRWVRUGowcEFMWTgwLXZnRExLeTlLWjNoWDFmY0syN0FpSGgyNjZHVGdwenNGV3R4NklXNkJjelJZd21DRnpVc3k4bUVEc3J1YV93Z1dkUk43cVhiYndnalpCNFA3SVFEUmM0QzlWdTJ1ZjhpYmJKaW8xM1lKdERXSGUxU0s5NXhKZXJyaXR5a25JaF90alh1OFhXWWFMRDczV1l0ZW1meGtRVGxkczRZd0YxZ0p4QTNnYTBxWnFTZmpQU2FDR1JRQlU0TkFiSl9iRFl0WdIByAJBVV95cUxQVW1zaXlMWDNfVG96ZHFDNVNIcDc5NEx4RUMyYVZ1a2VqekJZZ2xpbHlaejZqNlVKaDJLQmlSSEs5ZkZHZ1RDMFE1Z2hucEQ5UmdzeXlOUWd4eFJRTkVnT09oZTJtVlA3SVZIS3FaVFV2bi1zUUNqYW5tYW1fRWFMcHZ5UU1zTnhrcE9DemplLW5xdDFpT19IZWRUaTBsd2hVSTdNSFZuenBPV0w3cW55ZzBqSUozSzNVbVAtSFppYmotNkVoQmdrcmhRZ2Q5X2duWEpnM1drOHNBZ1lSc3F1UWZ5bUd5ZEtqeDJhOUhvYWgwd0NuNEs3a01fNlNGemRqTWwxbkNGTVN6WlJnNVAzOTJzbHNvcGF4TDBmTU5SWTlqYkF5bkNaT2M1eUNVZ25MRmNkQVNCa1lzX1RhdUlSU3NyUlh2NWlD?oc=5",
+   "title": "Trump account scam alert: Fake 'claim your child’s Trump Account' texts - how the government actually cont",
+   "ts": "2026-12-24T03:18:40.519832+00:00",
+   "date": "2026-12-24",
+   "category": "WORLD",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPQXRTYmplb0twWnV4R1JzNVQ3U3NJM2ZJMFlMeE5acFVZUzhLZk11YU5jNS10V0ZlVGhCMFdJYktWWl9tcjU5NkVuNjRFcU1ieWlleVFoT2JJdFhqTHYtR2swbzFpeTJ6YVllSEFDLXZGdzBET09QRWVRUGowcEFMWTgwLXZnRExLeTlLWjNoWDFmY0syN0FpSGgyNjZHVGdwenNGV3R4NklXNkJjelJZd21DRnpVc3k4bUVEc3J1YV93Z1dkUk43cVhiYndnalpCNFA3SVFEUmM0QzlWdTJ1ZjhpYmJKaW8xM1lKdERXSGUxU0s5NXhKZXJyaXR5a25JaF90alh1OFhXWWFMRDczV1l0ZW1meGtRVGxkczRZd0YxZ0p4QTNnYTBxWnFTZmpQU2FDR1JRQlU0TkFiSl9iRFl0WdIByAJBVV95cUxQVW1zaXlMWDNfVG96ZHFDNVNIcDc5NEx4RUMyYVZ1a2VqekJZZ2xpbHlaejZqNlVKaDJLQmlSSEs5ZkZHZ1RDMFE1Z2hucEQ5UmdzeXlOUWd4eFJRTkVnT09oZTJtVlA3SVZIS3FaVFV2bi1zUUNqYW5tYW1fRWFMcHZ5UU1zTnhrcE9DemplLW5xdDFpT19IZWRUaTBsd2hVSTdNSFZuenBPV0w3cW55ZzBqSUozSzNVbVAtSFppYmotNkVoQmdrcmhRZ2Q5X2duWEpnM1drOHNBZ1lSc3F1UWZ5bUd5ZEtqeDJhOUhvYWgwd0NuNEs3a01fNlNGemRqTWwxbkNGTVN6WlJnNVAzOTJzbHNvcGF4TDBmTU5SWTlqYkF5bkNaT2M1eUNVZ25MRmNkQVNCa1lzX1RhdUlSU3NyUlh2NWlD?oc=5",
+   "title": "Trump account scam alert: Fake 'claim your child’s Trump Account' texts - how the government actually cont",
+   "ts": "2026-12-24T03:18:40.519832+00:00",
+   "date": "2026-12-24",
+   "category": "WORLD",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPQXRTYmplb0twWnV4R1JzNVQ3U3NJM2ZJMFlMeE5acFVZUzhLZk11YU5jNS10V0ZlVGhCMFdJYktWWl9tcjU5NkVuNjRFcU1ieWlleVFoT2JJdFhqTHYtR2swbzFpeTJ6YVllSEFDLXZGdzBET09QRWVRUGowcEFMWTgwLXZnRExLeTlLWjNoWDFmY0syN0FpSGgyNjZHVGdwenNGV3R4NklXNkJjelJZd21DRnpVc3k4bUVEc3J1YV93Z1dkUk43cVhiYndnalpCNFA3SVFEUmM0QzlWdTJ1ZjhpYmJKaW8xM1lKdERXSGUxU0s5NXhKZXJyaXR5a25JaF90alh1OFhXWWFMRDczV1l0ZW1meGtRVGxkczRZd0YxZ0p4QTNnYTBxWnFTZmpQU2FDR1JRQlU0TkFiSl9iRFl0WdIByAJBVV95cUxQVW1zaXlMWDNfVG96ZHFDNVNIcDc5NEx4RUMyYVZ1a2VqekJZZ2xpbHlaejZqNlVKaDJLQmlSSEs5ZkZHZ1RDMFE1Z2hucEQ5UmdzeXlOUWd4eFJRTkVnT09oZTJtVlA3SVZIS3FaVFV2bi1zUUNqYW5tYW1fRWFMcHZ5UU1zTnhrcE9DemplLW5xdDFpT19IZWRUaTBsd2hVSTdNSFZuenBPV0w3cW55ZzBqSUozSzNVbVAtSFppYmotNkVoQmdrcmhRZ2Q5X2duWEpnM1drOHNBZ1lSc3F1UWZ5bUd5ZEtqeDJhOUhvYWgwd0NuNEs3a01fNlNGemRqTWwxbkNGTVN6WlJnNVAzOTJzbHNvcGF4TDBmTU5SWTlqYkF5bkNaT2M1eUNVZ25MRmNkQVNCa1lzX1RhdUlSU3NyUlh2NWlD?oc=5",
+   "title": "Trump account scam alert: Fake 'claim your child’s Trump Account' texts - how the government actually cont",
+   "ts": "2026-12-24T03:18:40.519832+00:00",
+   "date": "2026-12-24",
+   "category": "WORLD",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3696,10 +3670,22 @@
    "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n🎁 <b>Коробка косметики за 1100 тенге и «оплати доставку» — обман</b>\n\n<b>Что пишут:</b> «Получи коробку косметики за 1100 тенге или даже бесплатно! Пройди опрос и оплати только доставку по ссылке.»\n\n<b>В чём подвох:</b> Ссылка ведёт на поддельный сайт, где просят данные карты. Вместо одной оплаты оформляется подписка: около 30 000 тенге каждые 14 дней. Об этом написано мелким шрифтом внизу формы.\n\n<b>Что делать:</b>\n✅ Не вводи данные карты на сайте по ссылке из рекламы\n✅ Проверяй акцию на официальном сайте магазина\n✅ Читай мелкий шрифт под формой оплаты\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNalR3YUpEWnpnWV9FYjRvOVR6aFFWWTlUY2FrX0pBRG94cEQtTUtrdHlCclZrOC1naG1tc1djc1V4ekFnbkZOZ3pYTkFNT3hOUWNnZXNHZG51c2QwRHA3c2ppcjRVMHROQ2owVFN5dGREcGpXQl9IQ0RpSE9sY2VVWjgwY0U3WGo1YUMxMDRLekIwUVJ3QklvRjB3a3BwaUxETmNjMTFTMERaSHhoazh2R1hCUk1JWnBfbDBMZmgzczJQWGZtRGRhWW92S21fWVZPRktka01wb9IB3AFBVV95cUxOeDVhVnZnVDZZeE9jUHlxN1l0ZVU1UHR1aDlzYUZGOWZQYk1EU21mMHpKUVNjNkd0WUxvbnMzN3JMcVJrUVFxT0l0SEVBTFRhbE9CNkdCcERsR2Z0bGx4U01xeFhGY0dJSW05UkxXcS01dTZjSk1tOEQtUnZXOFVicUJKZHV3dmpIVVlaNDF4bVVMSDM5dUZ5M2RhOTEyQmVFQlpNc3ZUTFdzaHRmUXNGUXRoTGtXczN3UEdlN0o3dWpIS1ByZFhDUHpOYVkyU3lFTW1LS1ppeTBTNWIt?oc=5\">Liter.kz</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n🙌 Перешли тому, кто всегда берёт трубку с незнакомых номеров\n\n#фишинг #Казахстан",
    "format": "featured",
    "message_id": 124
+  },
+  {
+   "id": "20261224-091840",
+   "ts": "2026-12-24T03:18:40.519908+00:00",
+   "category": "WORLD",
+   "title": "Trump account scam alert: Fake \"claim your child’s Trump Account” texts - how the government actually contacts parents: official emails, texts and calls to know about",
+   "link": "https://economictimes.indiatimes.com/world/us/trump-account-scam-alert-fake-claim-your-childs-trump-account-texts-how-the-government-actually-contacts-parents-official-emails-texts-and-calls-to-know-about/articleshow/136994540.cms",
+   "scheme": "phishing",
+   "country": "США",
+   "text": "⚡ <b>Молния · 🇺🇸 США</b>\n\n📱 <b>SMS со ссылкой на детский счёт — это обман</b>\n📩 «Получите государственный счёт для вашего ребёнка. Перейдите по ссылке и введите данные»\n❌ Обещают счёт от государства, чтобы выманить твои данные или деньги через ссылку.\n✅ Не жми на ссылку в SMS, а зайди на официальный сайт сам\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://economictimes.indiatimes.com/world/us/trump-account-scam-alert-fake-claim-your-childs-trump-account-texts-how-the-government-actually-contacts-parents-official-emails-texts-and-calls-to-know-about/articleshow/136994540.cms\">The Economic Times</a>\n\n#фишинг #США",
+   "format": "flash",
+   "message_id": 125
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
+ "rule_idx": 3,
  "share_idx": 15,
  "featured_day": "2026-12-23",
  "for_day": "2026-W52-1"
