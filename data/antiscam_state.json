@@ -1,86 +1,6 @@
 {
  "posted": [
   {
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qMmoxRGhiZmU1bFhzTHRLYmRfUWtsazM5Y3BxYXdsbXExbWphR1NjaHRYVFFDS1BxWjVFTnl0WmpBeG43ZWVna1FNclZFWE9NNnFBSHhkalBWQ0J0UGc?oc=5",
-   "title": "Мошенники похитили более $37 млн у американских инвесторов через фейковые криптобиржи",
-   "ts": "2026-11-24T13:33:05.635541+00:00",
-   "date": "2026-11-24",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "investment",
-   "country": "США"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGtSaWNZYWtMQU44eTdocUNycWkyMFZ0NEticlZCck1yc2JwRWpwazdHZHAtQ1ZuSHhYS0hWUkRWT1d2clZaNDhoX29BSVBweWNQVllNbzV4ZldXekd4OWZvdDlqdDVRbURLVmxkbi1EYm9tajZ5N2dCdGZFVjZJZkt1cDNPTks2bWduZE96ejVhY2MzeWc?oc=5",
-   "title": "Счета открывают с помощью дипфейков: Нацбанк готовит ответ мошенникам — Деловые новости Казахстана",
-   "ts": "2026-11-24T15:19:54.907132+00:00",
-   "date": "2026-11-24",
-   "category": "CIS",
-   "counted": true,
-   "scheme": "other",
-   "country": "Казахстан"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGtSaWNZYWtMQU44eTdocUNycWkyMFZ0NEticlZCck1yc2JwRWpwazdHZHAtQ1ZuSHhYS0hWUkRWT1d2clZaNDhoX29BSVBweWNQVllNbzV4ZldXekd4OWZvdDlqdDVRbURLVmxkbi1EYm9tajZ5N2dCdGZFVjZJZkt1cDNPTks2bWduZE96ejVhY2MzeWc?oc=5",
-   "title": "Счета открывают с помощью дипфейков: Нацбанк готовит ответ мошенникам — Деловые новости Казахстана",
-   "ts": "2026-11-24T15:19:54.907132+00:00",
-   "date": "2026-11-24",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ldXQ0VUllUGVmUGI2bkxFeUVqcklHNWphLVRucjNFWXgwdzlYZ1RJdUU0eVNTWkpsOUhGS1hfVERhUDR6YWVwMGUtSEpZZ3JDRm5RbU9qZnRfc0ZuNVBzZWs1LW9sVVhX?oc=5",
-   "title": "Мошенники создают фейковые сайты таможни: как не попасться при оформлении авто",
-   "ts": "2026-11-24T15:19:54.907132+00:00",
-   "date": "2026-11-24",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRW9sMFh4X1IxOXkzSF8tNkFuY3hkZUNqR2lFT0d6c2VfWGVoakVjNC1UT29SSGIzeG5tR1dGRXRURFZrYUxTOTgyMmNRSTZ4VGZjRE10alpYTXh6UWRtMXRiaFdNZDNGUWFicVYxTkdZZDZsb1lLcHhJVVBmOE9ndEwxMUNreE13YzU4?oc=5",
-   "title": "Мошенники создали фейковый сайт беларусской таможни",
-   "ts": "2026-11-24T15:19:54.907132+00:00",
-   "date": "2026-11-24",
-   "category": "CIS",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcEtCZklnNU1ZenA5SVp5MjdaclBWeXoyRHI4bXVaeC1PVkdwNjFYNUY4WkItZ1dFV0RkSEpMc0MyQWZHSURMUTdfODYxbXAxRjhQTnJPY1FGdURpa2R3UldTbU8wMWtlT3ZmTERwMnQ4bTJxcmhpT284bVI3TENuaGJ0cWRFZjhpZmQwSGdlZXJzQS1TWFFobmdzaVFZT1poNnFQbVA5eWFsR2lFMVlUSnFZeTJsZS1rbGRQZWJJeUQzR2NFZDJhNGxONjI5MFY5cjhPWGktRWNFUHZDN3RJa2FDUlFENEJDTDJvYUlKLXlkVGo2bVpGUTc2Tmk?oc=5",
-   "title": "Surat Police Bust Cyber Fraud Ring in Madhya Pradesh After Elderly Man Loses ₹9.02 Lakh to APK Scam",
-   "ts": "2026-11-24T18:20:16.688809+00:00",
-   "date": "2026-11-25",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "phishing",
-   "country": "Индия"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0p3elE0M3FkNXJpckktNTdmNkVWc2hSbFdFdklvbU1Uc3FScldhY09RclIxblJDZEVUaWFhN1NmVUdQR0h2aG5WYTVXbmZvSmJwYXZ3cVkwZHZ6eXNIdGNCeU44ZzdrYVhNb2o1Ym5DZS14Qld3OWFldnV5UjFxc21FaEN2OHdZM1RneDliazhBQ1k?oc=5",
-   "title": "Warning about SMS messages impersonating NAPAS with various scam scenarios.",
-   "ts": "2026-11-25T00:18:03.730510+00:00",
-   "date": "2026-11-25",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "bank_call",
-   "country": "Вьетнам"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0p3elE0M3FkNXJpckktNTdmNkVWc2hSbFdFdklvbU1Uc3FScldhY09RclIxblJDZEVUaWFhN1NmVUdQR0h2aG5WYTVXbmZvSmJwYXZ3cVkwZHZ6eXNIdGNCeU44ZzdrYVhNb2o1Ym5DZS14Qld3OWFldnV5UjFxc21FaEN2OHdZM1RneDliazhBQ1k?oc=5",
-   "title": "Warning about SMS messages impersonating NAPAS with various scam scenarios.",
-   "ts": "2026-11-25T00:18:03.730510+00:00",
-   "date": "2026-11-25",
-   "category": "WORLD",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0p3elE0M3FkNXJpckktNTdmNkVWc2hSbFdFdklvbU1Uc3FScldhY09RclIxblJDZEVUaWFhN1NmVUdQR0h2aG5WYTVXbmZvSmJwYXZ3cVkwZHZ6eXNIdGNCeU44ZzdrYVhNb2o1Ym5DZS14Qld3OWFldnV5UjFxc21FaEN2OHdZM1RneDliazhBQ1k?oc=5",
-   "title": "Warning about SMS messages impersonating NAPAS with various scam scenarios.",
-   "ts": "2026-11-25T00:18:03.730510+00:00",
-   "date": "2026-11-25",
-   "category": "WORLD",
-   "counted": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1E2ZHpjZDlwejJESklSbHh1b004ZE5aYk1tYjFoNEZfWGhxRmdTSXM0VjcyalRFYkhYeVFMMlV0QnUxS2tDM3JobUVuQXBfbmFYZ2VBT1dJc0NSWDdnTW5sTDFZSkFnMUFEdkNkVmxUS1JaRDVKdDdfYUE0emxQcDJIcmFZN2pWVUNSTElSNXg2VlpkVnJzOVYtTkpFMm5tU2VPRGlmR3V6UXJO?oc=5",
    "title": "Мошенники придумали новую схему обмана с самозапретом на кредиты через «Госуслуги",
    "ts": "2026-11-25T03:19:28.396276+00:00",
@@ -2955,6 +2875,32 @@
      }
     ]
    }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2poNFIweXdwU1U2ZnJzY1FfdFBnOWVBZDJrNkVtVFNYa3NQTXN6dWF4c1Utekl3M0NTRVkxUzVjX0RUTFJXbkVrWTRjUlFSbkRTU0NaZnB3R0pUVDVEMkJQRTZvRXItaWRiQmpxV01JX1IzNWNlWlZ2RUxYMExRVVRhbGZiaEt1ZlcyaWEtQ2FIaFZ2UlV4QmhDaXpqR19HbE1VVtIBuAFBVV95cUxQNDRXajEyakl4M01zZXVhcHVSbFBvd0VxS3VWV1kyNDAwTmJfMXNlV0xVYW9nUmszajB2R2g5NE0xd3JYRjRJNVcwUUJFLXRxaXdrT0xHbUlsX0tMS0trbVpmdE40MHFFN2FFOEhzV3VFbEVPUWdjWDYzTndLSlB2VWtPMTdNNk5lQWt5SkJ6N0htelNXVWxUR3g3aXhHTXB0ZDFpWmxQWFpMMHZMaXB0TEJKNVQwTkw0?oc=5",
+   "title": "Minnesota Commerce Department warns of multi-layered impersonation scams",
+   "ts": "2026-12-25T03:18:43.038765+00:00",
+   "date": "2026-12-25",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "bank_call",
+   "country": "США"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2poNFIweXdwU1U2ZnJzY1FfdFBnOWVBZDJrNkVtVFNYa3NQTXN6dWF4c1Utekl3M0NTRVkxUzVjX0RUTFJXbkVrWTRjUlFSbkRTU0NaZnB3R0pUVDVEMkJQRTZvRXItaWRiQmpxV01JX1IzNWNlWlZ2RUxYMExRVVRhbGZiaEt1ZlcyaWEtQ2FIaFZ2UlV4QmhDaXpqR19HbE1VVtIBuAFBVV95cUxQNDRXajEyakl4M01zZXVhcHVSbFBvd0VxS3VWV1kyNDAwTmJfMXNlV0xVYW9nUmszajB2R2g5NE0xd3JYRjRJNVcwUUJFLXRxaXdrT0xHbUlsX0tMS0trbVpmdE40MHFFN2FFOEhzV3VFbEVPUWdjWDYzTndLSlB2VWtPMTdNNk5lQWt5SkJ6N0htelNXVWxUR3g3aXhHTXB0ZDFpWmxQWFpMMHZMaXB0TEJKNVQwTkw0?oc=5",
+   "title": "Minnesota Commerce Department warns of multi-layered impersonation scams",
+   "ts": "2026-12-25T03:18:43.038765+00:00",
+   "date": "2026-12-25",
+   "category": "WORLD",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2poNFIweXdwU1U2ZnJzY1FfdFBnOWVBZDJrNkVtVFNYa3NQTXN6dWF4c1Utekl3M0NTRVkxUzVjX0RUTFJXbkVrWTRjUlFSbkRTU0NaZnB3R0pUVDVEMkJQRTZvRXItaWRiQmpxV01JX1IzNWNlWlZ2RUxYMExRVVRhbGZiaEt1ZlcyaWEtQ2FIaFZ2UlV4QmhDaXpqR19HbE1VVtIBuAFBVV95cUxQNDRXajEyakl4M01zZXVhcHVSbFBvd0VxS3VWV1kyNDAwTmJfMXNlV0xVYW9nUmszajB2R2g5NE0xd3JYRjRJNVcwUUJFLXRxaXdrT0xHbUlsX0tMS0trbVpmdE40MHFFN2FFOEhzV3VFbEVPUWdjWDYzTndLSlB2VWtPMTdNNk5lQWt5SkJ6N0htelNXVWxUR3g3aXhHTXB0ZDFpWmxQWFpMMHZMaXB0TEJKNVQwTkw0?oc=5",
+   "title": "Minnesota Commerce Department warns of multi-layered impersonation scams",
+   "ts": "2026-12-25T03:18:43.038765+00:00",
+   "date": "2026-12-25",
+   "category": "WORLD",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -2963,17 +2909,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261125-091928",
-   "ts": "2026-11-25T03:19:28.396370+00:00",
-   "category": "CIS",
-   "title": "Мошенники придумали новую схему обмана с самозапретом на кредиты через «Госуслуги",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1E2ZHpjZDlwejJESklSbHh1b004ZE5aYk1tYjFoNEZfWGhxRmdTSXM0VjcyalRFYkhYeVFMMlV0QnUxS2tDM3JobUVuQXBfbmFYZ2VBT1dJc0NSWDdnTW5sTDFZSkFnMUFEdkNkVmxUS1JaRDVKdDdfYUE0emxQcDJIcmFZN2pWVUNSTElSNXg2VlpkVnJzOVYtTkpFMm5tU2VPRGlmR3V6UXJO?oc=5",
-   "scheme": "bank_call",
-   "country": "Россия",
-   "text": "📍 <b>🇷🇺 Россия</b>\n\n⚠️ <b>Новая уловка мошенников: самозапрет на кредиты и «Госуслуги»</b>\n\n<b>Что случилось</b>\nПоявилась новая схема обмана, в которой мошенники используют самозапрет на кредиты и портал «Госуслуги». Подробностей в материале нет, известно только это из заголовка.\n\n<b>Как работает схема</b>\nПодробности схемы в материале не раскрыты. Судя по заголовку, мошенники прикрываются известной услугой самозапрета на кредиты и именем портала «Госуслуги». Обычно в таких случаях людей пугают или торопят, чтобы они сами назвали данные или сделали то, о чём просят. Проверяйте любую «помощь с защитой от кредитов» только через официальный сайт или приложение.\n\n<b>🚩 Признаки обмана</b>\n• Кто-то сам пишет или звонит и говорит от имени «Госуслуг» или другого госоргана\n• Вас торопят: «сделайте срочно, иначе оформят кредит»\n• Просят назвать код из SMS, пароль или данные карты\n• Присылают ссылку, а не предлагают зайти на сайт самостоятельно\n\n<b>✅ Как защититься</b>\n• Не называйте коды из SMS и пароли никому, даже если собеседник представился сотрудником госоргана. Положите трубку и сами зайдите в официальное приложение или на сайт.\n• Самозапрет на кредиты оформляйте только на официальном портале, который открыли сами, а не по ссылке из сообщения.\n• Если уже передали данные или деньги, сразу позвоните в банк по номеру на карте и заблокируйте её. Затем обратитесь в полицию.\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1E2ZHpjZDlwejJESklSbHh1b004ZE5aYk1tYjFoNEZfWGhxRmdTSXM0VjcyalRFYkhYeVFMMlV0QnUxS2tDM3JobUVuQXBfbmFYZ2VBT1dJc0NSWDdnTW5sTDFZSkFnMUFEdkNkVmxUS1JaRDVKdDdfYUE0emxQcDJIcmFZN2pWVUNSTElSNXg2VlpkVnJzOVYtTkpFMm5tU2VPRGlmR3V6UXJO?oc=5\">Телеканал ЯПервый</a>\n\n#звонок_из_банка #разбор #СНГ #Россия",
-   "message_id": 62
-  },
   {
    "id": "20261125-121806",
    "ts": "2026-11-25T06:18:06.811554+00:00",
@@ -3679,10 +3614,22 @@
    "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан, Астана</b>\n\n🎫 <b>Билеты на концерт в мессенджере, второй в подарок — это обман</b>\n\n<b>Что пишут:</b> «Есть билеты на Иглесиаса. Могу забронировать. Возьмёшь один — второй в подарок. Переведи деньги, пришлю билет.»\n\n<b>В чём подвох:</b> Мужчина сам рисовал билеты в программе для картинок. Он брал деньги вперёд и обещал бронь и подарки. Обман вскрывался только у входа: человека не пускали на концерт.\n\n<b>Что делать:</b>\n✅ Покупай билеты только у официального продавца\n✅ Не переводи деньги незнакомцу в мессенджере\n✅ Не верь акциям вроде «второй билет в подарок»\n\n📰 Источник: <a href=\"https://tengrinews.kz/kazakhstan_news/biletyi-bilana-asti-enrike-iglesiasa-risoval-ofitser-615906/\">Tengrinews</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n📲 Отправь маме — ей такое тоже может прийти\n\n#предоплата #Казахстан",
    "format": "featured",
    "message_id": 127
+  },
+  {
+   "id": "20261225-091843",
+   "ts": "2026-12-25T03:18:43.038836+00:00",
+   "category": "WORLD",
+   "title": "Minnesota Commerce Department warns of multi-layered impersonation scams",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2poNFIweXdwU1U2ZnJzY1FfdFBnOWVBZDJrNkVtVFNYa3NQTXN6dWF4c1Utekl3M0NTRVkxUzVjX0RUTFJXbkVrWTRjUlFSbkRTU0NaZnB3R0pUVDVEMkJQRTZvRXItaWRiQmpxV01JX1IzNWNlWlZ2RUxYMExRVVRhbGZiaEt1ZlcyaWEtQ2FIaFZ2UlV4QmhDaXpqR19HbE1VVtIBuAFBVV95cUxQNDRXajEyakl4M01zZXVhcHVSbFBvd0VxS3VWV1kyNDAwTmJfMXNlV0xVYW9nUmszajB2R2g5NE0xd3JYRjRJNVcwUUJFLXRxaXdrT0xHbUlsX0tMS0trbVpmdE40MHFFN2FFOEhzV3VFbEVPUWdjWDYzTndLSlB2VWtPMTdNNk5lQWt5SkJ6N0htelNXVWxUR3g3aXhHTXB0ZDFpWmxQWFpMMHZMaXB0TEJKNVQwTkw0?oc=5",
+   "scheme": "bank_call",
+   "country": "США",
+   "text": "⚡ <b>Молния · 🇺🇸 США, Миннесота</b>\n\n🏦 <b>Звонок от «банка», потом от «полиции» — это обман</b>\n📩 Вы должны деньги. Если не поможете, мы передадим дело в полицию — они с вами свяжутся\n❌ Сначала тебе звонит «банк». Потом звонит «полицейский» и подтверждает его слова. Так тебе проще поверить.\n✅ Не звони по номеру из звонка — найди номер банка или полиции сам\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2poNFIweXdwU1U2ZnJzY1FfdFBnOWVBZDJrNkVtVFNYa3NQTXN6dWF4c1Utekl3M0NTRVkxUzVjX0RUTFJXbkVrWTRjUlFSbkRTU0NaZnB3R0pUVDVEMkJQRTZvRXItaWRiQmpxV01JX1IzNWNlWlZ2RUxYMExRVVRhbGZiaEt1ZlcyaWEtQ2FIaFZ2UlV4QmhDaXpqR19HbE1VVtIBuAFBVV95cUxQNDRXajEyakl4M01zZXVhcHVSbFBvd0VxS3VWV1kyNDAwTmJfMXNlV0xVYW9nUmszajB2R2g5NE0xd3JYRjRJNVcwUUJFLXRxaXdrT0xHbUlsX0tMS0trbVpmdE40MHFFN2FFOEhzV3VFbEVPUWdjWDYzTndLSlB2VWtPMTdNNk5lQWt5SkJ6N0htelNXVWxUR3g3aXhHTXB0ZDFpWmxQWFpMMHZMaXB0TEJKNVQwTkw0?oc=5\">KTTC | Rochester, MN</a>\n\n#звонок_из_банка #США",
+   "format": "flash",
+   "message_id": 128
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 1,
+ "rule_idx": 2,
  "share_idx": 2,
  "featured_day": "2026-12-24",
  "for_day": "2026-W52-1"
