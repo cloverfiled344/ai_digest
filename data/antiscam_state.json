@@ -2875,6 +2875,84 @@
    "date": "2026-12-25",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3VLU3JUMlFESkV5VDRRWVhobGxrVHhDMVZ5SnlZTDRuTHd1UllxcmExRTJBQlQ3eHpaQ0hIeTJxeEdaR21HZ05EVmVoc1E4V05uSWE4SVFfaWJJMkthcWZzbEMyQ3FISmJlSGpDQTgwclJVTTJhN2lTdjJfNzVXbXp2OXVxUEFJWnNtVWJ5TVlmcE1hLUpxWmtjWG5XQzRsQWMxUTl0NA?oc=5",
+   "title": "В Казахстане выявили новый способ мошенничества с нотариальными документами",
+   "ts": "2026-12-25T12:19:48.932695+00:00",
+   "date": "2026-12-25",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "Казахстан",
+   "shot": {
+    "contact": "Продавец",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Вот договор купли-продажи. Проверь его по QR-коду на странице."
+     },
+     {
+      "from": "them",
+      "text": "Документ найден в базе. Проверка пройдена успешно."
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Просят скан QR-кода"
+     },
+     {
+      "msg": 1,
+      "text": "Готовая «проверка»"
+     },
+     {
+      "msg": 1,
+      "text": "Нет номера и кода"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3VLU3JUMlFESkV5VDRRWVhobGxrVHhDMVZ5SnlZTDRuTHd1UllxcmExRTJBQlQ3eHpaQ0hIeTJxeEdaR21HZ05EVmVoc1E4V05uSWE4SVFfaWJJMkthcWZzbEMyQ3FISmJlSGpDQTgwclJVTTJhN2lTdjJfNzVXbXp2OXVxUEFJWnNtVWJ5TVlmcE1hLUpxWmtjWG5XQzRsQWMxUTl0NA?oc=5",
+   "title": "В Казахстане выявили новый способ мошенничества с нотариальными документами",
+   "ts": "2026-12-25T12:19:48.932695+00:00",
+   "date": "2026-12-25",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3VLU3JUMlFESkV5VDRRWVhobGxrVHhDMVZ5SnlZTDRuTHd1UllxcmExRTJBQlQ3eHpaQ0hIeTJxeEdaR21HZ05EVmVoc1E4V05uSWE4SVFfaWJJMkthcWZzbEMyQ3FISmJlSGpDQTgwclJVTTJhN2lTdjJfNzVXbXp2OXVxUEFJWnNtVWJ5TVlmcE1hLUpxWmtjWG5XQzRsQWMxUTl0NA?oc=5",
+   "title": "В Казахстане выявили новый способ мошенничества с нотариальными документами",
+   "ts": "2026-12-25T12:19:48.932695+00:00",
+   "date": "2026-12-25",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVlVrZjNuelNLU2tYWUNJUXk3YWtubGNaRFpKaFZ4aGlxY0drNXhhYzdlWEJ2SUpTOUctV0JLQ2dKWGY3UUI3WGxlcGRidERtaTk1dnVfYlIzQi05TlNZWFgyYUpaZGhlYmJhLUxHRGZKSzRCTDFoay15eDJmbzB2b3ozbkgzUXl5TzRoVzRKQkNadmNGZ0VqMFhKR0VQclJ3SG1zMjZfVjJUWEVDVDJz?oc=5",
+   "title": "В Казахстане обнаружили поддельный портал для проверки нотариальных документов",
+   "ts": "2026-12-25T12:19:48.932695+00:00",
+   "date": "2026-12-25",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVlVrZjNuelNLU2tYWUNJUXk3YWtubGNaRFpKaFZ4aGlxY0drNXhhYzdlWEJ2SUpTOUctV0JLQ2dKWGY3UUI3WGxlcGRidERtaTk1dnVfYlIzQi05TlNZWFgyYUpaZGhlYmJhLUxHRGZKSzRCTDFoay15eDJmbzB2b3ozbkgzUXl5TzRoVzRKQkNadmNGZ0VqMFhKR0VQclJ3SG1zMjZfVjJUWEVDVDJz?oc=5",
+   "title": "В Казахстане обнаружили поддельный портал для проверки нотариальных документов",
+   "ts": "2026-12-25T12:19:48.932695+00:00",
+   "date": "2026-12-25",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMVhtM2k2QXVReWt4bjdmR3FvVjJDRGxxelNBWnJ0d21IZzVQMjB1am14dHR6N1kycnU0SDJSbC1zdEJNM3RmYm54andzeTRTTHFXSGkyZGFOMkk5TS1xM0FoaElySjhhUGpYY1VpTEFReERvcm1mWGpWSzQ5cFVidXNkNTREc2VsTUprOUgyd3FwalBhbEpVRTV1eGx4RWFoUWc?oc=5",
+   "title": "Мошенники создали поддельный сайт и выдают фальшивые доверенности",
+   "ts": "2026-12-25T12:19:48.932695+00:00",
+   "date": "2026-12-25",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -2883,17 +2961,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261125-151805",
-   "ts": "2026-11-25T09:18:05.802614+00:00",
-   "category": "TIP",
-   "title": "предоплата за товар продавцу из Instagram или Telegram",
-   "link": "evergreen:предоплата за товар продавцу из Instagram или Telegram",
-   "scheme": null,
-   "country": null,
-   "text": "📍 <b>💡 Напоминание о схеме</b>\n\n⚠️ <b>Предоплата продавцу из Instagram или Telegram: как не потерять деньги</b>\n\nПокупки у продавцов в Instagram и Telegram стали привычными, и мошенники этим пользуются. Эта схема простая, поэтому на неё попадаются даже осторожные люди.\n\n<b>Как работает схема</b>\nМошенник создаёт яркую страницу с товарами по заманчивой цене. Он просит перевести предоплату на карту и торопит: «осталась последняя штука», «скидка только сегодня». Так он давит на срочность и желание сэкономить. После перевода продавец пропадает или просит доплатить за «доставку» или «страховку».\n\n<b>🚩 Признаки обмана</b>\n• Цена заметно ниже, чем в других магазинах\n• Продавец торопит и не даёт времени подумать\n• Берёт только предоплату на карту частного лица и не соглашается на оплату при получении\n• Страница новая, отзывы выглядят как скриншоты, комментарии закрыты\n\n<b>✅ Как защититься</b>\n• Платите при получении товара или через безопасную сделку на проверенной площадке. Перед покупкой посмотрите, как давно создана страница и есть ли у продавца настоящие отзывы.\n• Если деньги уже переведены, сразу позвоните в банк по номеру на обратной стороне карты. Расскажите о случившемся и попросите заблокировать карту или остановить операцию, если это возможно.\n• Сохраните переписку, скриншоты и чеки, затем обратитесь в полицию по номеру 102. Не переводите деньги за «доставку» или «разблокировку» заказа, даже если продавец обещает вернуть всё потом.\n\n#другие_схемы #разбор",
-   "message_id": 65
-  },
   {
    "id": "20261126-093026",
    "ts": "2026-11-26T03:30:26.003659+00:00",
@@ -3601,11 +3668,23 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n📱 <b>«Смотрите, что делает ваша дочь» — это обман</b>\n\n<b>Что случилось:</b> Родителям школьников пишут в мессенджере от имени завуча или мамы одноклассника. Говорят, что ребёнок курил или подрался, и присылают видео. Если скачать файл, на телефон попадёт программа, которая крадёт деньги.\n\n<b>Что пишут:</b> «Вашу дочь поймали с вейпом. Вот видео. Поговорите с ней, и мы не будем давать делу ход.»\n\n<b>В чём подвох:</b> Это не видео, а файл или ссылка с опасной программой. Она открывает мошенникам доступ к телефону и банковскому приложению. Страх за ребёнка заставляет нажать не думая.\n\n<b>Как узнать обман:</b>\n❌ Пугают проступком вашего ребёнка\n❌ Просят скачать видео или открыть ссылку\n❌ Пишет незнакомый «завуч» или чужая мама\n\n<b>Что делать:</b>\n✅ Не скачивай файл и не открывай ссылку\n✅ Позвони классному руководителю сам\n✅ Перезвони знакомому, если пишет с его аккаунта\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DNDM1WE1UNWJ0WEFydVlmWTdPOTJHR095bDhlT3J5SFlxQzk1TmVTS1BTYmxDZ01FN2JleEtSWWlvNU16dXRVYUVEeG93TFcydmxWOU1RYzEzTGJ1VEx4MTRB?oc=5\">Е1.ру</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n👵 Покажи бабушке и дедушке: им такие звонки приходят чаще всех\n\n#фишинг #Россия",
    "format": "full",
    "message_id": 129
+  },
+  {
+   "id": "20261225-181948",
+   "ts": "2026-12-25T12:19:48.932739+00:00",
+   "category": "CIS",
+   "title": "В Казахстане выявили новый способ мошенничества с нотариальными документами",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3VLU3JUMlFESkV5VDRRWVhobGxrVHhDMVZ5SnlZTDRuTHd1UllxcmExRTJBQlQ3eHpaQ0hIeTJxeEdaR21HZ05EVmVoc1E4V05uSWE4SVFfaWJJMkthcWZzbEMyQ3FISmJlSGpDQTgwclJVTTJhN2lTdjJfNzVXbXp2OXVxUEFJWnNtVWJ5TVlmcE1hLUpxWmtjWG5XQzRsQWMxUTl0NA?oc=5",
+   "scheme": "phishing",
+   "country": "Казахстан",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n📄 <b>QR-код на договоре ведёт на поддельную проверку — это обман</b>\n\n<b>Что пишут:</b> «Договор настоящий, можешь не сомневаться. Отсканируй QR-код на документе, и там всё подтвердится.»\n\n<b>В чём подвох:</b> Мошенники делают поддельный договор или доверенность с QR-кодом. Код ведёт на сайт, очень похожий на официальный. Там показывают «успешную проверку», хотя документ ненастоящий.\n\n<b>Что делать:</b>\n✅ Не верь QR-коду на самом документе\n✅ Зайди на enis[.]kz сам, через браузер\n✅ Введи номер и проверочный код вручную\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3VLU3JUMlFESkV5VDRRWVhobGxrVHhDMVZ5SnlZTDRuTHd1UllxcmExRTJBQlQ3eHpaQ0hIeTJxeEdaR21HZ05EVmVoc1E4V05uSWE4SVFfaWJJMkthcWZzbEMyQ3FISmJlSGpDQTgwclJVTTJhN2lTdjJfNzVXbXp2OXVxUEFJWnNtVWJ5TVlmcE1hLUpxWmtjWG5XQzRsQWMxUTl0NA?oc=5\">Otyrar.kz</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n💬 Скинь в семейный чат — пусть все будут начеку\n\n#фишинг #Казахстан",
+   "format": "featured",
+   "message_id": 130
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 3,
- "share_idx": 3,
- "featured_day": "2026-12-24",
+ "rule_idx": 4,
+ "share_idx": 4,
+ "featured_day": "2026-12-25",
  "for_day": "2026-W52-1"
 }
