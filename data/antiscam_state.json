@@ -2953,6 +2953,24 @@
    "date": "2026-12-25",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTTJNbHloWV9ZQXp2ekRmT1JjVXJrRFRwaHdOTDc2ejUxVzNDM2NZTEFoUUNaRWI1MlA3WnUwRUZadndFT3RTRnkxcEUyVFZDTURjYXd0TUVNSTNoR3dNN1VNbUlMOTRyNlBBelRaU2ZlQTFBTGhvck9pQ1pXS3cxR01EeWd6T3l1aEZMZGstMHBBdS1ZTEtneUtzVVlhSWhXdDdZSHgyWVEzRWtYNWRXYkxiZVdFWFZEREhuX2dGdndNTUc0VEVhWEJGMXVGZ0hQMUVqbXUwd3RpQQ?oc=5",
+   "title": "Faux colis DHL, escroc qui vous observe en direct : attention à cette redoutable arnaque qui frappe l'Europe",
+   "ts": "2026-12-26T03:18:04.343366+00:00",
+   "date": "2026-12-26",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "Польша"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNG81a1Q5NzJfZlNoLWNhNUhLckExZUpRY0JoTl9oUkpXaHJ5bXFLalNpZ01ldzZPaURlRmdRbnloYVhfamczNE5BUE5ldkhOZWZweVR5MWlMREg5YWRPTVpUNEpqOXcwQ0Z5YU9xZXVJLVRxQkhBbURzY09vMXVSR3dRZ1F1VHFDMEdkWlNpaDRZTllWM2VkWGgyQUZlQ1ZNU3l6SG9uMWVOUTk0c085dnZmTHJlWm5MNU9YTmYyaw?oc=5",
+   "title": "Arnaque DHL par phishing : fonctionnement de l’outil Kylin",
+   "ts": "2026-12-26T03:18:04.343366+00:00",
+   "date": "2026-12-26",
+   "category": "WORLD",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -2961,18 +2979,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261126-093026",
-   "ts": "2026-11-26T03:30:26.003659+00:00",
-   "category": "WORLD",
-   "title": "Alerta por fraude por stickers en WhatsApp: Cómo funciona, cómo protegerse y qué hacer si soy víctima de estafa",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNkF5dlNXOFhObk5RNXYtWDFVbFJkcS1vNG9QX1p5TjJMSS10aGdwaC1lZ0dlTEdFakxDejZzS1BsVDJTUWZQYm1ST0hSR0V4QU9sWVA3UjF0RzR3cWtwWU92M3hfbE9JeTVZVHFLdEpkY1JSemJwSGR5My0tZUVKaFJTWl82WFc1UEtpR0xQNVVFQ0xzay1veElXNEszX2o0aTBRWUdlVnhIZl8tN2xxU2F3S2hjbzBiNWZFcEl2RFVuTWxSVVNnY1k0bEp5ZHhSLUNRdVpOYVA3RXJDdXJIVjAwYkw?oc=5",
-   "scheme": "hacking",
-   "country": "Мексика",
-   "text": "⚡ <b>Молния · 🇲🇽 Мексика</b>\n\n💬 <b>Стикер в WhatsApp может украсть данные — это обман</b>\n📩 «Смотри, какой классный стикер! Поздравляю!» — и картинка от знакомого или из группы\n❌ Подделанный стикер заражает телефон, и мошенники получают доступ к данным и твоему WhatsApp\n✅ Обнови WhatsApp и телефон и не открывай странные стикеры и файлы от незнакомых\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNkF5dlNXOFhObk5RNXYtWDFVbFJkcS1vNG9QX1p5TjJMSS10aGdwaC1lZ0dlTEdFakxDejZzS1BsVDJTUWZQYm1ST0hSR0V4QU9sWVA3UjF0RzR3cWtwWU92M3hfbE9JeTVZVHFLdEpkY1JSemJwSGR5My0tZUVKaFJTWl82WFc1UEtpR0xQNVVFQ0xzay1veElXNEszX2o0aTBRWUdlVnhIZl8tN2xxU2F3S2hjbzBiNWZFcEl2RFVuTWxSVVNnY1k0bEp5ZHhSLUNRdVpOYVA3RXJDdXJIVjAwYkw?oc=5\">TV Azteca</a>\n\n#взлом #Мексика",
-   "format": "flash",
-   "message_id": 67
-  },
   {
    "id": "20261126-131946",
    "ts": "2026-11-26T07:19:46.101449+00:00",
@@ -3680,10 +3686,22 @@
    "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n📄 <b>QR-код на договоре ведёт на поддельную проверку — это обман</b>\n\n<b>Что пишут:</b> «Договор настоящий, можешь не сомневаться. Отсканируй QR-код на документе, и там всё подтвердится.»\n\n<b>В чём подвох:</b> Мошенники делают поддельный договор или доверенность с QR-кодом. Код ведёт на сайт, очень похожий на официальный. Там показывают «успешную проверку», хотя документ ненастоящий.\n\n<b>Что делать:</b>\n✅ Не верь QR-коду на самом документе\n✅ Зайди на enis[.]kz сам, через браузер\n✅ Введи номер и проверочный код вручную\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3VLU3JUMlFESkV5VDRRWVhobGxrVHhDMVZ5SnlZTDRuTHd1UllxcmExRTJBQlQ3eHpaQ0hIeTJxeEdaR21HZ05EVmVoc1E4V05uSWE4SVFfaWJJMkthcWZzbEMyQ3FISmJlSGpDQTgwclJVTTJhN2lTdjJfNzVXbXp2OXVxUEFJWnNtVWJ5TVlmcE1hLUpxWmtjWG5XQzRsQWMxUTl0NA?oc=5\">Otyrar.kz</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n💬 Скинь в семейный чат — пусть все будут начеку\n\n#фишинг #Казахстан",
    "format": "featured",
    "message_id": 130
+  },
+  {
+   "id": "20261226-091804",
+   "ts": "2026-12-26T03:18:04.343440+00:00",
+   "category": "WORLD",
+   "title": "Faux colis DHL, escroc qui vous observe en direct : attention à cette redoutable arnaque qui frappe l'Europe",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTTJNbHloWV9ZQXp2ekRmT1JjVXJrRFRwaHdOTDc2ejUxVzNDM2NZTEFoUUNaRWI1MlA3WnUwRUZadndFT3RTRnkxcEUyVFZDTURjYXd0TUVNSTNoR3dNN1VNbUlMOTRyNlBBelRaU2ZlQTFBTGhvck9pQ1pXS3cxR01EeWd6T3l1aEZMZGstMHBBdS1ZTEtneUtzVVlhSWhXdDdZSHgyWVEzRWtYNWRXYkxiZVdFWFZEREhuX2dGdndNTUc0VEVhWEJGMXVGZ0hQMUVqbXUwd3RpQQ?oc=5",
+   "scheme": "phishing",
+   "country": "Польша",
+   "text": "⚡ <b>Молния · 🇵🇱 Польша</b>\n\n📦 <b>Сообщение «посылка DHL не доставлена» — это обман</b>\n📩 Приходит сообщение, будто посылка DHL не доставлена. Просят исправить адрес и заплатить 1 евро за новую доставку.\n❌ Поддельный сайт DHL просит заплатить совсем немного. Но в это время мошенник крадёт данные твоей карты. И коды из банка тоже.\n✅ Не открывай ссылку из сообщения. Зайди на сайт DHL сам.\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTTJNbHloWV9ZQXp2ekRmT1JjVXJrRFRwaHdOTDc2ejUxVzNDM2NZTEFoUUNaRWI1MlA3WnUwRUZadndFT3RTRnkxcEUyVFZDTURjYXd0TUVNSTNoR3dNN1VNbUlMOTRyNlBBelRaU2ZlQTFBTGhvck9pQ1pXS3cxR01EeWd6T3l1aEZMZGstMHBBdS1ZTEtneUtzVVlhSWhXdDdZSHgyWVEzRWtYNWRXYkxiZVdFWFZEREhuX2dGdndNTUc0VEVhWEJGMXVGZ0hQMUVqbXUwd3RpQQ?oc=5\">01net.com</a>\n\n#фишинг #Польша",
+   "format": "flash",
+   "message_id": 131
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 4,
+ "rule_idx": 1,
  "share_idx": 4,
  "featured_day": "2026-12-25",
  "for_day": "2026-W52-1"
