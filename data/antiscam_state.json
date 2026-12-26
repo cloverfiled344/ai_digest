@@ -1,34 +1,6 @@
 {
  "posted": [
   {
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNkF5dlNXOFhObk5RNXYtWDFVbFJkcS1vNG9QX1p5TjJMSS10aGdwaC1lZ0dlTEdFakxDejZzS1BsVDJTUWZQYm1ST0hSR0V4QU9sWVA3UjF0RzR3cWtwWU92M3hfbE9JeTVZVHFLdEpkY1JSemJwSGR5My0tZUVKaFJTWl82WFc1UEtpR0xQNVVFQ0xzay1veElXNEszX2o0aTBRWUdlVnhIZl8tN2xxU2F3S2hjbzBiNWZFcEl2RFVuTWxSVVNnY1k0bEp5ZHhSLUNRdVpOYVA3RXJDdXJIVjAwYkw?oc=5",
-   "title": "Alerta por fraude por stickers en WhatsApp: Cómo funciona, cómo protegerse y qué hacer si soy víctima de estafa",
-   "ts": "2026-11-26T03:30:26.003591+00:00",
-   "date": "2026-11-26",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "hacking",
-   "country": "Мексика"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNkF5dlNXOFhObk5RNXYtWDFVbFJkcS1vNG9QX1p5TjJMSS10aGdwaC1lZ0dlTEdFakxDejZzS1BsVDJTUWZQYm1ST0hSR0V4QU9sWVA3UjF0RzR3cWtwWU92M3hfbE9JeTVZVHFLdEpkY1JSemJwSGR5My0tZUVKaFJTWl82WFc1UEtpR0xQNVVFQ0xzay1veElXNEszX2o0aTBRWUdlVnhIZl8tN2xxU2F3S2hjbzBiNWZFcEl2RFVuTWxSVVNnY1k0bEp5ZHhSLUNRdVpOYVA3RXJDdXJIVjAwYkw?oc=5",
-   "title": "Alerta por fraude por stickers en WhatsApp: Cómo funciona, cómo protegerse y qué hacer si soy víctima de estafa",
-   "ts": "2026-11-26T03:30:26.003591+00:00",
-   "date": "2026-11-26",
-   "category": "WORLD",
-   "counted": false
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMGxIOWJaUV9qV1NEX09tNTZXa2hkNUhhbVEyVFdFZFNJZS1paFhuR1o0aTl0WE9zbnJydVNjQkFOWms4d3BzN2ZuWTFmZHFtdVBBbHBGRHR6VXd6NlpTcVUxWU9xVV9oUGlpbTIzYVU1aWRMeW04LUJwMmtyako2bnUtMFdsQVVtT0tBeWpNR2Y0amtpR1BaQ2ktdkFCSEY2QWNHTnpjYXFMQi0xM3k4N1N6MnZrenNyUFZwaA?oc=5",
-   "title": "Мошенники оставили казахстанку с кредитами на миллионы, но она добилась возврата денег",
-   "ts": "2026-11-26T07:19:46.101395+00:00",
-   "date": "2026-11-26",
-   "category": "CIS",
-   "counted": true,
-   "scheme": "bank_call",
-   "country": "Казахстан"
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZXpJRGRjbEZOXzAtX1VqdkpCTDU4NFU2TGxzcGc3cG9vOEVxc3hvWTVDQ0FkLTUyNjZMbDliMzl6TXZYcEUzRGZ0eDlTNFRhbE9qLVN3WlA0MkZNdEZ3SWY0dldVQ2VfTkVUVzhKWHdNWXZHSURaSTRDbGRXM0l5NGdlQ1lmeXlNczNJUzZ6ZVUxMEdPaFMtYUl6UXZDMDZMNWVuS1FDQzdxTWdaaFNKOEM5M2NEZGhGdk5qOHZJOXBHQlBQWmJsanNJYm4wUkNuTGZMLThiQVJ6ckVMMEM3cEdGeUNIUDNrUURxR1puR3oyWlBDaUhCNGpaNVRkUTZ3U21mS1N1R09ad0NJTlFOZjVmVQ?oc=5",
    "title": "Alerta por concesionarios clonados en Florida que estafan con la venta de autos: la advertencia de la FTC para no caer en fraudes",
    "ts": "2026-11-30T07:20:42.627007+00:00",
@@ -2971,6 +2943,240 @@
    "date": "2026-12-26",
    "category": "WORLD",
    "counted": false
+  },
+  {
+   "url": "https://tengrinews.kz/crime/opasnyie-zvonki-otkryitki-genprokuratura-preduprejdaet-616069/",
+   "title": "Опасные звонки и открытки: Генпрокуратура предупреждает казахстанцев о новых уловках мошенников",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "bank_call",
+   "country": "Казахстан"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeXVjY3AwY1NfNTJ6QXBZRzM2bmlSQ2x5NXZfSjZLTWR6QkE5V2dRak90Zks4NnljQXN3WGhLTEpET1poV0RvT19NSl9PaC1SSkl4SHhkVXhDOG5lR3JzLXJ6WTF2eWg3YkprY3RUdU1aNkdtQlNZRlNpY3YzMC10Z1ZubVYwWWVlMFN5NTZPOG1JZVoz?oc=5",
+   "title": "Опасные звонки и открытки: Генпрокуратура предупреждает казахстанцев о новых уловках мошенников",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeXVjY3AwY1NfNTJ6QXBZRzM2bmlSQ2x5NXZfSjZLTWR6QkE5V2dRak90Zks4NnljQXN3WGhLTEpET1poV0RvT19NSl9PaC1SSkl4SHhkVXhDOG5lR3JzLXJ6WTF2eWg3YkprY3RUdU1aNkdtQlNZRlNpY3YzMC10Z1ZubVYwWWVlMFN5NTZPOG1JZVoz?oc=5",
+   "title": "Опасные звонки и открытки: Генпрокуратура предупреждает казахстанцев о новых уловках мошенников",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeXVjY3AwY1NfNTJ6QXBZRzM2bmlSQ2x5NXZfSjZLTWR6QkE5V2dRak90Zks4NnljQXN3WGhLTEpET1poV0RvT19NSl9PaC1SSkl4SHhkVXhDOG5lR3JzLXJ6WTF2eWg3YkprY3RUdU1aNkdtQlNZRlNpY3YzMC10Z1ZubVYwWWVlMFN5NTZPOG1JZVoz?oc=5",
+   "title": "Опасные звонки и открытки: Генпрокуратура предупреждает казахстанцев о новых уловках мошенников",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://24.kg/article/v-bishkeke-zaderzhali-podozrevaemogo-v-bolee-chem-30-sluchayah-moshennichestva",
+   "title": "В Бишкеке задержали подозреваемого в более чем 30 случаях мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTTVuN2t3azVNTVk2RGNpSWRxZlJYSGhOdVVZR2piMEJVSDRhU3RpSkFWV3FZQzFyaG5JVVNpUkRhdnRoLWNtVDRuSGhzSlhZcjY4S05weEdQaW40THotNFlWOTdOWkRxQ1g5N2I4YUlaUVZGYWJvNkxhandaZjJPRllMMmU3UkhfbW5Pd0NkXzM0R3BibFBCUnRtQy12WTRWOHc?oc=5",
+   "title": "В Бишкеке задержали подозреваемого в более чем 30 случаях мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTTVuN2t3azVNTVk2RGNpSWRxZlJYSGhOdVVZR2piMEJVSDRhU3RpSkFWV3FZQzFyaG5JVVNpUkRhdnRoLWNtVDRuSGhzSlhZcjY4S05weEdQaW40THotNFlWOTdOWkRxQ1g5N2I4YUlaUVZGYWJvNkxhandaZjJPRllMMmU3UkhfbW5Pd0NkXzM0R3BibFBCUnRtQy12WTRWOHc?oc=5",
+   "title": "В Бишкеке задержали подозреваемого в более чем 30 случаях мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTTVuN2t3azVNTVk2RGNpSWRxZlJYSGhOdVVZR2piMEJVSDRhU3RpSkFWV3FZQzFyaG5JVVNpUkRhdnRoLWNtVDRuSGhzSlhZcjY4S05weEdQaW40THotNFlWOTdOWkRxQ1g5N2I4YUlaUVZGYWJvNkxhandaZjJPRllMMmU3UkhfbW5Pd0NkXzM0R3BibFBCUnRtQy12WTRWOHc?oc=5",
+   "title": "В Бишкеке задержали подозреваемого в более чем 30 случаях мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZkhuTEJ5d2RfWlcxR3BZVktjSVlrREFoS1pRREhraTNZSUttMHBnbzNjNEJVM2FYdDhIX0NwaGtDRUYtTVVXd3Y2MXhrdHZhWXBqcEpPWXlnU19QYzRwZXlHaExIVF9tbmhjYndvUmc?oc=5",
+   "title": "Милиция задержала подозреваемого в более чем 30 случаях мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2p3MTFROXl1MWZpX0lOZVNpSDNNLU1FWTJ6MUo2bl9EdmtOVi1hQVZEdlVNNUUwYXZnMmt4WnVzcTB5VVd2azg2aXhwRnFMRE1TX3Y0RmlFakVDRUdRRWk0R0lsSWFsU3A1d01ROVV3aEtpSHJ6ZmJsR2pfcEh3dDlyRUZMTXVVSXRoRXpoYm1ka19fXzh5eXZGWThTNmE2X3IwaC1jdGRqMklkdlhPS2N0RDBxWDdaSzV3?oc=5",
+   "title": "Мошенники звонят казахстанцам от имени прокуроров и сообщают о кредитах",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2p3MTFROXl1MWZpX0lOZVNpSDNNLU1FWTJ6MUo2bl9EdmtOVi1hQVZEdlVNNUUwYXZnMmt4WnVzcTB5VVd2azg2aXhwRnFMRE1TX3Y0RmlFakVDRUdRRWk0R0lsSWFsU3A1d01ROVV3aEtpSHJ6ZmJsR2pfcEh3dDlyRUZMTXVVSXRoRXpoYm1ka19fXzh5eXZGWThTNmE2X3IwaC1jdGRqMklkdlhPS2N0RDBxWDdaSzV3?oc=5",
+   "title": "Мошенники звонят казахстанцам от имени прокуроров и сообщают о кредитах",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2p3MTFROXl1MWZpX0lOZVNpSDNNLU1FWTJ6MUo2bl9EdmtOVi1hQVZEdlVNNUUwYXZnMmt4WnVzcTB5VVd2azg2aXhwRnFMRE1TX3Y0RmlFakVDRUdRRWk0R0lsSWFsU3A1d01ROVV3aEtpSHJ6ZmJsR2pfcEh3dDlyRUZMTXVVSXRoRXpoYm1ka19fXzh5eXZGWThTNmE2X3IwaC1jdGRqMklkdlhPS2N0RDBxWDdaSzV3?oc=5",
+   "title": "Мошенники звонят казахстанцам от имени прокуроров и сообщают о кредитах",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFd4NTNYSHB1VV90TFVPLTA0Yzh5eGJlVjRGcm92SGhCZTFMekVNVnR2Nk41dndWbDE4UURJaGZIVUItQ2ZVbzN6QUFSaWtyUS1xbjd2akx3M0FseWxQWU9EcmFrZDd5QmY5cXlYam9WN1k3SmdiVjl1Mng1cm5pUmFWXzhrZ0J6Ukc1RHA0YlljY3ZoY2pLRXdCaXpvTVg1dl9YX3doblBCU05XbUpsck5rUkxheHhDNnZlZllERGtYMWlBa0Y1M1hzSTc?oc=5",
+   "title": "Генпрокуратура предупредила казахстанцев о новой схеме мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFd4NTNYSHB1VV90TFVPLTA0Yzh5eGJlVjRGcm92SGhCZTFMekVNVnR2Nk41dndWbDE4UURJaGZIVUItQ2ZVbzN6QUFSaWtyUS1xbjd2akx3M0FseWxQWU9EcmFrZDd5QmY5cXlYam9WN1k3SmdiVjl1Mng1cm5pUmFWXzhrZ0J6Ukc1RHA0YlljY3ZoY2pLRXdCaXpvTVg1dl9YX3doblBCU05XbUpsck5rUkxheHhDNnZlZllERGtYMWlBa0Y1M1hzSTc?oc=5",
+   "title": "Генпрокуратура предупредила казахстанцев о новой схеме мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM25xMVk5cEZYQzZacHBDaGQ5V2tQdWFSRFNWQm9lNVQxcjJtMlFzSjFNbS0xcF9Xd0dMVC1YQ0VWVWE1UWQxSURaazEzaDJKTFMxR01CUXNlbExIX2dnMWRpcWZRUEhpY0R6S2xJUFJCNkRTeVJSSEM0dFBjTDJkaEVsalN0VmFvVHIyYU91SUZLckRiTHdnWW5IaXQwaENNWTQ4d1NkQzRUeVdIa2c?oc=5",
+   "title": "Генеральная прокуратура предупредила о новых схемах интернет-мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Da2s2dVkxNTNQT3NnYWdMVmJac0F6S0l2VzIxS2w1UmJRV0Z6QWZTV3M0M3IyZGtLXzdkU01GaGZOOGxfQjhJMHMtdHpRc0xxWlcxbXlVMXJOR3lvR1JKYWFodVRjSWpYNlVSTUN5SUFJZDFq?oc=5",
+   "title": "Генеральная прокуратура предупреждает о новых схемах интернет-мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Da2s2dVkxNTNQT3NnYWdMVmJac0F6S0l2VzIxS2w1UmJRV0Z6QWZTV3M0M3IyZGtLXzdkU01GaGZOOGxfQjhJMHMtdHpRc0xxWlcxbXlVMXJOR3lvR1JKYWFodVRjSWpYNlVSTUN5SUFJZDFq?oc=5",
+   "title": "Генеральная прокуратура предупреждает о новых схемах интернет-мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Da2s2dVkxNTNQT3NnYWdMVmJac0F6S0l2VzIxS2w1UmJRV0Z6QWZTV3M0M3IyZGtLXzdkU01GaGZOOGxfQjhJMHMtdHpRc0xxWlcxbXlVMXJOR3lvR1JKYWFodVRjSWpYNlVSTUN5SUFJZDFq?oc=5",
+   "title": "Генеральная прокуратура предупреждает о новых схемах интернет-мошенничества",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUU1eFRaQ05NQ2VmT2FRaXoyY004T0FMdmN4Zk5ac002XzhLNnM1VkNkaHpVMG44RmRCNkJRZW5VbmFMUU9ldElkZ0dQUTQwckk5SGstampwZnFNSkJrdUt3WDVVa0ZwQ2tNTHdMb3pTa2c0a3VaODJYem5XdjV4VVg5dUgyLVpEVlQxeWFwUHhBNzJkUlVfUVRpUXhoWXdjaFFZdg?oc=5",
+   "title": "Мошенники начали выдавать себя за прокуроров и выманивать деньги у казахстанцев",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakhaV0RJaWE1aWlRNWV6T0JmTU1qaDZPUkhQaFNsRFJORE14RWpBQm9RNThXQnFIR2hQVUp2aGFDUXdyOG9taFo0dTFQS01Yc0VSa2tyQndfQ3VIb0lIOVZZRm9kUUtkRldmWmdUdEZ2RDZFNVk0UkJHVFFUb2NFX2V2bVZyZW96R1ZpV1NiU1AybDdWTE9OaGVjTVJSNE8yQTJYZnpjb2xVYUc1dzc5VFVzeE5uQmRXaWlZ?oc=5",
+   "title": "Мошенники начали выдавать себя за прокуроров в Казахстане",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakhaV0RJaWE1aWlRNWV6T0JmTU1qaDZPUkhQaFNsRFJORE14RWpBQm9RNThXQnFIR2hQVUp2aGFDUXdyOG9taFo0dTFQS01Yc0VSa2tyQndfQ3VIb0lIOVZZRm9kUUtkRldmWmdUdEZ2RDZFNVk0UkJHVFFUb2NFX2V2bVZyZW96R1ZpV1NiU1AybDdWTE9OaGVjTVJSNE8yQTJYZnpjb2xVYUc1dzc5VFVzeE5uQmRXaWlZ?oc=5",
+   "title": "Мошенники начали выдавать себя за прокуроров в Казахстане",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUxPUjZvcmg4ZHU0TDdSZlFnN1BaeEFBZ1lzU0ZLNHk3dnMwTWxFRlNEMmU1WmFLWm0wSzRlYVVTbGIwSUlfVi00QURUTEk3T2d1a3dHZl9xSFVUZGRzSkc1ZGdfUXRLWVlhWWhaZzhCUUUzMC1XeGI4RGkzWmF0eFltTjBZOVRXUHZGWUF4dS1CWVdTMlN2RWRpU1FacV91M3fSAaYBQVVfeXFMTl80bi1YZjlTYUtDZ3FqcFcxM1BHUVBsY3RJcE9PaDgtQVRPXy1wTXB3ZlJ3TEFZaURGRXhXekVkdE9Id1Blc0k5TDA3a1NSN0EzM1p2X3pmaDc4OFhMeXZkQTNyR2dxcnNHZ2tiT0FsRFFCVDJ3a0w0X01ldl9tdF9SWDNKNTRRR3RYdWhhN1ZHSG5oM09uY0REV0JWOE1kQ25iZ3dCQQ?oc=5",
+   "title": "Генпрокуратура обратилась к казахстанцам из-за новой схемы обмана",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUxPUjZvcmg4ZHU0TDdSZlFnN1BaeEFBZ1lzU0ZLNHk3dnMwTWxFRlNEMmU1WmFLWm0wSzRlYVVTbGIwSUlfVi00QURUTEk3T2d1a3dHZl9xSFVUZGRzSkc1ZGdfUXRLWVlhWWhaZzhCUUUzMC1XeGI4RGkzWmF0eFltTjBZOVRXUHZGWUF4dS1CWVdTMlN2RWRpU1FacV91M3fSAaYBQVVfeXFMTl80bi1YZjlTYUtDZ3FqcFcxM1BHUVBsY3RJcE9PaDgtQVRPXy1wTXB3ZlJ3TEFZaURGRXhXekVkdE9Id1Blc0k5TDA3a1NSN0EzM1p2X3pmaDc4OFhMeXZkQTNyR2dxcnNHZ2tiT0FsRFFCVDJ3a0w0X01ldl9tdF9SWDNKNTRRR3RYdWhhN1ZHSG5oM09uY0REV0JWOE1kQ25iZ3dCQQ?oc=5",
+   "title": "Генпрокуратура обратилась к казахстанцам из-за новой схемы обмана",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BVW1nbkNxdXpfcUxQTno1RnpwV1dQdTZRVERGeHR2a25LRlJvRHRGbjByLXRoaEpWM1ZUY0d5OVhrWWdhSDdVT3FRdENGeXFNZUxYUDF3Tl9sS1A4dFBYQm1sdVhpTEVsWFhDcFFldG0yejV4d19VQWdn?oc=5",
+   "title": "Мошенники звонят от имени прокуроров: новая схема в Казахстане",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BVW1nbkNxdXpfcUxQTno1RnpwV1dQdTZRVERGeHR2a25LRlJvRHRGbjByLXRoaEpWM1ZUY0d5OVhrWWdhSDdVT3FRdENGeXFNZUxYUDF3Tl9sS1A4dFBYQm1sdVhpTEVsWFhDcFFldG0yejV4d19VQWdn?oc=5",
+   "title": "Мошенники звонят от имени прокуроров: новая схема в Казахстане",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BVW1nbkNxdXpfcUxQTno1RnpwV1dQdTZRVERGeHR2a25LRlJvRHRGbjByLXRoaEpWM1ZUY0d5OVhrWWdhSDdVT3FRdENGeXFNZUxYUDF3Tl9sS1A4dFBYQm1sdVhpTEVsWFhDcFFldG0yejV4d19VQWdn?oc=5",
+   "title": "Мошенники звонят от имени прокуроров: новая схема в Казахстане",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalNXSk9RTUV5ZkhNVWl2aTZGTTZzWWNZalJiSlVTb3NZZlc5dDcyQXJNdl92MjdnSWIxOU95U3FGbTgzN2lkb1Z1UnlrSHhkeHFpQ3hQQ2xPczdLcG92Q01wUGZ3cE1yR2pEUFVWMU43eXZvN2RBM2dPOW5ScExHZHNBRDJ0NkpnLXhGOVJzTVpyVGtOVkpLNThNd3gwcUREY1EyRGI3bw?oc=5",
+   "title": "Открытки с сюрпризом: как мошенники обманывают казахстанцев перед Новым годом",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalNXSk9RTUV5ZkhNVWl2aTZGTTZzWWNZalJiSlVTb3NZZlc5dDcyQXJNdl92MjdnSWIxOU95U3FGbTgzN2lkb1Z1UnlrSHhkeHFpQ3hQQ2xPczdLcG92Q01wUGZ3cE1yR2pEUFVWMU43eXZvN2RBM2dPOW5ScExHZHNBRDJ0NkpnLXhGOVJzTVpyVGtOVkpLNThNd3gwcUREY1EyRGI3bw?oc=5",
+   "title": "Открытки с сюрпризом: как мошенники обманывают казахстанцев перед Новым годом",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnY1dmJvY1RxdExxNVhya3JEZ0pJQVYwbUpjVzg1OVNJNUd0TUV6NDliby1DeEM2UUc3cWx2U3lwZUZ0WUlhN1BoZHZ1NXdzOVNhZTktc3I4MHJ4MkJMS0NpZDVLelhLSFhMV0JsMWE5Ry10NllzdlBVZzJIYjZqUE1BVXZ2dVAtajVnYUN2ZWZkQ19lZzFDMXgxRWJRVGVlYkZXZHBCMGxGcUhQeTBfcTRtdDBJelnSAcMBQVVfeXFMUEsxNWo4MjJCZDFkZ2VrSjgtMHRaa0J2T2NBWDY2UWNBSTBNOWZMRjVBLUYzWE1EcmJxXzZTeTF2TDVYWm41SlNKSk51MHJHVl9mMzlCMzAyUjFNeDZ5cmltSVEzTDdreTc1WUp5UDFjX1ZqeEw0NzRBZnpoaHU2anRiUzF6eG5UWEtUSEc4cm9VZ05IVDVXYkpKSUxMcWNtUWltN2tVZVlCTTc1a2J1bjJ2S0hKTWZEOGZxcmJXa0xjUVFj?oc=5",
+   "title": "«Осталось два места по акции». Как мошенники обманывают казахстанцев перед Новым годом",
+   "ts": "2026-12-26T09:43:56.241782+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -2979,18 +3185,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261126-131946",
-   "ts": "2026-11-26T07:19:46.101449+00:00",
-   "category": "CIS",
-   "title": "Мошенники оставили казахстанку с кредитами на миллионы, но она добилась возврата денег",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMGxIOWJaUV9qV1NEX09tNTZXa2hkNUhhbVEyVFdFZFNJZS1paFhuR1o0aTl0WE9zbnJydVNjQkFOWms4d3BzN2ZuWTFmZHFtdVBBbHBGRHR6VXd6NlpTcVUxWU9xVV9oUGlpbTIzYVU1aWRMeW04LUJwMmtyako2bnUtMFdsQVVtT0tBeWpNR2Y0amtpR1BaQ2ktdkFCSEY2QWNHTnpjYXFMQi0xM3k4N1N6MnZrenNyUFZwaA?oc=5",
-   "scheme": "bank_call",
-   "country": "Казахстан",
-   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇿 Казахстан, Актау</b>\n\n📱 <b>Звонок от «ЦОНа», банка и полиции — это обман</b>\n\n<b>Что случилось:</b> Жительнице Актау позвонили «сотрудники» ЦОНа, банка и полиции. Они пугали: счета в опасности, будет уголовное дело. Женщина взяла кредиты на 4,4 млн тенге. Потом сама перевела деньги на чужие счета.\n\n<b>Что пишут:</b> «Ваши счета в опасности. Возьмите кредит и переведите деньги на безопасный счёт. Иначе будет уголовное дело.»\n\n<b>В чём подвох:</b> Звонят по очереди разные «сотрудники». Они подтверждают слова друг друга, поэтому всё кажется настоящим. Тебя пугают и торопят. Времени на проверку нет.\n\n<b>Как узнать обман:</b>\n❌ Звонят от имени ЦОНа, банка и полиции\n❌ Пугают уголовным делом\n❌ Просят взять кредит и перевести деньги\n\n<b>Что делать:</b>\n✅ Положи трубку, если просят перевести свои деньги\n✅ Сам позвони в банк по номеру на карте\n✅ Не бери кредит по чужой просьбе\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQMGxIOWJaUV9qV1NEX09tNTZXa2hkNUhhbVEyVFdFZFNJZS1paFhuR1o0aTl0WE9zbnJydVNjQkFOWms4d3BzN2ZuWTFmZHFtdVBBbHBGRHR6VXd6NlpTcVUxWU9xVV9oUGlpbTIzYVU1aWRMeW04LUJwMmtyako2bnUtMFdsQVVtT0tBeWpNR2Y0amtpR1BaQ2ktdkFCSEY2QWNHTnpjYXFMQi0xM3k4N1N6MnZrenNyUFZwaA?oc=5\">Finratings.kz</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n👇 Перешли родителям — пусть тоже знают\n\n#звонок_из_банка #Казахстан",
-   "format": "full",
-   "message_id": 68
-  },
   {
    "id": "20261130-132042",
    "ts": "2026-11-30T07:20:42.627072+00:00",
@@ -3698,11 +3892,23 @@
    "text": "⚡ <b>Молния · 🇵🇱 Польша</b>\n\n📦 <b>Сообщение «посылка DHL не доставлена» — это обман</b>\n📩 Приходит сообщение, будто посылка DHL не доставлена. Просят исправить адрес и заплатить 1 евро за новую доставку.\n❌ Поддельный сайт DHL просит заплатить совсем немного. Но в это время мошенник крадёт данные твоей карты. И коды из банка тоже.\n✅ Не открывай ссылку из сообщения. Зайди на сайт DHL сам.\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTTJNbHloWV9ZQXp2ekRmT1JjVXJrRFRwaHdOTDc2ejUxVzNDM2NZTEFoUUNaRWI1MlA3WnUwRUZadndFT3RTRnkxcEUyVFZDTURjYXd0TUVNSTNoR3dNN1VNbUlMOTRyNlBBelRaU2ZlQTFBTGhvck9pQ1pXS3cxR01EeWd6T3l1aEZMZGstMHBBdS1ZTEtneUtzVVlhSWhXdDdZSHgyWVEzRWtYNWRXYkxiZVdFWFZEREhuX2dGdndNTUc0VEVhWEJGMXVGZ0hQMUVqbXUwd3RpQQ?oc=5\">01net.com</a>\n\n#фишинг #Польша",
    "format": "flash",
    "message_id": 131
+  },
+  {
+   "id": "20261226-154356",
+   "ts": "2026-12-26T09:43:56.241874+00:00",
+   "category": "CIS",
+   "title": "Опасные звонки и открытки: Генпрокуратура предупреждает казахстанцев о новых уловках мошенников",
+   "link": "https://tengrinews.kz/crime/opasnyie-zvonki-otkryitki-genprokuratura-preduprejdaet-616069/",
+   "scheme": "bank_call",
+   "country": "Казахстан",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇿 Казахстан, Семей</b>\n\n📞 <b>«Прокурор» просит код из SMS — это обман</b>\n\n<b>Что случилось:</b> Мошенники звонят и представляются сотрудниками прокуратуры. Говорят, что на тебя оформили кредит. Житель Семея поверил и перевёл им 5,4 миллиона теңге.\n\n<b>Что пишут:</b> «На вас оформили кредит. Чтобы спасти деньги, назовите код из SMS и переведите всё на безопасный счёт.»\n\n<b>В чём подвох:</b> Страх за деньги мешает думать. Код из SMS открывает доступ к твоему счёту. Безопасных счетов не бывает: это счёт мошенников.\n\n<b>Как узнать обман:</b>\n❌ Звонит «прокурор» и пугает кредитом\n❌ Просят код из SMS\n❌ Зовут перевести деньги на «безопасный счёт»\n\n<b>Что делать:</b>\n✅ Положи трубку и не спорь\n✅ Позвони в банк сам, по номеру с карты\n✅ Не называй никому коды и пароли\n\n📰 Источник: <a href=\"https://tengrinews.kz/crime/opasnyie-zvonki-otkryitki-genprokuratura-preduprejdaet-616069/\">Tengrinews</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n🤝 Перешли другу, который сначала жмёт на ссылку, а потом думает\n\n#звонок_из_банка #Казахстан",
+   "format": "full",
+   "message_id": 132
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 1,
- "share_idx": 4,
+ "rule_idx": 2,
+ "share_idx": 5,
  "featured_day": "2026-12-25",
  "for_day": "2026-W52-1"
 }
