@@ -3177,6 +3177,104 @@
    "date": "2026-12-26",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://www.inform.kz/ru/opasnie-novogodnie-otkritki-izvonki-lzheprokurorov-ochem-predupredili-kazahstant-1705b34f",
+   "title": "Опасные новогодние открытки и звонки лжепрокуроров: о чем предупредили казахстанцев",
+   "ts": "2026-12-26T12:20:01.332951+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "bank_call",
+   "country": "Казахстан",
+   "shot": {
+    "contact": "Прокуратура",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Я прокурор. На вас оформлен кредит, нужна защита денег"
+     },
+     {
+      "from": "them",
+      "text": "Назовите код из СМС, чтобы мы заблокировали заявку"
+     },
+     {
+      "from": "them",
+      "text": "Переведите деньги на безопасный счёт, это срочно"
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Давят авторитетом"
+     },
+     {
+      "msg": 1,
+      "text": "Просят код из СМС"
+     },
+     {
+      "msg": 2,
+      "text": "«Безопасный счёт»"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://total.kz/ru/news/obshchestvo_sobitiya/novogodnie_otkritki_i_zvonki_ot_prokurorov_kazahstantsev_predupredili_o_novih_shemah_moshennichestva_date_2026_12_25_19_53_22",
+   "title": "Новогодние открытки и звонки от «прокуроров»: казахстанцев предупредили о новых схемах ...",
+   "ts": "2026-12-26T12:20:01.332951+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://dknews.kz/ru/v-strane/414804-ostorozhno-moshenniki-teper-oni-predstavlyayutsya",
+   "title": "Осторожно,мошенники! Теперь они представляются прокурорами",
+   "ts": "2026-12-26T12:20:01.332951+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2Fqa1VtRS1lM2FybENmLWJJX0RuMEZwOWNwNEl0eGsxR3JhQzlCMTFnQWpzZzV1NWVaVnNSVTNlQ082b2Uwc2xoTGxMdDVBYm9FSThnX00wZEdNOV9qeE9iSzJXTmZrM0N3Wmlua0ZoYlBDNkJfckh0R1JRY0tlQjhjbkJjZkhjT0kyZHdWbw?oc=5",
+   "title": "Осторожно,мошенники! Теперь они представляются прокурорами",
+   "ts": "2026-12-26T12:20:01.332951+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2Fqa1VtRS1lM2FybENmLWJJX0RuMEZwOWNwNEl0eGsxR3JhQzlCMTFnQWpzZzV1NWVaVnNSVTNlQ082b2Uwc2xoTGxMdDVBYm9FSThnX00wZEdNOV9qeE9iSzJXTmZrM0N3Wmlua0ZoYlBDNkJfckh0R1JRY0tlQjhjbkJjZkhjT0kyZHdWbw?oc=5",
+   "title": "Осторожно,мошенники! Теперь они представляются прокурорами",
+   "ts": "2026-12-26T12:20:01.332951+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2Fqa1VtRS1lM2FybENmLWJJX0RuMEZwOWNwNEl0eGsxR3JhQzlCMTFnQWpzZzV1NWVaVnNSVTNlQ082b2Uwc2xoTGxMdDVBYm9FSThnX00wZEdNOV9qeE9iSzJXTmZrM0N3Wmlua0ZoYlBDNkJfckh0R1JRY0tlQjhjbkJjZkhjT0kyZHdWbw?oc=5",
+   "title": "Осторожно,мошенники! Теперь они представляются прокурорами",
+   "ts": "2026-12-26T12:20:01.332951+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2Fqa1VtRS1lM2FybENmLWJJX0RuMEZwOWNwNEl0eGsxR3JhQzlCMTFnQWpzZzV1NWVaVnNSVTNlQ082b2Uwc2xoTGxMdDVBYm9FSThnX00wZEdNOV9qeE9iSzJXTmZrM0N3Wmlua0ZoYlBDNkJfckh0R1JRY0tlQjhjbkJjZkhjT0kyZHdWbw?oc=5",
+   "title": "Осторожно,мошенники! Теперь они представляются прокурорами",
+   "ts": "2026-12-26T12:20:01.332951+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Nb1hXQXREcjlNMUt5Y3BGSEpOQ25JRFQ3NGFzcHhHNGptU0NDTlVwVTlGVjFIQTZKekhJbVBGSGdEYXd0cTQ4?oc=5",
+   "title": "Раскрыта главная опасность взлома «Госуслуг» мошенниками",
+   "ts": "2026-12-26T12:20:01.332951+00:00",
+   "date": "2026-12-26",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3185,18 +3283,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261130-132042",
-   "ts": "2026-11-30T07:20:42.627072+00:00",
-   "category": "WORLD",
-   "title": "Alerta por concesionarios clonados en Florida que estafan con la venta de autos: la advertencia de la FTC para no caer en fraudes",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZXpJRGRjbEZOXzAtX1VqdkpCTDU4NFU2TGxzcGc3cG9vOEVxc3hvWTVDQ0FkLTUyNjZMbDliMzl6TXZYcEUzRGZ0eDlTNFRhbE9qLVN3WlA0MkZNdEZ3SWY0dldVQ2VfTkVUVzhKWHdNWXZHSURaSTRDbGRXM0l5NGdlQ1lmeXlNczNJUzZ6ZVUxMEdPaFMtYUl6UXZDMDZMNWVuS1FDQzdxTWdaaFNKOEM5M2NEZGhGdk5qOHZJOXBHQlBQWmJsanNJYm4wUkNuTGZMLThiQVJ6ckVMMEM3cEdGeUNIUDNrUURxR1puR3oyWlBDaUhCNGpaNVRkUTZ3U21mS1N1R09ad0NJTlFOZjVmVQ?oc=5",
-   "scheme": "prepayment",
-   "country": "США",
-   "text": "⚡ <b>Молния · 🇺🇸 США, Флорида</b>\n\n🚗 <b>Копия сайта автосалона с задатком — это обман</b>\n📩 Внесите задаток, чтобы забронировать эту машину\n❌ Мошенники с помощью ИИ копируют сайт настоящего автосалона и просят задаток.\n✅ Не плати задаток через сайт — сначала сам позвони в автосалон.\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxOZXpJRGRjbEZOXzAtX1VqdkpCTDU4NFU2TGxzcGc3cG9vOEVxc3hvWTVDQ0FkLTUyNjZMbDliMzl6TXZYcEUzRGZ0eDlTNFRhbE9qLVN3WlA0MkZNdEZ3SWY0dldVQ2VfTkVUVzhKWHdNWXZHSURaSTRDbGRXM0l5NGdlQ1lmeXlNczNJUzZ6ZVUxMEdPaFMtYUl6UXZDMDZMNWVuS1FDQzdxTWdaaFNKOEM5M2NEZGhGdk5qOHZJOXBHQlBQWmJsanNJYm4wUkNuTGZMLThiQVJ6ckVMMEM3cEdGeUNIUDNrUURxR1puR3oyWlBDaUhCNGpaNVRkUTZ3U21mS1N1R09ad0NJTlFOZjVmVQ?oc=5\">El Comercio Perú</a>\n\n#предоплата #США",
-   "format": "flash",
-   "message_id": 69
-  },
   {
    "id": "20261130-132243",
    "ts": "2026-11-30T07:22:43.138319+00:00",
@@ -3904,11 +3990,23 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇿 Казахстан, Семей</b>\n\n📞 <b>«Прокурор» просит код из SMS — это обман</b>\n\n<b>Что случилось:</b> Мошенники звонят и представляются сотрудниками прокуратуры. Говорят, что на тебя оформили кредит. Житель Семея поверил и перевёл им 5,4 миллиона теңге.\n\n<b>Что пишут:</b> «На вас оформили кредит. Чтобы спасти деньги, назовите код из SMS и переведите всё на безопасный счёт.»\n\n<b>В чём подвох:</b> Страх за деньги мешает думать. Код из SMS открывает доступ к твоему счёту. Безопасных счетов не бывает: это счёт мошенников.\n\n<b>Как узнать обман:</b>\n❌ Звонит «прокурор» и пугает кредитом\n❌ Просят код из SMS\n❌ Зовут перевести деньги на «безопасный счёт»\n\n<b>Что делать:</b>\n✅ Положи трубку и не спорь\n✅ Позвони в банк сам, по номеру с карты\n✅ Не называй никому коды и пароли\n\n📰 Источник: <a href=\"https://tengrinews.kz/crime/opasnyie-zvonki-otkryitki-genprokuratura-preduprejdaet-616069/\">Tengrinews</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n🤝 Перешли другу, который сначала жмёт на ссылку, а потом думает\n\n#звонок_из_банка #Казахстан",
    "format": "full",
    "message_id": 132
+  },
+  {
+   "id": "20261226-182001",
+   "ts": "2026-12-26T12:20:01.333008+00:00",
+   "category": "CIS",
+   "title": "Опасные новогодние открытки и звонки лжепрокуроров: о чем предупредили казахстанцев",
+   "link": "https://www.inform.kz/ru/opasnie-novogodnie-otkritki-izvonki-lzheprokurorov-ochem-predupredili-kazahstant-1705b34f",
+   "scheme": "bank_call",
+   "country": "Казахстан",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан, Семей</b>\n\n📞 <b>Звонит «прокурор» и просит перевести деньги на «безопасный счёт» — это обман</b>\n\n<b>Что пишут:</b> «Я прокурор. На вас оформили кредит. Назовите код из СМС и переведите деньги на безопасный счёт.»\n\n<b>В чём подвох:</b> Мошенники пугают: на тебя якобы оформили кредит. Просят код из СМС. Потом просят перевести деньги на «безопасный счёт». Такого счёта не существует. В Семее так потеряли 5,4 млн теңге.\n\n<b>Что делать:</b>\n✅ Положи трубку и не говори с ним\n✅ Никому не называй коды из СМС\n✅ Перезвони в банк сам, по номеру с карты\n\n📰 Источник: <a href=\"https://www.inform.kz/ru/opasnie-novogodnie-otkritki-izvonki-lzheprokurorov-ochem-predupredili-kazahstant-1705b34f\">Казинформ</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n🛡 Один репост — и кто-то из близких сохранит свои деньги\n\n#звонок_из_банка #Казахстан",
+   "format": "featured",
+   "message_id": 133
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
- "share_idx": 5,
- "featured_day": "2026-12-25",
+ "rule_idx": 3,
+ "share_idx": 6,
+ "featured_day": "2026-12-26",
  "for_day": "2026-W52-1"
 }
