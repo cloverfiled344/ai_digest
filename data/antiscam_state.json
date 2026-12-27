@@ -3275,6 +3275,16 @@
    "date": "2026-12-26",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWVrRHhVOFlXMGpJNTJ1SE1mVmNaSVF2TTJWZkt1ZDBfclZLQnMtS044dTYzdklPTXNkN1JxMWRuUnBJZFlNOG5IWTc2TW82dU44TFVZTFRpQUF3bmlqcURUaHRsdFVwVmNoXzczRVFhMTVLeHc2VUZnTWVsYk50YXRFNjhPQ2QtajJOT2ZRVTlTMTdLM3U2VVZuMWhRY2pRSWpjb3BTSmdhWEk4MnpvMHpDWW5XUzdmZmNqTnpabk5PSmo5cWZ3a0ljMHRTUDNZMEpRN3hxaHBKMWVzWWNOZHpfNmhJbVRNWDVF?oc=5",
+   "title": "Arnaque aux faux calendriers : comment éviter de se faire escroquer par un prétendu pompier ou éboueur",
+   "ts": "2026-12-27T05:29:59.540759+00:00",
+   "date": "2026-12-27",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "other",
+   "country": "Франция"
   }
  ],
  "evergreen_index": 3,
@@ -3283,18 +3293,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261130-132243",
-   "ts": "2026-11-30T07:22:43.138319+00:00",
-   "category": "CIS",
-   "title": "Как мошенники обманывают россиян с помощью приглашений на новогодние елки?",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzB4eG9TcDlDN0EwN29ldWVrRnpTMlJZV0xHYlhhX3JKbmlESFlabFZBZnlEVEJnYlp3VE8tUUxZQzZ1dHRYc2VyTG80V0h4WmYtTzFrcFFYZzRoQ2xXd2hyS3lLZjJQQVkxQUxQNXVlOVVmZElwbGNhc3NzMmxMTmJPVkNxVkJOVnJGdkh4NEVBSVpweFg0Q1hmZE4ycVJvYjhycl9ERDAzaDFRc1ZPRtIBS0FVX3lxTE5STmFBR2VNY3NvcEdYaS0yUlh6N2djNDRVYUZiZDQ3MHh6blEzWUJjWnlTcDU3amZUc0VxTVZVVVJ1cUt5QTAxZnc4aw?oc=5",
-   "scheme": "phishing",
-   "country": "Россия",
-   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n🎄 <b>Ссылка «подтвердить участие ребёнка в утреннике» — это обман</b>\n\n<b>Что случилось:</b> Родителям в России рассылают сообщения будто бы от школы или детского сада. Просят заполнить анкету, чтобы подтвердить участие ребёнка в новогоднем утреннике. Ссылка ведёт на поддельную страницу.\n\n<b>Что пишут:</b> «Здравствуйте! Срочно подтвердите участие ребёнка в утреннике. Перейдите по ссылке и заполните анкету.»\n\n<b>В чём подвох:</b> Перед праздниками родители ждут сообщений от учителей и не сомневаются. Мошенники пользуются этой суетой. В анкете просят данные и номер банковской карты, и всё это попадает к ним.\n\n<b>Как узнать обман:</b>\n❌ Пишут с незнакомого номера «от школы»\n❌ Просят заполнить анкету по ссылке\n❌ Просят данные карты для утренника\n\n<b>Что делать:</b>\n✅ Позвони воспитателю или учителю сам\n✅ Не вводи данные карты на сайтах по ссылке\n✅ Уточни сбор денег на родительском собрании\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzB4eG9TcDlDN0EwN29ldWVrRnpTMlJZV0xHYlhhX3JKbmlESFlabFZBZnlEVEJnYlp3VE8tUUxZQzZ1dHRYc2VyTG80V0h4WmYtTzFrcFFYZzRoQ2xXd2hyS3lLZjJQQVkxQUxQNXVlOVVmZElwbGNhc3NzMmxMTmJPVkNxVkJOVnJGdkh4NEVBSVpweFg0Q1hmZE4ycVJvYjhycl9ERDAzaDFRc1ZPRtIBS0FVX3lxTE5STmFBR2VNY3NvcEdYaS0yUlh6N2djNDRVYUZiZDQ3MHh6blEzWUJjWnlTcDU3amZUc0VxTVZVVVJ1cUt5QTAxZnc4aw?oc=5\">Amic.ru</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📲 Отправь маме — ей такое тоже может прийти\n\n#фишинг #Россия",
-   "format": "full",
-   "message_id": 70
-  },
   {
    "id": "20261130-181826",
    "ts": "2026-11-30T12:18:26.016149+00:00",
@@ -4002,10 +4000,22 @@
    "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан, Семей</b>\n\n📞 <b>Звонит «прокурор» и просит перевести деньги на «безопасный счёт» — это обман</b>\n\n<b>Что пишут:</b> «Я прокурор. На вас оформили кредит. Назовите код из СМС и переведите деньги на безопасный счёт.»\n\n<b>В чём подвох:</b> Мошенники пугают: на тебя якобы оформили кредит. Просят код из СМС. Потом просят перевести деньги на «безопасный счёт». Такого счёта не существует. В Семее так потеряли 5,4 млн теңге.\n\n<b>Что делать:</b>\n✅ Положи трубку и не говори с ним\n✅ Никому не называй коды из СМС\n✅ Перезвони в банк сам, по номеру с карты\n\n📰 Источник: <a href=\"https://www.inform.kz/ru/opasnie-novogodnie-otkritki-izvonki-lzheprokurorov-ochem-predupredili-kazahstant-1705b34f\">Казинформ</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n🛡 Один репост — и кто-то из близких сохранит свои деньги\n\n#звонок_из_банка #Казахстан",
    "format": "featured",
    "message_id": 133
+  },
+  {
+   "id": "20261227-112959",
+   "ts": "2026-12-27T05:29:59.540827+00:00",
+   "category": "WORLD",
+   "title": "Arnaque aux faux calendriers : comment éviter de se faire escroquer par un prétendu pompier ou éboueur",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWVrRHhVOFlXMGpJNTJ1SE1mVmNaSVF2TTJWZkt1ZDBfclZLQnMtS044dTYzdklPTXNkN1JxMWRuUnBJZFlNOG5IWTc2TW82dU44TFVZTFRpQUF3bmlqcURUaHRsdFVwVmNoXzczRVFhMTVLeHc2VUZnTWVsYk50YXRFNjhPQ2QtajJOT2ZRVTlTMTdLM3U2VVZuMWhRY2pRSWpjb3BTSmdhWEk4MnpvMHpDWW5XUzdmZmNqTnpabk5PSmo5cWZ3a0ljMHRTUDNZMEpRN3hxaHBKMWVzWWNOZHpfNmhJbVRNWDVF?oc=5",
+   "scheme": "other",
+   "country": "Франция",
+   "text": "⚡ <b>Молния · 🇫🇷 Франция, Приморская Сена и Эр</b>\n\n🚪 <b>«Пожарный» с календарём у двери — возможный обман</b>\n📩 Здравствуйте, я пожарный, продаю календарь на новый год. Всего несколько евро\n❌ Под видом пожарного или мусорщика выманивают деньги и высматривают, у кого что взять\n✅ Не давай деньги незнакомцу у двери и не пускай его в дом\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWVrRHhVOFlXMGpJNTJ1SE1mVmNaSVF2TTJWZkt1ZDBfclZLQnMtS044dTYzdklPTXNkN1JxMWRuUnBJZFlNOG5IWTc2TW82dU44TFVZTFRpQUF3bmlqcURUaHRsdFVwVmNoXzczRVFhMTVLeHc2VUZnTWVsYk50YXRFNjhPQ2QtajJOT2ZRVTlTMTdLM3U2VVZuMWhRY2pRSWpjb3BTSmdhWEk4MnpvMHpDWW5XUzdmZmNqTnpabk5PSmo5cWZ3a0ljMHRTUDNZMEpRN3hxaHBKMWVzWWNOZHpfNmhJbVRNWDVF?oc=5\">ici.fr</a>\n\n#другие_схемы #Франция",
+   "format": "flash",
+   "message_id": 134
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 3,
+ "rule_idx": 4,
  "share_idx": 6,
  "featured_day": "2026-12-26",
  "for_day": "2026-W52-1"
