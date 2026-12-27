@@ -3359,6 +3359,88 @@
    "date": "2026-12-27",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejNEWjk5V2Q2U0UyWVNqcVpkSEtHMmhCTENiTERVcnJGYXZGc1VISlc4a2dtclpjandSOXpHNDlaU1JpMHMxQ3IwVC1mWDZjd1NUVHRsYkFNdkFyNDExVENTa1hJSDE0NjVjWDJKZVYxRDlLakpZTE1EcXdQV3dhUzZoOUpObENfUm5qQmhYcW0?oc=5",
+   "title": "Мошенники под видом прокуроров обманули жертву на 5,4 млн тенге",
+   "ts": "2026-12-27T13:01:37.653301+00:00",
+   "date": "2026-12-27",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "bank_call",
+   "country": "Казахстан",
+   "shot": {
+    "contact": "Прокуратура",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Я прокурор. По вашим счетам подозрительные операции."
+     },
+     {
+      "from": "them",
+      "text": "Чтобы защитить деньги, назовите код из SMS."
+     },
+     {
+      "from": "them",
+      "text": "Теперь переведите деньги на безопасный счёт."
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Звонят «прокуроры»"
+     },
+     {
+      "msg": 1,
+      "text": "Просят код из SMS"
+     },
+     {
+      "msg": 2,
+      "text": "«Безопасный счёт»"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejNEWjk5V2Q2U0UyWVNqcVpkSEtHMmhCTENiTERVcnJGYXZGc1VISlc4a2dtclpjandSOXpHNDlaU1JpMHMxQ3IwVC1mWDZjd1NUVHRsYkFNdkFyNDExVENTa1hJSDE0NjVjWDJKZVYxRDlLakpZTE1EcXdQV3dhUzZoOUpObENfUm5qQmhYcW0?oc=5",
+   "title": "Мошенники под видом прокуроров обманули жертву на 5,4 млн тенге",
+   "ts": "2026-12-27T13:01:37.653301+00:00",
+   "date": "2026-12-27",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejNEWjk5V2Q2U0UyWVNqcVpkSEtHMmhCTENiTERVcnJGYXZGc1VISlc4a2dtclpjandSOXpHNDlaU1JpMHMxQ3IwVC1mWDZjd1NUVHRsYkFNdkFyNDExVENTa1hJSDE0NjVjWDJKZVYxRDlLakpZTE1EcXdQV3dhUzZoOUpObENfUm5qQmhYcW0?oc=5",
+   "title": "Мошенники под видом прокуроров обманули жертву на 5,4 млн тенге",
+   "ts": "2026-12-27T13:01:37.653301+00:00",
+   "date": "2026-12-27",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejNEWjk5V2Q2U0UyWVNqcVpkSEtHMmhCTENiTERVcnJGYXZGc1VISlc4a2dtclpjandSOXpHNDlaU1JpMHMxQ3IwVC1mWDZjd1NUVHRsYkFNdkFyNDExVENTa1hJSDE0NjVjWDJKZVYxRDlLakpZTE1EcXdQV3dhUzZoOUpObENfUm5qQmhYcW0?oc=5",
+   "title": "Мошенники под видом прокуроров обманули жертву на 5,4 млн тенге",
+   "ts": "2026-12-27T13:01:37.653301+00:00",
+   "date": "2026-12-27",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdnQtQXZRSUVHT0NucDF4cDZ4SzZ5NklzWVNNd1hqTzhUZ1ExNXdzS0g2MUwxSjFnbG5haXZ2R0NKQlprTVFQeFFZVGVaZnd4MHVSQlhRNlpTYmRQMWV0ZUw4TVE3clFXMEowaW1MdzZyWE5WeVp5UG5NRllIY3lQVjRnYW9jYWtVQnZ0al9KazlWbmRxdk9keHkxY1FMRFk?oc=5",
+   "title": "Мошенники стали представляться казахстанцам прокурорами",
+   "ts": "2026-12-27T13:01:37.653301+00:00",
+   "date": "2026-12-27",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbWVYdWZkZWI3SGxnckVtdDBzV3BKcnI1SmdKRWwtZUdLZVNrTnk4aF8yMUpiQ0NxY2JZY0pKU0VjZkpwUG90NkpoUkVaeFBiVjdtZnNUd1NfMkJKWFpLY3N2bm1PallkWnJ0WFZXOWRWaDN3dHk3b3laUXRwSl8xYXpmQmtyQ0w0RmZpN0gwWXo1MnBKVmE1WUcyWm92NTBvd1gySndVY0d1QS05VGpzZjUzNkRIVFVn?oc=5",
+   "title": "Волгоградцев предупредили о новой схеме обмана с письмами о зарплатах и премиях",
+   "ts": "2026-12-27T13:01:37.653301+00:00",
+   "date": "2026-12-27",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3367,18 +3449,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261201-091801",
-   "ts": "2026-12-01T03:18:01.358528+00:00",
-   "category": "WORLD",
-   "title": "Golpe do falso advogado: OAB/AC já registrou 159 alertas de fraude em 2026; até o presidente teve o nome usado",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZEJVY2NSQ3lEQkhsRHJteU1iNjZLdUdHcjdvWVRldEtwbURFSTZvUDhBdnlZMzRlQjlfR0NXWWI3RFY3d1ZGbXBQR3RsTTZSU0JsQ2p5TmtWZU1mc0UyNkRLck1JVVN4c0lMcW5JWGMwMDdPTktaQ0dydXdVQWR2OGJoWC1Ga21tUXZQSDRFMmdobnAxY2cwWHl0Q1RQN25LdHVMYTdMLWZaelNSWkFvaHluYklVMUJHM0ZUYWpmeDM0TVlaUE5MSU1fdXRiV3dOWVlyWm02ZmZWaE5SbnBsMXhIczhyOXI4QmdPeUFxVQ?oc=5",
-   "scheme": "other",
-   "country": "Бразилия",
-   "text": "⚡ <b>Молния · 🇧🇷 Бразилия, штат Акри</b>\n\n⚖️ <b>«Адвокат» просит оплатить сбор вперёд — это обман</b>\n📩 Я адвокат по вашему делу. Суд одобрил вам выплату, сначала оплатите сбор\n❌ Мошенники знают настоящие данные адвоката и дела, поэтому им легко поверить.\n✅ Не плати вперёд: позвони своему адвокату на его прежний номер.\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZEJVY2NSQ3lEQkhsRHJteU1iNjZLdUdHcjdvWVRldEtwbURFSTZvUDhBdnlZMzRlQjlfR0NXWWI3RFY3d1ZGbXBQR3RsTTZSU0JsQ2p5TmtWZU1mc0UyNkRLck1JVVN4c0lMcW5JWGMwMDdPTktaQ0dydXdVQWR2OGJoWC1Ga21tUXZQSDRFMmdobnAxY2cwWHl0Q1RQN25LdHVMYTdMLWZaelNSWkFvaHluYklVMUJHM0ZUYWpmeDM0TVlaUE5MSU1fdXRiV3dOWVlyWm02ZmZWaE5SbnBsMXhIczhyOXI4QmdPeUFxVQ?oc=5\">A Gazeta do Acre</a>\n\n#другие_схемы #Бразилия",
-   "format": "flash",
-   "message_id": 72
-  },
   {
    "id": "20261202-210353",
    "ts": "2026-12-02T15:03:53.966155+00:00",
@@ -4086,12 +4156,24 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇿 Казахстан, область Абай</b>\n\n📞 <b>Звонок «от прокурора» про кредит и «безопасный счёт» — это обман</b>\n\n<b>Что случилось:</b> Генпрокуратура Казахстана предупредила о новой схеме. Людям звонят «прокуроры». Они говорят, что на человека оформили кредит. Житель Семея поверил. Он перевёл мошенникам 5,4 млн тенге.\n\n<b>Что пишут:</b> «Я прокурор. На вас оформили кредит. Назовите коды из SMS и переведите деньги на безопасный счёт.»\n\n<b>В чём подвох:</b> Тебя пугают кредитом. Говорят, что спасают твои деньги. Код из SMS пускает мошенников в твой счёт. «Безопасных счетов» не бывает. Деньги уйдут преступникам.\n\n<b>Как узнать обман:</b>\n❌ Звонит «прокурор» и пугает кредитом\n❌ Просят код из SMS\n❌ Зовут перевести деньги на «безопасный счёт»\n\n<b>Что делать:</b>\n✅ Положи трубку и не продолжай разговор\n✅ Позвони в банк сам по номеру на карте\n✅ Никому не называй коды и пароли\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNMG4xNlZqZ1dEdEhhbEFxaDRWWGo1NTBoTVpNMlpIX2lTQ2JQWW1iY1NHOXNxazliUy12ekE2MHcxb3prbXFfSWFmT1plRjdDa1RmOWxqMVdpMXZvSWI5aC01TzM2VmFqNFB5dGJiNE51bnp3aTFBLWJod1NHV2I1R1Itc01oR1duYWdlWWROTk52dUctdF95VWJ6QkozMXpqa1p5ZmoxOUV0LUVmbmhKM3JKQTVGRFXSAbwBQVVfeXFMTXZQZkY1cWk3cXJzZFlmQzM1VEM2azdxdlJhT0hOalQ5Zi1kZmRYd29Ddm0wUXR5US1KVlZXQmxNS0FOVDZwSGJVMVlmTFkyZnowWVdGVE1CMHJ2S0lKbG1JUjBrNmhYRDBjOHgyTkNsZE1MclJJeXJ1N2F6Z041LXFmRzd1Vm53R25vWWQxUmtlQm0walZZckMyc3pJMGlqZG1HdlFkUkJoakstU2t5NFFCSlpyY3hwVFdyR0Q?oc=5\">ru.arasha.kz</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n👨‍👩‍👧 Расскажи своим: кто предупреждён, тот защищён\n\n#звонок_из_банка #Казахстан",
    "format": "full",
    "message_id": 135
+  },
+  {
+   "id": "20261227-190137",
+   "ts": "2026-12-27T13:01:37.653351+00:00",
+   "category": "CIS",
+   "title": "Мошенники под видом прокуроров обманули жертву на 5,4 млн тенге",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejNEWjk5V2Q2U0UyWVNqcVpkSEtHMmhCTENiTERVcnJGYXZGc1VISlc4a2dtclpjandSOXpHNDlaU1JpMHMxQ3IwVC1mWDZjd1NUVHRsYkFNdkFyNDExVENTa1hJSDE0NjVjWDJKZVYxRDlLakpZTE1EcXdQV3dhUzZoOUpObENfUm5qQmhYcW0?oc=5",
+   "scheme": "bank_call",
+   "country": "Казахстан",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан, Семей</b>\n\n📱 <b>«Прокурор» звонит и просит перевод на «безопасный счёт» — это обман</b>\n\n<b>Что пишут:</b> «Это прокуратура. По вашим счетам подозрительные операции. Назовите код из SMS и переведите деньги на безопасный счёт.»\n\n<b>В чём подвох:</b> Мошенники пугают подозрительными операциями и говорят, что спасают твои деньги. Сначала просят коды из SMS, потом перевод. Так мужчина из Семея отдал 5,4 млн тенге. «Безопасных счетов» не существует.\n\n<b>Что делать:</b>\n✅ Не называй никому коды из SMS\n✅ Положи трубку и сам позвони в банк\n✅ Не переводи деньги по просьбе незнакомых\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPejNEWjk5V2Q2U0UyWVNqcVpkSEtHMmhCTENiTERVcnJGYXZGc1VISlc4a2dtclpjandSOXpHNDlaU1JpMHMxQ3IwVC1mWDZjd1NUVHRsYkFNdkFyNDExVENTa1hJSDE0NjVjWDJKZVYxRDlLakpZTE1EcXdQV3dhUzZoOUpObENfUm5qQmhYcW0?oc=5\">Exclusive.kz</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n📤 Поделись с коллегами — в рабочих чатах такое тоже ходит\n\n#звонок_из_банка #Казахстан",
+   "format": "featured",
+   "message_id": 137
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 1,
- "share_idx": 7,
- "featured_day": "2026-12-26",
+ "rule_idx": 2,
+ "share_idx": 8,
+ "featured_day": "2026-12-27",
  "for_day": "2026-W52-1",
  "digest_week": "2026-W52"
 }
