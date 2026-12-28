@@ -3441,6 +3441,48 @@
    "date": "2026-12-27",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://www.citizen.co.za/boksburg-advertiser/news-headlines/2026/12/27/scam-alert-fraudsters-are-moving-with-the-times/",
+   "title": "SCAM ALERT: Fraudsters are moving with the times",
+   "ts": "2026-12-28T03:18:06.870223+00:00",
+   "date": "2026-12-28",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "ЮАР"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHp2V2JOTG5HWC1jY1FJcm5jWExqM1FKUDMwNXNDenpJSzE1cmt6ekNrSUlJWUVfd2dHLTVXakk0aUgwTnF2VUFETVd3eDA3cmw3Ym5LaWIwc3lvaGdNWUJjalRUdnBHRjZuZ0w5T3dfUUlpVVpCem5lUS1iTW1zOHdVMUxzbV9ZeHhPZ09XTEpEOE9nRDJFSTQyUG9DbXNaLXJXT2ExWFNkaFpEX2d6YTBiX1g5Vzl6aW9URA?oc=5",
+   "title": "SCAM ALERT: Fraudsters are moving with the times",
+   "ts": "2026-12-28T03:18:06.870223+00:00",
+   "date": "2026-12-28",
+   "category": "WORLD",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHp2V2JOTG5HWC1jY1FJcm5jWExqM1FKUDMwNXNDenpJSzE1cmt6ekNrSUlJWUVfd2dHLTVXakk0aUgwTnF2VUFETVd3eDA3cmw3Ym5LaWIwc3lvaGdNWUJjalRUdnBHRjZuZ0w5T3dfUUlpVVpCem5lUS1iTW1zOHdVMUxzbV9ZeHhPZ09XTEpEOE9nRDJFSTQyUG9DbXNaLXJXT2ExWFNkaFpEX2d6YTBiX1g5Vzl6aW9URA?oc=5",
+   "title": "SCAM ALERT: Fraudsters are moving with the times",
+   "ts": "2026-12-28T03:18:06.870223+00:00",
+   "date": "2026-12-28",
+   "category": "WORLD",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHp2V2JOTG5HWC1jY1FJcm5jWExqM1FKUDMwNXNDenpJSzE1cmt6ekNrSUlJWUVfd2dHLTVXakk0aUgwTnF2VUFETVd3eDA3cmw3Ym5LaWIwc3lvaGdNWUJjalRUdnBHRjZuZ0w5T3dfUUlpVVpCem5lUS1iTW1zOHdVMUxzbV9ZeHhPZ09XTEpEOE9nRDJFSTQyUG9DbXNaLXJXT2ExWFNkaFpEX2d6YTBiX1g5Vzl6aW9URA?oc=5",
+   "title": "SCAM ALERT: Fraudsters are moving with the times",
+   "ts": "2026-12-28T03:18:06.870223+00:00",
+   "date": "2026-12-28",
+   "category": "WORLD",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHp2V2JOTG5HWC1jY1FJcm5jWExqM1FKUDMwNXNDenpJSzE1cmt6ekNrSUlJWUVfd2dHLTVXakk0aUgwTnF2VUFETVd3eDA3cmw3Ym5LaWIwc3lvaGdNWUJjalRUdnBHRjZuZ0w5T3dfUUlpVVpCem5lUS1iTW1zOHdVMUxzbV9ZeHhPZ09XTEpEOE9nRDJFSTQyUG9DbXNaLXJXT2ExWFNkaFpEX2d6YTBiX1g5Vzl6aW9URA?oc=5",
+   "title": "SCAM ALERT: Fraudsters are moving with the times",
+   "ts": "2026-12-28T03:18:06.870223+00:00",
+   "date": "2026-12-28",
+   "category": "WORLD",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3449,18 +3491,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261202-210353",
-   "ts": "2026-12-02T15:03:53.966155+00:00",
-   "category": "WORLD",
-   "title": "FBI warns of scammers impersonating European venture capitalists",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-   "scheme": "investment",
-   "country": "США",
-   "text": "⚡ <b>Молния · 🇺🇸 США</b>\n\n💼 <b>Инвестор просит ключ от крипто-кошелька — это обман</b>\n📩 Хотим вложиться в ваш стартап. Покажите крипту на 10% от суммы и передайте ключ от кошелька\n❌ Месяцами выстраивают доверие, а потом просят ключ от кошелька и крадут всю крипту.\n✅ Не передавай ключ от крипто-кошелька никому, даже самому щедрому «инвестору».\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/\">BleepingComputer</a>\n\n#инвестиции #США",
-   "format": "flash",
-   "message_id": 75
-  },
   {
    "id": "20261204-153716",
    "ts": "2026-12-04T09:37:16.381541+00:00",
@@ -4168,10 +4198,22 @@
    "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан, Семей</b>\n\n📱 <b>«Прокурор» звонит и просит перевод на «безопасный счёт» — это обман</b>\n\n<b>Что пишут:</b> «Это прокуратура. По вашим счетам подозрительные операции. Назовите код из SMS и переведите деньги на безопасный счёт.»\n\n<b>В чём подвох:</b> Мошенники пугают подозрительными операциями и говорят, что спасают твои деньги. Сначала просят коды из SMS, потом перевод. Так мужчина из Семея отдал 5,4 млн тенге. «Безопасных счетов» не существует.\n\n<b>Что делать:</b>\n✅ Не называй никому коды из SMS\n✅ Положи трубку и сам позвони в банк\n✅ Не переводи деньги по просьбе незнакомых\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPejNEWjk5V2Q2U0UyWVNqcVpkSEtHMmhCTENiTERVcnJGYXZGc1VISlc4a2dtclpjandSOXpHNDlaU1JpMHMxQ3IwVC1mWDZjd1NUVHRsYkFNdkFyNDExVENTa1hJSDE0NjVjWDJKZVYxRDlLakpZTE1EcXdQV3dhUzZoOUpObENfUm5qQmhYcW0?oc=5\">Exclusive.kz</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n📤 Поделись с коллегами — в рабочих чатах такое тоже ходит\n\n#звонок_из_банка #Казахстан",
    "format": "featured",
    "message_id": 137
+  },
+  {
+   "id": "20261228-091806",
+   "ts": "2026-12-28T03:18:06.870286+00:00",
+   "category": "WORLD",
+   "title": "SCAM ALERT: Fraudsters are moving with the times",
+   "link": "https://www.citizen.co.za/boksburg-advertiser/news-headlines/2026/12/27/scam-alert-fraudsters-are-moving-with-the-times/",
+   "scheme": "phishing",
+   "country": "ЮАР",
+   "text": "⚡ <b>Молния · 🇿🇦 ЮАР</b>\n\n✈️ <b>Неожиданное сообщение о брони — это обман</b>\n📩 Мы авиакомпания. По вашей брони нужна срочная оплата, перейдите по ссылке\n❌ Мошенники знают твоё имя и покупку, поэтому им легко поверить.\n✅ Не верь сообщению: найди официальный номер сам и позвони туда.\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://www.citizen.co.za/boksburg-advertiser/news-headlines/2026/12/27/scam-alert-fraudsters-are-moving-with-the-times/\">The Citizen</a>\n\n#фишинг #ЮАР",
+   "format": "flash",
+   "message_id": 138
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
+ "rule_idx": 3,
  "share_idx": 8,
  "featured_day": "2026-12-27",
  "for_day": "2026-W52-1",
