@@ -3483,6 +3483,24 @@
    "date": "2026-12-28",
    "category": "WORLD",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wRG9iOEREQmp1Wnhoc1c0aF83MFFsc29McnpTV0owc3JYWmtKT0pyNEJjSnVvTmNnTTB2V1ZCWk4zVi1EVmM3UUhMNHB0UllaSmc?oc=5",
+   "title": "Мошенники запугали жительницу Навои финансированием терроризма",
+   "ts": "2026-12-28T12:18:10.784612+00:00",
+   "date": "2026-12-28",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "bank_call",
+   "country": "Узбекистан"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNS25TcnJBRlU0aC1vQ0U1Ykw1MDFDN0paXzI3MjRrcWZkUUFFQTd0MW9oYjgtcE5HYS1veGVQR2I3aF96OVJiWTAxWGFXaUQ1QmJJTk14NENWRDZYTDFTUFdhRll1NzFMelh2WWdPSm9UU1U5aGVESjZycXpoZGtyVFN5X2h0ckU4TWwzb0huVW9IWkpzWkppSWpabkpfci15eWV6cnc1NkFZNzQ4UWdNLVJzTjBxUHlBdjJaLWx1TVQ4YkYzalRJTHVMWTMxLUEtZFRGTWNvUzduenlzSUwzOVQwWDFPcGJEdGFtXzY0RzY?oc=5",
+   "title": "Выдавала себя в Instagram за больную студентку: жительницу Темиртау осудили за мошенничество",
+   "ts": "2026-12-28T12:18:10.784612+00:00",
+   "date": "2026-12-28",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3491,18 +3509,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261204-153716",
-   "ts": "2026-12-04T09:37:16.381541+00:00",
-   "category": "WORLD",
-   "title": "Warning about scams that hijack Zalo accounts using voting links and impersonating relatives' voices.",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDJubmZYdUlJOEtnaTBzZWhMVVBudWhtUmpGT1FQa0ZUbko3M3FVWWloXzh1UmdJM1dhTUV5bVNlbmxQLXZOS2N1LXBCZlVFZnRuT2c5X1NDdDUtdVc5Vm1XdVVDZTNBN3JSUHhDLUVKVEs5UnVFT1AzU1lDM2h0dlJUTTZnaWp0Q3h3dTlyVXVJTndmSnBR?oc=5",
-   "scheme": "hacking",
-   "country": "Вьетнам",
-   "text": "⚡ <b>Молния · 🇻🇳 Вьетнам</b>\n\n🗳️ <b>Просьба проголосовать от знакомого — это обман</b>\n📩 «Проголосуй за мою дочку в конкурсе, вот ссылка». Пишет знакомый из твоих контактов.\n❌ Ссылка ведёт на поддельный сайт входа. Он крадёт аккаунт, и мошенники пишут твоим знакомым от твоего имени.\n✅ Не вводи пароль и коды на сайте по ссылке, даже если её прислал знакомый.\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDJubmZYdUlJOEtnaTBzZWhMVVBudWhtUmpGT1FQa0ZUbko3M3FVWWloXzh1UmdJM1dhTUV5bVNlbmxQLXZOS2N1LXBCZlVFZnRuT2c5X1NDdDUtdVc5Vm1XdVVDZTNBN3JSUHhDLUVKVEs5UnVFT1AzU1lDM2h0dlJUTTZnaWp0Q3h3dTlyVXVJTndmSnBR?oc=5\">Vietnam.vn</a>\n\n#взлом #Вьетнам",
-   "format": "flash",
-   "message_id": 76
-  },
   {
    "id": "20261204-181936",
    "ts": "2026-12-04T12:19:36.316145+00:00",
@@ -4210,11 +4216,23 @@
    "text": "⚡ <b>Молния · 🇿🇦 ЮАР</b>\n\n✈️ <b>Неожиданное сообщение о брони — это обман</b>\n📩 Мы авиакомпания. По вашей брони нужна срочная оплата, перейдите по ссылке\n❌ Мошенники знают твоё имя и покупку, поэтому им легко поверить.\n✅ Не верь сообщению: найди официальный номер сам и позвони туда.\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://www.citizen.co.za/boksburg-advertiser/news-headlines/2026/12/27/scam-alert-fraudsters-are-moving-with-the-times/\">The Citizen</a>\n\n#фишинг #ЮАР",
    "format": "flash",
    "message_id": 138
+  },
+  {
+   "id": "20261228-181810",
+   "ts": "2026-12-28T12:18:10.784674+00:00",
+   "category": "CIS",
+   "title": "Мошенники запугали жительницу Навои финансированием терроризма",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wRG9iOEREQmp1Wnhoc1c0aF83MFFsc29McnpTV0owc3JYWmtKT0pyNEJjSnVvTmNnTTB2V1ZCWk4zVi1EVmM3UUhMNHB0UllaSmc?oc=5",
+   "scheme": "bank_call",
+   "country": "Узбекистан",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇺🇿 Узбекистан, Навои</b>\n\n📱 <b>Звонок «из прокуратуры» про терроризм — это обман</b>\n\n<b>Что случилось:</b> Жительнице Навои позвонили в Telegram. Незнакомец назвался сотрудником Генпрокуратуры. Сказал, что на неё завели дело о финансировании терроризма. Она взяла два кредита на 243 миллиона сумов, и деньги достались мошенникам.\n\n<b>Что пишут:</b> «На вас возбуждено уголовное дело. С вами свяжутся из Центрального банка, чтобы всё решить. Деньги надо перевести на безопасный счёт.»\n\n<b>В чём подвох:</b> Тебя пугают тюрьмой, чтобы ты не успел подумать. Потом второй «сотрудник» предлагает «спасти» деньги. «Безопасных счетов» не существует, деньги просто уходят мошенникам.\n\n<b>Как узнать обман:</b>\n❌ Звонят в Telegram от имени прокуратуры\n❌ Пугают уголовным делом\n❌ Просят перевести деньги на «безопасный счёт»\n\n<b>Что делать:</b>\n✅ Положи трубку и не продолжай разговор\n✅ Не бери кредит по чьей-то просьбе\n✅ Позвони в милицию или в банк сам\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wRG9iOEREQmp1Wnhoc1c0aF83MFFsc29McnpTV0owc3JYWmtKT0pyNEJjSnVvTmNnTTB2V1ZCWk4zVi1EVmM3UUhMNHB0UllaSmc?oc=5\">Новости Узбекистана — Upl.uz</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n👀 Знаешь, кому это стоит прочитать? Отправь прямо сейчас\n\n#звонок_из_банка #Узбекистан",
+   "format": "full",
+   "message_id": 139
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 3,
- "share_idx": 8,
+ "rule_idx": 4,
+ "share_idx": 9,
  "featured_day": "2026-12-27",
  "for_day": "2026-W52-1",
  "digest_week": "2026-W52"
