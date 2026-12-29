@@ -3519,6 +3519,48 @@
    "date": "2026-12-29",
    "category": "WORLD",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnk1OHIyLXBpamhISllmNU9IclpiYUU5X09RWkdkSjVKcUhleE9fX2dLWkZFTkc3VEhNN1RBcjh5dDhDQk9oRlREQnRPa1lsS0JGdzluY1l6MDNtMFBmR2R0RDRWcFdFMmJ0aWV1UjVNek1lRDhaTTNsbEhrWW13dGtqNXRxeTBLQWlWNWZuRi0ycUtzV0J6TFkxNDY3LUxQU2IyRXpZZm9LUlJTVXROcGpRZnRBMFk?oc=5",
+   "title": "Кредиты вместо призов. В Ташкенте раскрыли мошеннический колл-центр. Видео",
+   "ts": "2026-12-29T07:18:48.926453+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "prepayment",
+   "country": "Узбекистан"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fc3ZybDBhbnlmSHpCOTd0UWYwZkcxa3NOQkxnd0tSaHJXVHc2SXYzU3FSczBNeFZKWHY3dktTX1VDUEZySG1lSkpVbEtjOV9TUWJNZ09Na0JmeDlwS3pVQXJ0bWhuVElseVV6cGpFOUdKb3duZnk5dm1B?oc=5",
+   "title": "Мошенники выманили у жителя Алматы более 400 млн тенге",
+   "ts": "2026-12-29T07:18:48.926453+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fc3ZybDBhbnlmSHpCOTd0UWYwZkcxa3NOQkxnd0tSaHJXVHc2SXYzU3FSczBNeFZKWHY3dktTX1VDUEZySG1lSkpVbEtjOV9TUWJNZ09Na0JmeDlwS3pVQXJ0bWhuVElseVV6cGpFOUdKb3duZnk5dm1B?oc=5",
+   "title": "Мошенники выманили у жителя Алматы более 400 млн тенге",
+   "ts": "2026-12-29T07:18:48.926453+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa0ZkYThsYnd0aDQwYi10WDVoUlltT3FSd2Y3UXRYbHk3MlN0U0Z6MUdBd1l4dWo1di1sQlQ5N2Q3ZjY0b1VXZVllUTN6SGpCemxsdWNnZWs5TEdHLVJqemNZcE16Mm9LUmZsZzZmNHJ5OV9CcHpncXA4anAwdW9DVjRYdFE0WnRtZlBfV2s0ejZJUHRrNUtteXI4QzNkWWZOSk8yQzFWZmpQcUtYWjMxU0JaUkU3Ulk?oc=5",
+   "title": "Обманывали почти месяц: алматинец отдал мошенникам более 400 млн теңге",
+   "ts": "2026-12-29T07:18:48.926453+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVzRCMHEtdUVlX2FRQmFXcHlVdXE4RVZzaGpRd2Q2dU5nYTEtd0tHVW9VN0k1S0NIQnRWVXpjeTB2SDhzZDhJaWxmYW53S0pSTDgxU09vSDgtZkhDTXo4aTNXaERKVGxDQ24xOUdWZ21TU1h5LUZmSThQVU02dEJoM1pkeXVRTVJSWU4taVZhcThZMVN4MTAwNnAzMmFTWmM2c1d6cHBwNTdGWW1p0gGyAUFVX3lxTE4td3F0Y0oxR2NGelpZQk9iRldTWUN2ZVRZSVdJRlpnbnJpS01KMEFYbzJoei15NklZN0d6ZjdJc2pnTlcwSmt3VngwQzI0aFA2Nk9ZSmVvSTFMSkwtNUV1TWE4VFV1cWo0S0lfUFZoMmRoVHRXRG5EcFJ5NEgwR0xPX3NTSEtDNDlIMDgtekExb2RkbkNIRE1VVGNISERoMlNyY0FvdHIxekQxT0Z5Wnl6OEE?oc=5",
+   "title": "Алматинец продал машину, квартиры и отдал мошенникам 400 млн теңге",
+   "ts": "2026-12-29T07:18:48.926453+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3527,18 +3569,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261205-091858",
-   "ts": "2026-12-05T03:18:58.759633+00:00",
-   "category": "WORLD",
-   "title": "Ora i truffatori colpiscono con la PEC: la nuova campagna usa il nome di Procura e Polizia Postale",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYzFRakJuZlpFbkh2aFBGUUxSdzh0cjhBRHpaTllJMENWcUYwbVFmXzV6cFhFMTIwWmU2bUxDYXNxRjdDRGpRbHBVQ01IeVZqdkIzbVdoUUJtOHdmVTlpaDhwQlFKS1R0OHFWMk5iOHJ0LUV3SUpIZWloWXVuUjV4U1hjRXgwZVZZLWxUYW1oeHRra3NPa21MVFRxV011eV8xNjY4MmI2VXBjTXFPQ0k1ZlJkU0NCV3VSWGdSSnlhOUdlSEZDYmFvX0UyTmpTdTc4WEJvazNTNUlhWWM?oc=5",
-   "scheme": "bank_call",
-   "country": "Италия",
-   "text": "⚡ <b>Молния · 🇮🇹 Италия</b>\n\n📧 <b>«Полиция» просит данные гостей — это обман</b>\n📩 В письме сказано, что идёт проверка поддельных паспортов. Просят прислать данные гостей за 72 часа. Ответить нужно за 12 часов.\n❌ Адрес почты похож на настоящий. В письме есть печати и логотипы. Но пишет чужой человек.\n✅ Не отвечай на письмо. Найди номер ведомства на официальном сайте и позвони сам.\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYzFRakJuZlpFbkh2aFBGUUxSdzh0cjhBRHpaTllJMENWcUYwbVFmXzV6cFhFMTIwWmU2bUxDYXNxRjdDRGpRbHBVQ01IeVZqdkIzbVdoUUJtOHdmVTlpaDhwQlFKS1R0OHFWMk5iOHJ0LUV3SUpIZWloWXVuUjV4U1hjRXgwZVZZLWxUYW1oeHRra3NPa21MVFRxV011eV8xNjY4MmI2VXBjTXFPQ0k1ZlJkU0NCV3VSWGdSSnlhOUdlSEZDYmFvX0UyTmpTdTc4WEJvazNTNUlhWWM?oc=5\">Fanpage</a>\n\n#звонок_из_банка #Италия",
-   "format": "flash",
-   "message_id": 78
-  },
   {
    "id": "20261205-132037",
    "ts": "2026-12-05T07:20:37.713024+00:00",
@@ -4246,11 +4276,23 @@
    "text": "⚡ <b>Молния · 🇩🇪 Германия, Верхний Пфальц</b>\n\n✉️ <b>Письмо из банка с QR-кодом — это обман</b>\n📩 В письме просят обновить приложение банка. Для этого предлагают отсканировать QR-код.\n❌ В письме QR-код. Он ведёт на поддельный сайт. Там воруют твои данные для входа в банк.\n✅ Не сканируй QR-код из письма. Открой приложение банка сам и проверь там.\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5mbUFxdUtkdGs0dGVEUlVEMEI1and6SnVnM3ktRzBlZmFHYUp3UExBNENCeEM2RHVGd3h6MWNWX3VvVVRRR0JJc2hSVnV3eTB3NzJvUkRqREtRanFCcEFtTGZ0RDVGS1dxWnc2cEY1OA?oc=5\">Netz Trends</a>\n\n#фишинг #Германия",
    "format": "flash",
    "message_id": 140
+  },
+  {
+   "id": "20261229-131848",
+   "ts": "2026-12-29T07:18:48.926534+00:00",
+   "category": "CIS",
+   "title": "Кредиты вместо призов. В Ташкенте раскрыли мошеннический колл-центр. Видео",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnk1OHIyLXBpamhISllmNU9IclpiYUU5X09RWkdkSjVKcUhleE9fX2dLWkZFTkc3VEhNN1RBcjh5dDhDQk9oRlREQnRPa1lsS0JGdzluY1l6MDNtMFBmR2R0RDRWcFdFMmJ0aWV1UjVNek1lRDhaTTNsbEhrWW13dGtqNXRxeTBLQWlWNWZuRi0ycUtzV0J6TFkxNDY3LUxQU2IyRXpZZm9LUlJTVXROcGpRZnRBMFk?oc=5",
+   "scheme": "prepayment",
+   "country": "Узбекистан",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇺🇿 Узбекистан, Ташкент</b>\n\n📞 <b>Звонок о выигрыше и технике в рассрочку — это обман</b>\n\n<b>Что случилось:</b> В Ташкенте нашли колл-центр в подвале дома. Там работали 15 операторов, в основном студентки. Людям звонили про выигрыш и оформляли кредиты на их имя.\n\n<b>Что пишут:</b> «Вы выиграли приз! Вам одобрен лимит на технику в рассрочку. Оформим прямо сейчас.»\n\n<b>В чём подвох:</b> Договор с покупателем не заключали, а деньги уходили на счёт фирмы. Вместо нормального товара присылали дешёвый или не тот. Это отвлекало людей, а кредиты оставались на них.\n\n<b>Как узнать обман:</b>\n❌ Звонят и говорят, что ты выиграл приз\n❌ Предлагают технику в рассрочку по телефону\n❌ Нет договора, деньги идут на счёт фирмы\n\n<b>Что делать:</b>\n✅ Положи трубку, если говорят о выигрыше\n✅ Покупай только в официальных приложениях\n✅ Читай договор до любой оплаты\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnk1OHIyLXBpamhISllmNU9IclpiYUU5X09RWkdkSjVKcUhleE9fX2dLWkZFTkc3VEhNN1RBcjh5dDhDQk9oRlREQnRPa1lsS0JGdzluY1l6MDNtMFBmR2R0RDRWcFdFMmJ0aWV1UjVNek1lRDhaTTNsbEhrWW13dGtqNXRxeTBLQWlWNWZuRi0ycUtzV0J6TFkxNDY3LUxQU2IyRXpZZm9LUlJTVXROcGpRZnRBMFk?oc=5\">Podrobno.uz</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n💡 Сохрани себе и перешли тому, кто доверчивее тебя\n\n#предоплата #Узбекистан",
+   "format": "full",
+   "message_id": 141
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 1,
- "share_idx": 9,
+ "rule_idx": 2,
+ "share_idx": 10,
  "featured_day": "2026-12-27",
  "for_day": "2026-W52-1",
  "digest_week": "2026-W52"
