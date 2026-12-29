@@ -3561,6 +3561,112 @@
    "date": "2026-12-29",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzFsWkRpLTlzOEw1bWtKUjRGbTk3ZDBWWXZCVGl4cDU1ek0tTXladnNONVc0dUxmcWR6c29XVElvVkRQOGNIbGhwbGJ1U1poUTk2c3pHY3drQWhGelJnV2ZmOFphY25TWDI0RGh1TFl4WFNyTGFENUVOMHkxRVdyczdVaVVmQjIwcjNjQVkwTFMyUGVPU3NjMlJRNmtoMmNkbHBwaXJ4eW4?oc=5",
+   "title": "Поддельные учителя в родительских чатах: как обманывают перед Новым годом",
+   "ts": "2026-12-29T12:21:12.677835+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "other",
+   "country": "Россия",
+   "shot": {
+    "contact": "Классный руководитель 4«Б»",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Добрый день! Собираем на подарки детям и ёлку."
+     },
+     {
+      "from": "them",
+      "text": "Сдаём по 500. Переведите сегодня до вечера."
+     },
+     {
+      "from": "them",
+      "text": "Кто уже перевёл — пришлите чек."
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Новый номер учителя"
+     },
+     {
+      "msg": 1,
+      "text": "Срок «до вечера»"
+     },
+     {
+      "msg": 2,
+      "text": "Просят чек"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZRnhTaU1IUGZ5UndWbF9hWG1ZUmFFejN5MGt6OWFPOGdscTl4NzVad2FYQ05ZQ1I1Wmw0RmFWTXExU1hfeEF1aVhR?oc=5",
+   "title": "В МВД предупредили о новой схеме мошенников с звонками от имени учителей ⠀ Ирина Волк сообщила 28 декабря, что аферисты... 2026",
+   "ts": "2026-12-29T12:21:12.677835+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEdTZkRUZ1dPM2tOMXhIVHlnV25jd25uY0RrYUpmeldzUnR1ODV6eHhudzJsWFFhOHhWS1o3TGZzU21oMGZXSTlHclB0WmVLWWtsSkk0NGxBRXVIT2R5a3lTU3RiV3FiVmM0NVFnc3JOTUNxYW00RG5NQlBpOUEyaU04Y24wZGU4VUp5a0tqaw?oc=5",
+   "title": "Новогодние скидки: МВД предупредило казахстанцев о мошенниках",
+   "ts": "2026-12-29T12:21:12.677835+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEdTZkRUZ1dPM2tOMXhIVHlnV25jd25uY0RrYUpmeldzUnR1ODV6eHhudzJsWFFhOHhWS1o3TGZzU21oMGZXSTlHclB0WmVLWWtsSkk0NGxBRXVIT2R5a3lTU3RiV3FiVmM0NVFnc3JOTUNxYW00RG5NQlBpOUEyaU04Y24wZGU4VUp5a0tqaw?oc=5",
+   "title": "Новогодние скидки: МВД предупредило казахстанцев о мошенниках",
+   "ts": "2026-12-29T12:21:12.677835+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEdTZkRUZ1dPM2tOMXhIVHlnV25jd25uY0RrYUpmeldzUnR1ODV6eHhudzJsWFFhOHhWS1o3TGZzU21oMGZXSTlHclB0WmVLWWtsSkk0NGxBRXVIT2R5a3lTU3RiV3FiVmM0NVFnc3JOTUNxYW00RG5NQlBpOUEyaU04Y24wZGU4VUp5a0tqaw?oc=5",
+   "title": "Новогодние скидки: МВД предупредило казахстанцев о мошенниках",
+   "ts": "2026-12-29T12:21:12.677835+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3daZ2RCS05MSUIycUlseTdzQ3JJUUo2dHhyc0N1THFfdlh5a3lCVGJ6QzZ3ZTRQUjNER21zb2c0d2lkc05HMFZtSGN4d180VmtRT1ZWUHotTlVPRWhFUUhETHF4eHNLR1NzSzBZYTc4NjJyaEZCTmVEZWlGYzRJZTVvcUQzS3g5cE1QZjJYUDJWTVdScFdMSUpLeEk3cnFGMmc?oc=5",
+   "title": "Ни подарков, ни денег. МВД предупредило казахстанцев о новогодних мошенниках",
+   "ts": "2026-12-29T12:21:12.677835+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNzZnSW9CLXA0c01fTWZTQi1xcTdXRlp4YnJhYm9DNEZ4aHRNaWxUNkhpdUtfdGFNR19TbzBtd2xmenJxUlIzVWFndmg1anVmQXRMN2p0b1VTQVNEQy1JMG9kVmxYdXd5VXRobUZNTk1YYkhZN1QwZmt1eXJjak9udHJIT3kxUWZ0Y1hQZktJSDNJb0U1Nk1GbHJqMnBlUTdyRzFDQzJld3ZDMFZlQlljLUphbmtHT1k5QzNYQkZuTkVfWUVNTFJlazY1RVY?oc=5",
+   "title": "\"Не торопитесь с оплатой\": казахстанцев предупредили о новой волне мошенничества перед Новым годом",
+   "ts": "2026-12-29T12:21:12.677835+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTIwQ2dVT2c4djNHVmp4aDBvYW9uNGZIUE1xY0lFU3o5Y2FrMElVNk5rMEtranJ3Z3hfakZuMU1KY3ZUT2pVTWZpS3p1OVhOckZRSmczRzJtZkdvLU9jSlNpMDU0UmsyS3Y3YmtWVTRrc29UYzhkdnhmd3dMeXoyUVlOYmhVaHVQaFI3RVZFVTBYX0xlZG1ubHpBVkx4OEJkTFg0Z1o0dS0?oc=5",
+   "title": "Мошенники активизировались перед Новым годом: МВД обратилось к казахстанцам",
+   "ts": "2026-12-29T12:21:12.677835+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTIwQ2dVT2c4djNHVmp4aDBvYW9uNGZIUE1xY0lFU3o5Y2FrMElVNk5rMEtranJ3Z3hfakZuMU1KY3ZUT2pVTWZpS3p1OVhOckZRSmczRzJtZkdvLU9jSlNpMDU0UmsyS3Y3YmtWVTRrc29UYzhkdnhmd3dMeXoyUVlOYmhVaHVQaFI3RVZFVTBYX0xlZG1ubHpBVkx4OEJkTFg0Z1o0dS0?oc=5",
+   "title": "Мошенники активизировались перед Новым годом: МВД обратилось к казахстанцам",
+   "ts": "2026-12-29T12:21:12.677835+00:00",
+   "date": "2026-12-29",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3569,18 +3675,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261205-132037",
-   "ts": "2026-12-05T07:20:37.713024+00:00",
-   "category": "CIS",
-   "title": "Антон Немкин предупредил о новой схеме мошенничества с электронными дневниками школьников",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXdQOEVXTmtlSmctS25qOHY2OFBNYWswWDhuMHJjelJRTHNuN0RDcGlFOGU1SUNlbktMNjdQZGM2NnlTd3NBbGFaS0s5Ti1Oa1Fzd3lhVVQ3Y2RjMHBjVW0tdHpESC1kTkhSU2JvdXBteFkzWGxFaC1PZU1Tc0VsSmtBenU1UkxtOXhaZFp5bGtPTlNPUXNUd0x4QUhsdjh2Nlh3cEJtZFQ3YXJvNjVEcHdsNlZwY05KX0E?oc=5",
-   "scheme": "phishing",
-   "country": "Россия",
-   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n📱 <b>«Обновите электронный дневник» — это обман</b>\n\n<b>Что случилось:</b> Родителям школьников звонят или пишут люди, которые называют себя сотрудниками школы или техподдержки. Они просят обновить данные, привязать номер или активировать учётную запись. Так они выманивают коды из SMS или ведут на поддельную страницу входа в Госуслуги.\n\n<b>Что пишут:</b> «Здравствуйте, это школа. Нужно срочно обновить электронный дневник вашего ребёнка. Назовите код из SMS или перейдите по ссылке.»\n\n<b>В чём подвох:</b> Родители доверяют школе и хотят быстро решить проблему. На поддельной странице логин и пароль попадают к обманщикам. Потом они получают доступ к Госуслугам и банковским приложениям. Могут позвонить снова — уже как «полиция» или «банк».\n\n<b>Как узнать обман:</b>\n❌ Школа просит код из SMS\n❌ Присылают ссылку для входа в Госуслуги\n❌ Торопят: «срочно обновить данные»\n\n<b>Что делать:</b>\n✅ Прекрати разговор и не называй коды\n✅ Позвони в школу по официальному номеру\n✅ Заходи в дневник только привычным способом\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXdQOEVXTmtlSmctS25qOHY2OFBNYWswWDhuMHJjelJRTHNuN0RDcGlFOGU1SUNlbktMNjdQZGM2NnlTd3NBbGFaS0s5Ti1Oa1Fzd3lhVVQ3Y2RjMHBjVW0tdHpESC1kTkhSU2JvdXBteFkzWGxFaC1PZU1Tc0VsSmtBenU1UkxtOXhaZFp5bGtPTlNPUXNUd0x4QUhsdjh2Nlh3cEJtZFQ3YXJvNjVEcHdsNlZwY05KX0E?oc=5\">Урал-пресс-информ</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n🤝 Перешли другу, который сначала жмёт на ссылку, а потом думает\n\n#фишинг #Россия",
-   "format": "full",
-   "message_id": 79
-  },
   {
    "id": "20261205-181859",
    "ts": "2026-12-05T12:18:59.072793+00:00",
@@ -4288,12 +4382,24 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇺🇿 Узбекистан, Ташкент</b>\n\n📞 <b>Звонок о выигрыше и технике в рассрочку — это обман</b>\n\n<b>Что случилось:</b> В Ташкенте нашли колл-центр в подвале дома. Там работали 15 операторов, в основном студентки. Людям звонили про выигрыш и оформляли кредиты на их имя.\n\n<b>Что пишут:</b> «Вы выиграли приз! Вам одобрен лимит на технику в рассрочку. Оформим прямо сейчас.»\n\n<b>В чём подвох:</b> Договор с покупателем не заключали, а деньги уходили на счёт фирмы. Вместо нормального товара присылали дешёвый или не тот. Это отвлекало людей, а кредиты оставались на них.\n\n<b>Как узнать обман:</b>\n❌ Звонят и говорят, что ты выиграл приз\n❌ Предлагают технику в рассрочку по телефону\n❌ Нет договора, деньги идут на счёт фирмы\n\n<b>Что делать:</b>\n✅ Положи трубку, если говорят о выигрыше\n✅ Покупай только в официальных приложениях\n✅ Читай договор до любой оплаты\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQcnk1OHIyLXBpamhISllmNU9IclpiYUU5X09RWkdkSjVKcUhleE9fX2dLWkZFTkc3VEhNN1RBcjh5dDhDQk9oRlREQnRPa1lsS0JGdzluY1l6MDNtMFBmR2R0RDRWcFdFMmJ0aWV1UjVNek1lRDhaTTNsbEhrWW13dGtqNXRxeTBLQWlWNWZuRi0ycUtzV0J6TFkxNDY3LUxQU2IyRXpZZm9LUlJTVXROcGpRZnRBMFk?oc=5\">Podrobno.uz</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n💡 Сохрани себе и перешли тому, кто доверчивее тебя\n\n#предоплата #Узбекистан",
    "format": "full",
    "message_id": 141
+  },
+  {
+   "id": "20261229-182112",
+   "ts": "2026-12-29T12:21:12.677895+00:00",
+   "category": "CIS",
+   "title": "Поддельные учителя в родительских чатах: как обманывают перед Новым годом",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzFsWkRpLTlzOEw1bWtKUjRGbTk3ZDBWWXZCVGl4cDU1ek0tTXladnNONVc0dUxmcWR6c29XVElvVkRQOGNIbGhwbGJ1U1poUTk2c3pHY3drQWhGelJnV2ZmOFphY25TWDI0RGh1TFl4WFNyTGFENUVOMHkxRVdyczdVaVVmQjIwcjNjQVkwTFMyUGVPU3NjMlJRNmtoMmNkbHBwaXJ4eW4?oc=5",
+   "scheme": "other",
+   "country": "Россия",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇷🇺 Россия</b>\n\n🎄 <b>«Учитель» в чате класса просит деньги на подарки — это обман</b>\n\n<b>Что пишут:</b> «Добрый день! Срочно сдаём на сладкие подарки детям и ёлку. Переведите до конца дня, пожалуйста.»\n\n<b>В чём подвох:</b> Мошенники берут имя и фото классного руководителя. Иногда они делают копию настоящего чата с таким же названием. Они торопят: «переведи сегодня». Ты веришь учителю и не хочешь быть хуже других.\n\n<b>Что делать:</b>\n✅ Позвони учителю по знакомому номеру\n✅ Не переводи деньги тому, кто новый в чате\n✅ Не спеши, даже если пишут «срочно»\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzFsWkRpLTlzOEw1bWtKUjRGbTk3ZDBWWXZCVGl4cDU1ek0tTXladnNONVc0dUxmcWR6c29XVElvVkRQOGNIbGhwbGJ1U1poUTk2c3pHY3drQWhGelJnV2ZmOFphY25TWDI0RGh1TFl4WFNyTGFENUVOMHkxRVdyczdVaVVmQjIwcjNjQVkwTFMyUGVPU3NjMlJRNmtoMmNkbHBwaXJ4eW4?oc=5\">REGIONS.ru</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📞 Отправь родителям, пока им не позвонили «из банка»\n\n#другие_схемы #Россия",
+   "format": "featured",
+   "message_id": 142
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
- "share_idx": 10,
- "featured_day": "2026-12-27",
+ "rule_idx": 3,
+ "share_idx": 11,
+ "featured_day": "2026-12-29",
  "for_day": "2026-W52-1",
  "digest_week": "2026-W52"
 }
