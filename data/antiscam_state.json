@@ -3693,6 +3693,16 @@
    "date": "2026-12-30",
    "category": "WORLD",
    "counted": false
+  },
+  {
+   "url": "https://tengrinews.kz/kazakhstan_news/snachala-oplatite-odejdu-makiyaj-kazahstanets-pridumal-616337/",
+   "title": "“Сначала оплатите одежду и макияж“: казахстанец придумал необычную схему обмана девушек",
+   "ts": "2026-12-30T07:18:43.597699+00:00",
+   "date": "2026-12-30",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "job",
+   "country": "Казахстан"
   }
  ],
  "evergreen_index": 3,
@@ -3701,18 +3711,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261206-091822",
-   "ts": "2026-12-06T03:18:22.952495+00:00",
-   "category": "WORLD",
-   "title": "В Турции задержаны мошенники, обманувшие 119 человек через фейковые объявления в TikTok",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODdQYm5DdDVON3ktdm9QQVFoZ1ZxWHBTalYzT2ZHQ0pSVll3SkR4TXNWVWVqc2tsWWF2cG9vTUVaQy12cURDU20tQ1gxUzFsTnRnZlhuYjZHV0JvRjJxbnE3b3d0QlBEM2I3R0NkQnJGTDZyX0xCTVA0Sm84d3NXTzFrWjFPdGNEak9NSmZYLXhxbE9Sb2VQN0dHbDlaYVlyR2YtQzRnQ2pzYXpBaUFmT2lWVUNzdw?oc=5",
-   "scheme": "prepayment",
-   "country": "Турция",
-   "text": "⚡ <b>Молния · 🇹🇷 Турция, Мерсин</b>\n\n🏍️ <b>Мотоцикл в TikTok за аванс — это обман</b>\n📩 Мотоцикл в рассрочку! Внесите аванс, и мы пришлём его вам\n❌ Берут аванс за товар, которого нет. Потом просят ещё денег на страховку и доставку.\n✅ Не плати аванс незнакомым продавцам из соцсетей — покупай только при встрече.\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNODdQYm5DdDVON3ktdm9QQVFoZ1ZxWHBTalYzT2ZHQ0pSVll3SkR4TXNWVWVqc2tsWWF2cG9vTUVaQy12cURDU20tQ1gxUzFsTnRnZlhuYjZHV0JvRjJxbnE3b3d0QlBEM2I3R0NkQnJGTDZyX0xCTVA0Sm84d3NXTzFrWjFPdGNEak9NSmZYLXhxbE9Sb2VQN0dHbDlaYVlyR2YtQzRnQ2pzYXpBaUFmT2lWVUNzdw?oc=5\">Media.az</a>\n\n#предоплата #Турция",
-   "format": "flash",
-   "message_id": 81
-  },
   {
    "id": "20261206-131915",
    "ts": "2026-12-06T07:19:15.441934+00:00",
@@ -4420,11 +4418,23 @@
    "text": "⚡ <b>Молния · 🇨🇦 Канада, Китченер</b>\n\n🚓 <b>«Полицейский» после обмана на ремонте — это обман</b>\n📩 «Мы из полиции, ищем тех, кто взял у вас деньги за ремонт. Нужна доплата»\n❌ Тех, кто уже потерял деньги на ремонте, обманывают второй раз, выдавая себя за полицию.\n✅ Не плати «полицейскому» ни копейки, позвони в полицию сам.\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS2xFc0I1ZFFiaW5Id0JzejZPTFpTU25udzcwSzdpcFlUSGJDVnZKOEJya2dwTkZXNWRJTUYyRks0UE9BLWpsTkctUXczaG5IOThPQWVJOUZyaHU0aUxieFdtdWJPR2pieHhkOVBrZ0dNMHRza1MwSEllRFdQQVlKck5rNmkwMThSa3RxMGtpWGR6N19SNW5QNHFOZ1lxMldRdzlVOWp1YlN2WUZpN0xvM29ESHFkU0QyNE1mYTdmZ1dFb0ZULUw0dlFsTWxlRmdLVjAyNA?oc=5\">The Record</a>\n\n#звонок_из_банка #Канада",
    "format": "flash",
    "message_id": 143
+  },
+  {
+   "id": "20261230-131843",
+   "ts": "2026-12-30T07:18:43.597760+00:00",
+   "category": "CIS",
+   "title": "“Сначала оплатите одежду и макияж“: казахстанец придумал необычную схему обмана девушек",
+   "link": "https://tengrinews.kz/kazakhstan_news/snachala-oplatite-odejdu-makiyaj-kazahstanets-pridumal-616337/",
+   "scheme": "job",
+   "country": "Казахстан",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇿 Казахстан, Актобе</b>\n\n🎬 <b>Работа в рекламе с оплатой вперёд — это обман</b>\n\n<b>Что случилось:</b> В Актобе 30-летний мужчина звал девушек сниматься в рекламных роликах. Перед съёмками он просил перевести деньги на одежду, макияж и технику. Шесть девушек заплатили от 25 до 250 тысяч теңге. Ещё одна отдала 40 тысяч за «оборудование». Работы не было.\n\n<b>Что пишут:</b> «Приходите сниматься, заплатим хорошо. Сначала переведи деньги на одежду и макияж. Потом всё вернём вместе с гонораром.»\n\n<b>В чём подвох:</b> Настоящий работодатель не просит денег за начало работы. Обещание вернуть расходы нужно, чтобы ты поверила. Как только деньги переведены, съёмок уже не будет.\n\n<b>Как узнать обман:</b>\n❌ Просят деньги до начала работы\n❌ Сами звонят и обещают хороший гонорар\n❌ Говорят: расходы вернём потом\n\n<b>Что делать:</b>\n✅ Не плати за работу заранее\n✅ Попроси договор и данные компании\n✅ Если заплатил, сразу иди в полицию\n\n📰 Источник: <a href=\"https://tengrinews.kz/kazakhstan_news/snachala-oplatite-odejdu-makiyaj-kazahstanets-pridumal-616337/\">Tengrinews</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n🧓 Покажи это старшим — мошенники рассчитывают именно на них\n\n#работа #Казахстан",
+   "format": "full",
+   "message_id": 144
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 4,
- "share_idx": 11,
+ "rule_idx": 1,
+ "share_idx": 12,
  "featured_day": "2026-12-29",
  "for_day": "2026-W52-1",
  "digest_week": "2026-W52"
