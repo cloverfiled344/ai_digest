@@ -3685,6 +3685,56 @@
    "date": "2026-12-31",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM1NZU0tUVVR2YkZrdGppUG9uNUtWeVVKT3ZZY1VBVExkUHBqMjB4LTZ4V2RwMWZvUU9LRElROVVoa1lmTWdxNk5yazh2SkJfaWMyZ01xTktxaVJES056M0RRU0tLQ3YyVXRmVDV4MFV5WTlQVlo4ZEUtbHNaT0tzR2ljTFZ0alAwNkFRYXRUbzRWZWYzekRj?oc=5",
+   "title": "Работают за двоих: как мошенники орудуют на сайтах бесплатных объявлений — Деловые новости Казахстана",
+   "ts": "2026-12-31T14:19:14.112935+00:00",
+   "date": "2026-12-31",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "prepayment",
+   "country": "Казахстан",
+   "shot": {
+    "contact": "Продажа iPhone",
+    "sub": "в сети",
+    "messages": [
+     {
+      "from": "them",
+      "text": "Айфон новый, 250 000 тг. Желающих много, решай быстро"
+     },
+     {
+      "from": "them",
+      "text": "Приду не я, а мой братишка. Встретимся в ТЦ"
+     },
+     {
+      "from": "them",
+      "text": "Нравится? Переводи на карту, братишке не говори"
+     }
+    ],
+    "flags": [
+     {
+      "msg": 0,
+      "text": "Цена слишком низкая"
+     },
+     {
+      "msg": 1,
+      "text": "Вместо хозяина «братишка»"
+     },
+     {
+      "msg": 2,
+      "text": "Платить молча"
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM1NZU0tUVVR2YkZrdGppUG9uNUtWeVVKT3ZZY1VBVExkUHBqMjB4LTZ4V2RwMWZvUU9LRElROVVoa1lmTWdxNk5yazh2SkJfaWMyZ01xTktxaVJES056M0RRU0tLQ3YyVXRmVDV4MFV5WTlQVlo4ZEUtbHNaT0tzR2ljTFZ0alAwNkFRYXRUbzRWZWYzekRj?oc=5",
+   "title": "Работают за двоих: как мошенники орудуют на сайтах бесплатных объявлений — Деловые новости Казахстана",
+   "ts": "2026-12-31T14:19:14.112935+00:00",
+   "date": "2026-12-31",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3693,18 +3743,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261207-131911",
-   "ts": "2026-12-07T07:19:11.369373+00:00",
-   "category": "CIS",
-   "title": "Даёт фальшивые 20 тысяч и забирает сдачу: мошенница кошмарит магазины в Алматы",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRm1KemF6eDkwYkV5SVV1MXZTeDgxUmhvUl9EcHZXMjd2WkFrbFp6YlZwOWhldUhXTG50eTNMbnBRMHhRQzkxSXZmMVhCZ2R4MkZwTDJwQzAweW9wQUxDQWlpMnpybmducWVaSGZZM3pxZFQ1OE1IQWlPR2ZhXzNzWDFIcGx1Z0gxQzZhYmNPQ1h1VzNabTBvZnYxcHRrMTlsSzY5TFNLSGpHRkU?oc=5",
-   "scheme": "other",
-   "country": "Казахстан",
-   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇿 Казахстан, Алматы</b>\n\n💵 <b>Крупная купюра за чай и просьба о сдаче — это обман</b>\n\n<b>Что случилось:</b> В Алматы женщина заказала чай в кафе и заплатила купюрой в 20 тысяч тенге. Получила 10 тысяч сдачи. Потом купила продукты в соседнем магазине и скрылась. Купюра оказалась напечатана на принтере.\n\n<b>Что пишут:</b> «Сделайте чай с сахаром. Я пока схожу в магазин рядом и скоро вернусь за заказом.»\n\n<b>В чём подвох:</b> Фальшивка выглядела как настоящая: на ней были золотистые печати. Женщина сразу уходила, пока продавец не успел присмотреться. Сдачу она получала настоящими деньгами.\n\n<b>Как узнать обман:</b>\n❌ Платит крупной купюрой за дешёвую покупку\n❌ Просит подождать и сразу отходит\n❌ Купюра с печатями, но напечатана на принтере\n\n<b>Что делать:</b>\n✅ Проверяй крупную купюру до выдачи сдачи\n✅ Не отдавай сдачу, пока не рассмотрел деньги\n✅ Сомневаешься — позови старшего и вызови полицию\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRm1KemF6eDkwYkV5SVV1MXZTeDgxUmhvUl9EcHZXMjd2WkFrbFp6YlZwOWhldUhXTG50eTNMbnBRMHhRQzkxSXZmMVhCZ2R4MkZwTDJwQzAweW9wQUxDQWlpMnpybmducWVaSGZZM3pxZFQ1OE1IQWlPR2ZhXzNzWDFIcGx1Z0gxQzZhYmNPQ1h1VzNabTBvZnYxcHRrMTlsSzY5TFNLSGpHRkU?oc=5\">Qumash.kz</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n👀 Знаешь, кому это стоит прочитать? Отправь прямо сейчас\n\n#другие_схемы #Казахстан",
-   "format": "full",
-   "message_id": 85
-  },
   {
    "id": "20261207-190608",
    "ts": "2026-12-07T13:06:08.365034+00:00",
@@ -4412,12 +4450,24 @@
    "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇬 Кыргызстан</b>\n\n📱 <b>Банковское приложение файлом из чата — это обман</b>\n\n<b>Что случилось:</b> В Кыргызстане появилась поддельная копия приложения MBANK. Видео с ней разошлось в соцсетях. Её устанавливают через APK-файл. Нацбанк предупредил людей.\n\n<b>Что пишут:</b> «Установи приложение банка прямо из этого файла.»\n\n<b>В чём подвох:</b> Файл выглядит как настоящее приложение банка, но это подделка. Мошенники рассчитывают, что ты поставишь её не глядя. Такой файл может навредить телефону и твоим деньгам.\n\n<b>Как узнать обман:</b>\n❌ Приложение предлагают скачать файлом APK\n❌ Файл пришёл в мессенджере или по ссылке\n❌ Приложения нет в официальном магазине\n\n<b>Что делать:</b>\n✅ Скачивай приложение банка только из официального магазина\n✅ Не открывай APK-файлы из чатов и по ссылкам\n✅ Обновляй приложения только из проверенных источников\n\n📰 Источник: <a href=\"https://ru.sputnik.kg/20261231/kyrgyzstan-moshenniki-prilozheniye-mbank-1105830359.html\">Sputnik Кыргызстан</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n🏘 Скинь в чат дома или района — пусть знают соседи\n\n#фишинг #Кыргызстан",
    "format": "full",
    "message_id": 147
+  },
+  {
+   "id": "20261231-201914",
+   "ts": "2026-12-31T14:19:14.112987+00:00",
+   "category": "CIS",
+   "title": "Работают за двоих: как мошенники орудуют на сайтах бесплатных объявлений — Деловые новости Казахстана",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM1NZU0tUVVR2YkZrdGppUG9uNUtWeVVKT3ZZY1VBVExkUHBqMjB4LTZ4V2RwMWZvUU9LRElROVVoa1lmTWdxNk5yazh2SkJfaWMyZ01xTktxaVJES056M0RRU0tLQ3YyVXRmVDV4MFV5WTlQVlo4ZEUtbHNaT0tzR2ljTFZ0alAwNkFRYXRUbzRWZWYzekRj?oc=5",
+   "scheme": "prepayment",
+   "country": "Казахстан",
+   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n📱 <b>iPhone вдвое дешевле и «братишка» с товаром — это обман</b>\n\n<b>Что пишут:</b> «Привет! iPhone новый, цена 250 тысяч. Желающих много, решай быстро. Телефон покажет мой братишка. А деньги переведи мне на карту.»\n\n<b>В чём подвох:</b> Мошенники берут чужое объявление и ставят цену ниже. Потом звонят настоящему продавцу и говорят, что хотят купить. Ты платишь мошенникам, а товар у другого человека. Без денег он тебе ничего не отдаст.\n\n<b>Что делать:</b>\n✅ Не верь цене, если она в разы ниже обычной\n✅ Спроси у самого хозяина, куда переводить деньги\n✅ Не плати, пока не увидел товар и хозяина\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPM1NZU0tUVVR2YkZrdGppUG9uNUtWeVVKT3ZZY1VBVExkUHBqMjB4LTZ4V2RwMWZvUU9LRElROVVoa1lmTWdxNk5yazh2SkJfaWMyZ01xTktxaVJES056M0RRU0tLQ3YyVXRmVDV4MFV5WTlQVlo4ZEUtbHNaT0tzR2ljTFZ0alAwNkFRYXRUbzRWZWYzekRj?oc=5\">LSM.KZ</a>\n\n🛑 Не спеши · 🔍 Проверь сам · 📞 Звони в банк по номеру на карте\n\n🙌 Перешли тому, кто всегда берёт трубку с незнакомых номеров\n\n#предоплата #Казахстан",
+   "format": "featured",
+   "message_id": 148
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 4,
- "share_idx": 14,
- "featured_day": "2026-12-30",
+ "rule_idx": 1,
+ "share_idx": 15,
+ "featured_day": "2026-12-31",
  "for_day": "2026-W52-1",
  "digest_week": "2026-W52"
 }
