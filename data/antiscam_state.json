@@ -1,16 +1,6 @@
 {
  "posted": [
   {
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZEJVY2NSQ3lEQkhsRHJteU1iNjZLdUdHcjdvWVRldEtwbURFSTZvUDhBdnlZMzRlQjlfR0NXWWI3RFY3d1ZGbXBQR3RsTTZSU0JsQ2p5TmtWZU1mc0UyNkRLck1JVVN4c0lMcW5JWGMwMDdPTktaQ0dydXdVQWR2OGJoWC1Ga21tUXZQSDRFMmdobnAxY2cwWHl0Q1RQN25LdHVMYTdMLWZaelNSWkFvaHluYklVMUJHM0ZUYWpmeDM0TVlaUE5MSU1fdXRiV3dOWVlyWm02ZmZWaE5SbnBsMXhIczhyOXI4QmdPeUFxVQ?oc=5",
-   "title": "Golpe do falso advogado: OAB/AC já registrou 159 alertas de fraude em 2026; até o presidente teve o nome usado",
-   "ts": "2026-12-01T03:18:01.358496+00:00",
-   "date": "2026-12-01",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "other",
-   "country": "Бразилия"
-  },
-  {
    "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
    "title": "FBI warns of scammers impersonating European venture capitalists",
    "ts": "2026-12-02T15:03:53.966081+00:00",
@@ -3659,6 +3649,24 @@
    "date": "2026-12-30",
    "category": "CIS",
    "counted": false
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN09DOTlyVnZUVXBYOG5ZT3pJZmFXNVd2MzJmYnBDcndoMTh0NkptdWNfNlhCa1ZfTVB6aTRFRG5sejRNM0QzWUsySmpTdFNDNEZYV3kxa29sMVpuazRHNDFSbW1uTThKS2ZTdFBWUENhLTAweW5WWUZNeTNfXy1YUHFhcHFnNGZXM0JHdGJxVVVDaVZCSlF3bHRwb2lacUNBRzI4?oc=5",
+   "title": "​Andheri Police Bust Cyber Fraud Racket, Arrest Two for Rs 3.98 Lakh Fake Email Scam",
+   "ts": "2026-12-31T06:02:16.689234+00:00",
+   "date": "2026-12-31",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "other",
+   "country": "Индия"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMdjdlYUxBelE5RjJMYUxWbVM3ZFQtMXhjTUJ5dnZTVld0ck5GakhkSDZSOVB5RkVGLXNtbkFnamV1aUxvNzVFRURHUkZFanJ1YjR0NmdoT3A4WkMzNkppQVJjcnfSAWpBVV95cUxNdmtveTNBZjFYSHlHREJlSUxENkhZMFJUQmR1OWJZMWtHYUdZT21Pa2MwTC11cEZaVF9sTmVib19MT2pwbFlqbkhwX0VtMUoyX0VwMV8yYk1NR1hNbzg0Y1Ytd0pvSVhGdkhB?oc=5",
+   "title": "Marietta police stop $15K phone scam at bank",
+   "ts": "2026-12-31T06:02:16.689234+00:00",
+   "date": "2026-12-31",
+   "category": "WORLD",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3667,18 +3675,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261206-181832",
-   "ts": "2026-12-06T12:18:32.393942+00:00",
-   "category": "CIS",
-   "title": "Мошенники рассылают казахстанцам фейковые счета за проезд по БАКАД",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURMYS1KYV9IMktGeVJaSnA5YWM3ampMWlhHQkxkSS1EWWt2MUlkZk4tZ2lUenFqZW91OF9GWFZDMGRFT3BmMFMxMjFHV19oVzFSTWVlTEJIM0I2bkFJUXJwckRrVkE4NV9JUklKX0VLbEJ6ZjhjYTg5ZjZqUzNzN3UycTJibEFZUTdoeUVBZ2Qza09HYW1iTVZR?oc=5",
-   "scheme": "phishing",
-   "country": "Казахстан",
-   "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇰🇿 Казахстан</b>\n\n🚗 <b>Шлют счёт за проезд по БАКАД с QR-кодом — это обман</b>\n\n<b>Что пишут:</b> «Вы не оплатили проезд по БАКАД. Оплатите долг по QR-коду или ссылке сегодня.»\n\n<b>В чём подвох:</b> Никакого долга нет, его выдумали. По ссылке или QR-коду откроется поддельный сайт, где просят данные карты. Поддельные письма могут быть даже на фирменном бланке дороги.\n\n<b>Что делать:</b>\n✅ Не сканируй QR-код из SMS\n✅ Плати проезд только в приложении банка\n✅ Сообщи о таком письме: контакт-центр 2277\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURMYS1KYV9IMktGeVJaSnA5YWM3ampMWlhHQkxkSS1EWWt2MUlkZk4tZ2lUenFqZW91OF9GWFZDMGRFT3BmMFMxMjFHV19oVzFSTWVlTEJIM0I2bkFJUXJwckRrVkE4NV9JUklKX0VLbEJ6ZjhjYTg5ZjZqUzNzN3UycTJibEFZUTdoeUVBZ2Qza09HYW1iTVZR?oc=5\">Qumash.kz</a>\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📤 Поделись с коллегами — в рабочих чатах такое тоже ходит\n\n#фишинг #Казахстан",
-   "format": "featured",
-   "message_id": 83
-  },
   {
    "id": "20261207-091803",
    "ts": "2026-12-07T03:18:03.354274+00:00",
@@ -4386,10 +4382,22 @@
    "text": "🔥 <b>СХЕМА ДНЯ</b>\n\n📍 <b>🇧🇾 Беларусь, Брестская область</b>\n\n📞 <b>«Безопасный счёт» после звонка с почты — это обман</b>\n\n<b>Что пишут:</b> «Вам пришла посылка, назовите код из СМС. Мы из полиции: продайте машину сами и переведите деньги на безопасный счёт.»\n\n<b>В чём подвох:</b> Сначала выманили код из СМС под видом посылки. Потом позвонили «из полиции» и напугали: машину хотят продать, будет обыск. Человек сам продал авто и отдал все деньги. Потерял больше 48 тысяч рублей.\n\n<b>Что делать:</b>\n✅ Не диктуй никому коды из СМС\n✅ Не переводи деньги на «безопасный» счёт\n✅ Положи трубку и сам позвони в полицию\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE00SWpndjdaYzlZZTl3ankwQndhS2hsdEh0bVJYVGJJSTNQU1VvUVFmYlNhTXJoVGJpU1dUc0JETV8xdDVzbzdENmtfN1VwcE0?oc=5\">Виртуальный Брест</a>\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n👫 Перешли подруге — вдвоём обман заметить проще\n\n#звонок_из_банка #Беларусь",
    "format": "featured",
    "message_id": 145
+  },
+  {
+   "id": "20261231-120216",
+   "ts": "2026-12-31T06:02:16.689296+00:00",
+   "category": "WORLD",
+   "title": "​Andheri Police Bust Cyber Fraud Racket, Arrest Two for Rs 3.98 Lakh Fake Email Scam",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN09DOTlyVnZUVXBYOG5ZT3pJZmFXNVd2MzJmYnBDcndoMTh0NkptdWNfNlhCa1ZfTVB6aTRFRG5sejRNM0QzWUsySmpTdFNDNEZYV3kxa29sMVpuazRHNDFSbW1uTThKS2ZTdFBWUENhLTAweW5WWUZNeTNfXy1YUHFhcHFnNGZXM0JHdGJxVVVDaVZCSlF3bHRwb2lacUNBRzI4?oc=5",
+   "scheme": "other",
+   "country": "Индия",
+   "text": "⚡ <b>Молния · 🇮🇳 Индия, Мумбаи</b>\n\n📧 <b>Письмо от «партнёра» с просьбой оплатить — обман</b>\n📩 Здравствуйте! Оплатите, пожалуйста, на этот счёт, как обычно.\n❌ Письмо пришло с адреса, очень похожего на адрес настоящего партнёра фирмы.\n✅ Перед оплатой позвони партнёру по знакомому номеру. Спроси, правильный ли счёт.\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPN09DOTlyVnZUVXBYOG5ZT3pJZmFXNVd2MzJmYnBDcndoMTh0NkptdWNfNlhCa1ZfTVB6aTRFRG5sejRNM0QzWUsySmpTdFNDNEZYV3kxa29sMVpuazRHNDFSbW1uTThKS2ZTdFBWUENhLTAweW5WWUZNeTNfXy1YUHFhcHFnNGZXM0JHdGJxVVVDaVZCSlF3bHRwb2lacUNBRzI4?oc=5\">The 420.in</a>\n\n#другие_схемы #Индия",
+   "format": "flash",
+   "message_id": 146
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
+ "rule_idx": 3,
  "share_idx": 13,
  "featured_day": "2026-12-30",
  "for_day": "2026-W52-1",
