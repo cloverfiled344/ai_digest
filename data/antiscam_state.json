@@ -3667,6 +3667,24 @@
    "date": "2026-12-31",
    "category": "WORLD",
    "counted": false
+  },
+  {
+   "url": "https://ru.sputnik.kg/20261231/kyrgyzstan-moshenniki-prilozheniye-mbank-1105830359.html",
+   "title": "Мошенники создали поддельное приложение одного из кыргызских банков — будьте осторожны",
+   "ts": "2026-12-31T07:21:04.523680+00:00",
+   "date": "2026-12-31",
+   "category": "CIS",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "Кыргызстан"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYVRfclFJdy1lVnYtYnNSV2NJbUJuZG9STlBFWDdTOFIycGp4cXpBc29xZ2VCdERJeTNCLXNlUFdxMHI3Tl82SFBVTThXY2ZheW1UeWhhNXhHQjhlUzdoSjUtenl1MkpoTldUQ0k1Wmt4Q3lCRXBScVY3eHRxYlhFRldId3RsajR5YXc?oc=5",
+   "title": "Казахстанец обманул девушек под предлогом кастинга",
+   "ts": "2026-12-31T07:21:04.523680+00:00",
+   "date": "2026-12-31",
+   "category": "CIS",
+   "counted": false
   }
  ],
  "evergreen_index": 3,
@@ -3675,18 +3693,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261207-091803",
-   "ts": "2026-12-07T03:18:03.354274+00:00",
-   "category": "WORLD",
-   "title": "'Golpe do juiz': Polícia Civil faz alerta sobre nova fraude pela internet no interior de SP; veja dicas de segurança",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYkhrUVp0NVVQLWMzYVdDdURZX2Uxd0dJUUxveE5pWnRVM2ZqX29CMVJNbDFyWDFBUXRhX3FRQ1RKZ2RVQ250ZDBOTnVzc1VYTENmcWhvZ1NuS1V3MUdTaTJfLXFmeHdXaWJtalpzNFZSZU50ZWZVODhrMFNGYTk4WWpqNlJhV2RMOGVfRGZEaEdoUXRybk9BVlhKa1d2UjdJb2tvUmN4WUZkTkxjd1ZHNjRIYUotT3pLcFcwM1ZTQVBvaExUc2U0V041QjcxY2U0Y25Qb0JRVWJ0c21OVVZjSnJGY1NqbDhmUllMRS1UdUtSUGlBVEJXUWdmTEZmTnRtejdlYWpqNFB0Qjl0eTBDVNIBnwJBVV95cUxPY2hBbDM4cDRBVi1IdTc4OTgzZ3hmSmVPcEdJYkpBQUlRajR6d0pRQkhzYmloMllmLTlGN1R0c1dTZHA4bnpTdEQ3NDRKazlqNHdmd0dxQVRjLXA3ZFBPM2NGakg1NE9qY05rYUJqZGhaYmptbkpRamJKV1pvelV2bGc2ZnItQllrZUdUbFg2bnZJUTY5cmdmaHRXMWFSYVE1bzlEX09tcE5XZ3pzcE1zUVc2Ymc5anRUUl81WTB0allweEJqT3JWTkNXcW13b2J1UFVXOEtfcFEtRFA0SERaQzZ0LW04TmIzRmZ3R0NqcWRzZFZNY0NZTURHVVN3RzdhZmdEWnZMcm1GeVZlRFQwWndCLXQ4UjZCSzBMUW9ZVQ?oc=5",
-   "scheme": "bank_call",
-   "country": "Бразилия",
-   "text": "⚡ <b>Молния · 🇧🇷 Бразилия, Рибейран-Прету</b>\n\n⚖️ <b>Звонок «судьи» о выигранном деле — это обман</b>\n📩 Вы выиграли дело. Чтобы получить деньги, оплатите сбор и подключитесь к видеосвязи\n❌ Мошенники знают настоящие данные твоего дела. Они притворяются судьёй и просят перевести деньги.\n✅ Не включай показ экрана и сам позвони своему адвокату по старому номеру\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxQYkhrUVp0NVVQLWMzYVdDdURZX2Uxd0dJUUxveE5pWnRVM2ZqX29CMVJNbDFyWDFBUXRhX3FRQ1RKZ2RVQ250ZDBOTnVzc1VYTENmcWhvZ1NuS1V3MUdTaTJfLXFmeHdXaWJtalpzNFZSZU50ZWZVODhrMFNGYTk4WWpqNlJhV2RMOGVfRGZEaEdoUXRybk9BVlhKa1d2UjdJb2tvUmN4WUZkTkxjd1ZHNjRIYUotT3pLcFcwM1ZTQVBvaExUc2U0V041QjcxY2U0Y25Qb0JRVWJ0c21OVVZjSnJGY1NqbDhmUllMRS1UdUtSUGlBVEJXUWdmTEZmTnRtejdlYWpqNFB0Qjl0eTBDVNIBnwJBVV95cUxPY2hBbDM4cDRBVi1IdTc4OTgzZ3hmSmVPcEdJYkpBQUlRajR6d0pRQkhzYmloMllmLTlGN1R0c1dTZHA4bnpTdEQ3NDRKazlqNHdmd0dxQVRjLXA3ZFBPM2NGakg1NE9qY05rYUJqZGhaYmptbkpRamJKV1pvelV2bGc2ZnItQllrZUdUbFg2bnZJUTY5cmdmaHRXMWFSYVE1bzlEX09tcE5XZ3pzcE1zUVc2Ymc5anRUUl81WTB0allweEJqT3JWTkNXcW13b2J1UFVXOEtfcFEtRFA0SERaQzZ0LW04TmIzRmZ3R0NqcWRzZFZNY0NZTURHVVN3RzdhZmdEWnZMcm1GeVZlRFQwWndCLXQ4UjZCSzBMUW9ZVQ?oc=5\">G1</a>\n\n#звонок_из_банка #Бразилия",
-   "format": "flash",
-   "message_id": 84
-  },
   {
    "id": "20261207-131911",
    "ts": "2026-12-07T07:19:11.369373+00:00",
@@ -4394,11 +4400,23 @@
    "text": "⚡ <b>Молния · 🇮🇳 Индия, Мумбаи</b>\n\n📧 <b>Письмо от «партнёра» с просьбой оплатить — обман</b>\n📩 Здравствуйте! Оплатите, пожалуйста, на этот счёт, как обычно.\n❌ Письмо пришло с адреса, очень похожего на адрес настоящего партнёра фирмы.\n✅ Перед оплатой позвони партнёру по знакомому номеру. Спроси, правильный ли счёт.\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPN09DOTlyVnZUVXBYOG5ZT3pJZmFXNVd2MzJmYnBDcndoMTh0NkptdWNfNlhCa1ZfTVB6aTRFRG5sejRNM0QzWUsySmpTdFNDNEZYV3kxa29sMVpuazRHNDFSbW1uTThKS2ZTdFBWUENhLTAweW5WWUZNeTNfXy1YUHFhcHFnNGZXM0JHdGJxVVVDaVZCSlF3bHRwb2lacUNBRzI4?oc=5\">The 420.in</a>\n\n#другие_схемы #Индия",
    "format": "flash",
    "message_id": 146
+  },
+  {
+   "id": "20261231-132104",
+   "ts": "2026-12-31T07:21:04.523728+00:00",
+   "category": "CIS",
+   "title": "Мошенники создали поддельное приложение одного из кыргызских банков — будьте осторожны",
+   "link": "https://ru.sputnik.kg/20261231/kyrgyzstan-moshenniki-prilozheniye-mbank-1105830359.html",
+   "scheme": "phishing",
+   "country": "Кыргызстан",
+   "text": "🔎 <b>РАЗБОР</b>\n\n📍 <b>🇰🇬 Кыргызстан</b>\n\n📱 <b>Банковское приложение файлом из чата — это обман</b>\n\n<b>Что случилось:</b> В Кыргызстане появилась поддельная копия приложения MBANK. Видео с ней разошлось в соцсетях. Её устанавливают через APK-файл. Нацбанк предупредил людей.\n\n<b>Что пишут:</b> «Установи приложение банка прямо из этого файла.»\n\n<b>В чём подвох:</b> Файл выглядит как настоящее приложение банка, но это подделка. Мошенники рассчитывают, что ты поставишь её не глядя. Такой файл может навредить телефону и твоим деньгам.\n\n<b>Как узнать обман:</b>\n❌ Приложение предлагают скачать файлом APK\n❌ Файл пришёл в мессенджере или по ссылке\n❌ Приложения нет в официальном магазине\n\n<b>Что делать:</b>\n✅ Скачивай приложение банка только из официального магазина\n✅ Не открывай APK-файлы из чатов и по ссылкам\n✅ Обновляй приложения только из проверенных источников\n\n📰 Источник: <a href=\"https://ru.sputnik.kg/20261231/kyrgyzstan-moshenniki-prilozheniye-mbank-1105830359.html\">Sputnik Кыргызстан</a>\n\n📞 Сомневаешься? Положи трубку и позвони в банк по номеру на карте\n\n🏘 Скинь в чат дома или района — пусть знают соседи\n\n#фишинг #Кыргызстан",
+   "format": "full",
+   "message_id": 147
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 3,
- "share_idx": 13,
+ "rule_idx": 4,
+ "share_idx": 14,
  "featured_day": "2026-12-30",
  "for_day": "2026-W52-1",
  "digest_week": "2026-W52"
