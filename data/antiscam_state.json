@@ -1,24 +1,6 @@
 {
  "posted": [
   {
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-   "title": "FBI warns of scammers impersonating European venture capitalists",
-   "ts": "2026-12-02T15:03:53.966081+00:00",
-   "date": "2026-12-02",
-   "category": "WORLD",
-   "counted": true,
-   "scheme": "investment",
-   "country": "США"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQanFHZV9wM3lZa2tTZnhBSzhsZUtfTGlaYkcwRS1YWjhkZzI1NVRGZVBrc040YWM1VlFLYmNhS3ZFOXpROFlYV29LVUFXS0syTVVhZ0ZoQVdSVHRDa1JEUGVPNVRORm9iN0Z6Z0lGdFFIZXdoZy1RUjFIZnV1X3hxWUxxNWZIeXZuSElDVkJlU1dfaS1wRmI1SWNJZjBpYkxBcVl6VjJ2Qng4dm1kampvX0VFYVhtV1V0REpMdDY3M193LV9LcWtqTNIByAFBVV95cUxQanFHZV9wM3lZa2tTZnhBSzhsZUtfTGlaYkcwRS1YWjhkZzI1NVRGZVBrc040YWM1VlFLYmNhS3ZFOXpROFlYV29LVUFXS0syTVVhZ0ZoQVdSVHRDa1JEUGVPNVRORm9iN0Z6Z0lGdFFIZXdoZy1RUjFIZnV1X3hxWUxxNWZIeXZuSElDVkJlU1dfaS1wRmI1SWNJZjBpYkxBcVl6VjJ2Qng4dm1kampvX0VFYVhtV1V0REpMdDY3M193LV9LcWtqTA?oc=5",
-   "title": "La CNMV alerta de las estafas con criptomonedas y publica una guía para evitar caer en los fraudes más habituales",
-   "ts": "2026-12-02T15:03:53.966081+00:00",
-   "date": "2026-12-02",
-   "category": "WORLD",
-   "counted": false
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDJubmZYdUlJOEtnaTBzZWhMVVBudWhtUmpGT1FQa0ZUbko3M3FVWWloXzh1UmdJM1dhTUV5bVNlbmxQLXZOS2N1LXBCZlVFZnRuT2c5X1NDdDUtdVc5Vm1XdVVDZTNBN3JSUHhDLUVKVEs5UnVFT1AzU1lDM2h0dlJUTTZnaWp0Q3h3dTlyVXVJTndmSnBR?oc=5",
    "title": "Warning about scams that hijack Zalo accounts using voting links and impersonating relatives' voices.",
    "ts": "2026-12-04T09:37:16.381473+00:00",
@@ -3745,6 +3727,16 @@
    "counted": true,
    "scheme": "prepayment",
    "country": "Бразилия"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmFaSTc1ZWluQ1pfeEpmSWdIa1hfX3AzelFnY0dCRjZuNXhHZ19VOEZrSnBvRlVMYVc5cWVhdUNWTlpFenBadTJVMHhlU2JHLWNHUUtzdTMycE5mcG85YVpkUG1UVUdtM2NtSzVhUWc5YUNDSm95MGY0NXZlbXp2X3NPTVRBOE0?oc=5",
+   "title": "Alpitour vittima di un attacco hacker: su WhatsApp arriva la truffa dei falsi hotel",
+   "ts": "2027-01-02T03:18:01.626805+00:00",
+   "date": "2027-01-02",
+   "category": "WORLD",
+   "counted": true,
+   "scheme": "phishing",
+   "country": "Италия"
   }
  ],
  "evergreen_index": 3,
@@ -3753,18 +3745,6 @@
   "001-eto-ty-na-video.yaml"
  ],
  "recent_posts": [
-  {
-   "id": "20261208-101531",
-   "ts": "2026-12-08T04:15:31.352801+00:00",
-   "category": "WORLD",
-   "title": "DACO alerta sobre nueva modalidad de estafa romántica mediante Telegram: Así opera el fraude",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcFJBOW91VWV4akxhQTg3enozQU03a0pyX2ZnWF8wYzY2ZWY4NG9vN0RtT2taRnA4RF80bFJiaWhsVmlkQ05YblZKZlkxN09xZS1LWC1BWm5TQU4wanBBT0NKQVRLQ0tXN3VqWG80NU93Vzd5UUJnc0h4TTlCSHk4ZDVxU1pLMHZaVzJaOU1kQzRTWE1XVmdnWGJYcXFocVpuSWN1RHVfeUMzT295dk9zdy1jQnVHd2JfQU01Rkd4TkM2OTlIT3ZwS3FtOTI3Ymk0cWd0ZzNKNk9mc2FWRkxWbDE4TmdOd09Xc3ppdUcwNEpjQm9xVVpSSkdheXh0dm9SSFRFNm9RNmw0d9IBigJBVV95cUxPcFJBOW91VWV4akxhQTg3enozQU03a0pyX2ZnWF8wYzY2ZWY4NG9vN0RtT2taRnA4RF80bFJiaWhsVmlkQ05YblZKZlkxN09xZS1LWC1BWm5TQU4wanBBT0NKQVRLQ0tXN3VqWG80NU93Vzd5UUJnc0h4TTlCSHk4ZDVxU1pLMHZaVzJaOU1kQzRTWE1XVmdnWGJYcXFocVpuSWN1RHVfeUMzT295dk9zdy1jQnVHd2JfQU01Rkd4TkM2OTlIT3ZwS3FtOTI3Ymk0cWd0ZzNKNk9mc2FWRkxWbDE4TmdOd09Xc3ppdUcwNEpjQm9xVVpSSkdheXh0dm9SSFRFNm9RNmw0dw?oc=5",
-   "scheme": "romance",
-   "country": "Пуэрто-Рико",
-   "text": "⚡ <b>Молния · 🇵🇷 Пуэрто-Рико</b>\n\n💬 <b>Ласковое сообщение от незнакомки в Telegram — обман</b>\n📩 Привет, это я! Я живу в Далласе. Хочу тебе кое-что показать. Можно?\n❌ Незнакомка пишет ласково, потом шлёт ссылку «на фото». Так выманивают данные и доступ к деньгам.\n✅ Не отвечай незнакомым людям в Telegram и не открывай их ссылки\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxPcFJBOW91VWV4akxhQTg3enozQU03a0pyX2ZnWF8wYzY2ZWY4NG9vN0RtT2taRnA4RF80bFJiaWhsVmlkQ05YblZKZlkxN09xZS1LWC1BWm5TQU4wanBBT0NKQVRLQ0tXN3VqWG80NU93Vzd5UUJnc0h4TTlCSHk4ZDVxU1pLMHZaVzJaOU1kQzRTWE1XVmdnWGJYcXFocVpuSWN1RHVfeUMzT295dk9zdy1jQnVHd2JfQU01Rkd4TkM2OTlIT3ZwS3FtOTI3Ymk0cWd0ZzNKNk9mc2FWRkxWbDE4TmdOd09Xc3ppdUcwNEpjQm9xVVpSSkdheXh0dm9SSFRFNm9RNmw0d9IBigJBVV95cUxPcFJBOW91VWV4akxhQTg3enozQU03a0pyX2ZnWF8wYzY2ZWY4NG9vN0RtT2taRnA4RF80bFJiaWhsVmlkQ05YblZKZlkxN09xZS1LWC1BWm5TQU4wanBBT0NKQVRLQ0tXN3VqWG80NU93Vzd5UUJnc0h4TTlCSHk4ZDVxU1pLMHZaVzJaOU1kQzRTWE1XVmdnWGJYcXFocVpuSWN1RHVfeUMzT295dk9zdy1jQnVHd2JfQU01Rkd4TkM2OTlIT3ZwS3FtOTI3Ymk0cWd0ZzNKNk9mc2FWRkxWbDE4TmdOd09Xc3ppdUcwNEpjQm9xVVpSSkdheXh0dm9SSFRFNm9RNmw0dw?oc=5\">El Vocero de Puerto Rico</a>\n\n#знакомства #ПуэртоРико",
-   "format": "flash",
-   "message_id": 87
-  },
   {
    "id": "20261208-131956",
    "ts": "2026-12-08T07:19:56.580067+00:00",
@@ -4472,10 +4452,22 @@
    "text": "⚡ <b>Молния · 🇧🇷 Бразилия, Убатуба</b>\n\n🏠 <b>Дом на море за задаток без показа — обман</b>\n📩 Тебе говорят: внеси задаток 30%, и дом твой. Уверяют, что это не обман.\n❌ Он месяцами пишет тебе. Шлёт фото и голосовые. Ты начинаешь ему верить.\n✅ Не плати, пока не увидишь дом и хозяина по видеозвонку.\n\n🛑 Торопят — значит, обманывают. Остановись и перезвони сам\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1oeXc2U3RDaU9qZGkxZ2pYZmJqa3U1X1c3RWVkbGJNaUtOejkzSWgxbXJRRDI3U1FqaC1rTU1QWGxUUDJYYXVyTUtzWGNjNy03a3AwaGV2M0o4RnlCaW0teWhyVVlrNWgtaWNlcw?oc=5\">Espaço do Povo</a>\n\n#предоплата #Бразилия",
    "format": "flash",
    "message_id": 149
+  },
+  {
+   "id": "20270102-091801",
+   "ts": "2027-01-02T03:18:01.626864+00:00",
+   "category": "WORLD",
+   "title": "Alpitour vittima di un attacco hacker: su WhatsApp arriva la truffa dei falsi hotel",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmFaSTc1ZWluQ1pfeEpmSWdIa1hfX3AzelFnY0dCRjZuNXhHZ19VOEZrSnBvRlVMYVc5cWVhdUNWTlpFenBadTJVMHhlU2JHLWNHUUtzdTMycE5mcG85YVpkUG1UVUdtM2NtSzVhUWc5YUNDSm95MGY0NXZlbXp2X3NPTVRBOE0?oc=5",
+   "scheme": "phishing",
+   "country": "Италия",
+   "text": "⚡ <b>Молния · 🇮🇹 Италия</b>\n\n🏨 <b>Пишут «из отеля» и просят данные карты — это обман</b>\n📩 Здравствуйте! Это отель. Подтвердите данные карты для вашей брони\n❌ Мошенники знают про твою бронь. Данные о ней когда-то утекли в сеть. Поэтому сообщение выглядит как настоящее.\n✅ Не отправляй данные карты в чате. Позвони в отель по номеру с его сайта.\n\n🔐 Коды из SMS — только для тебя. Никому, даже «банку»\n\n📰 Источник: <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmFaSTc1ZWluQ1pfeEpmSWdIa1hfX3AzelFnY0dCRjZuNXhHZ19VOEZrSnBvRlVMYVc5cWVhdUNWTlpFenBadTJVMHhlU2JHLWNHUUtzdTMycE5mcG85YVpkUG1UVUdtM2NtSzVhUWc5YUNDSm95MGY0NXZlbXp2X3NPTVRBOE0?oc=5\">Sky TG24</a>\n\n#фишинг #Италия",
+   "format": "flash",
+   "message_id": 150
   }
  ],
  "tg_offset": 563701984,
- "rule_idx": 2,
+ "rule_idx": 3,
  "share_idx": 15,
  "featured_day": "2026-12-31",
  "for_day": "2026-W52-1",
